@@ -301,10 +301,9 @@
      "equip": "Máquina de aperturas (al revés)",
      "muscle": "Hombros posteriores · espalda alta",
      "img": [
-      "img/rutinas/vida-activa/hombropost-inicio.jpg",
-      "img/rutinas/vida-activa/hombropost-final.jpg"
-     ],
-     "formato": "ancho"
+      "img/rutinas/vida-activa/hombro-posterior-inicio.jpg",
+      "img/rutinas/vida-activa/hombro-posterior-final.jpg"
+     ]
     },
     {
      "name": "Remo máquina Hammer",
