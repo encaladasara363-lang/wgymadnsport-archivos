@@ -239,9 +239,10 @@
      "equip": "Remadora",
      "muscle": "Espalda · piernas · resistencia",
      "img": [
-      "img/rutinas/vida-activa/remadora-inicio.jpg",
-      "img/rutinas/vida-activa/remadora-final.jpg"
-     ]
+      "img/rutinas/vida-activa/remadora-agua-inicio.jpg",
+      "img/rutinas/vida-activa/remadora-agua-final.jpg"
+     ],
+     "formato": "ancho"
     },
     {
      "name": "Giro con banda",
