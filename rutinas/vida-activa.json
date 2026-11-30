@@ -163,10 +163,9 @@
      "equip": "Disco liviano",
      "muscle": "Hombros",
      "img": [
-      "img/rutinas/vida-activa/elevfrontal-inicio.jpg",
-      "img/rutinas/vida-activa/elevfrontal-final.jpg"
-     ],
-     "formato": "ancho"
+      "img/rutinas/vida-activa/elevacion-frontal-inicio.jpg",
+      "img/rutinas/vida-activa/elevacion-frontal-final.jpg"
+     ]
     },
     {
      "name": "Cardio",
@@ -430,10 +429,9 @@
      "equip": "Disco liviano",
      "muscle": "Hombros",
      "img": [
-      "img/rutinas/vida-activa/elevfrontal-inicio.jpg",
-      "img/rutinas/vida-activa/elevfrontal-final.jpg"
-     ],
-     "formato": "ancho"
+      "img/rutinas/vida-activa/elevacion-frontal-inicio.jpg",
+      "img/rutinas/vida-activa/elevacion-frontal-final.jpg"
+     ]
     },
     {
      "name": "Giro con banda",
