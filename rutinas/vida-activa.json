@@ -1,0 +1,181 @@
+{
+ "version": 1,
+ "id": "vida-activa",
+ "nombre": "VIDA ACTIVA",
+ "claveProgreso": "wgym_vida_activa_v1_",
+ "visual": "video",
+ "videoAuto": true,
+ "cardio": "texto",
+ "diasSemana": [
+  0,
+  2,
+  4
+ ],
+ "dias": [
+  {
+   "weekday": "Lunes",
+   "title": "Cuerpo completo · día 1",
+   "focus": "Piernas · espalda · pecho · equilibrio",
+   "warmup": "Bicicleta de spinning muy suave — 8 minutos",
+   "cooldownTitle": "Calentamiento y vuelta a la calma",
+   "cooldown": "Antes de empezar: 8 minutos de bicicleta muy suave, más 10 círculos de hombros y 10 de tobillos. Al terminar: 5 minutos de caminata lenta y estira piernas, espalda y brazos, 20 segundos cada uno, sin rebotes y respirando tranquila.",
+   "exercises": [
+    {
+     "name": "Prensa de piernas",
+     "sets": "3 × 8-10",
+     "rest": "90 seg",
+     "tip": "Sentada con la espalda y la cabeza bien apoyadas, pies al ancho de las caderas en el centro de la plataforma. Baja lento hasta que las rodillas formen un ángulo recto y empuja con todo el pie. ⚠️ No estires las rodillas por completo arriba (déjalas un poco flexionadas) y no despegues la espalda baja del respaldo.",
+     "equip": "Prensa de piernas",
+     "muscle": "Cuádriceps · glúteos",
+     "video": "assets/impulso-total/prensa-piernas.mp4?v=1"
+    },
+    {
+     "name": "Jalón al pecho",
+     "sets": "3 × 8-10",
+     "rest": "90 seg",
+     "tip": "Sentada con los muslos bajo el rodillo y la espalda recta. Baja la barra hasta la parte alta del pecho llevando los codos hacia abajo y sube lento, sin soltar de golpe. ⚠️ Nunca bajes la barra por detrás de la nuca ni te tires hacia atrás para ayudarte: cuida tus hombros.",
+     "equip": "Máquina de jalón",
+     "muscle": "Dorsales · espalda",
+     "video": "assets/impulso-total/jalon-al-pecho.mp4?v=1"
+    },
+    {
+     "name": "Press de pecho sentado",
+     "sets": "3 × 10-12",
+     "rest": "90 seg",
+     "tip": "Ajusta el asiento para que las manillas queden a la altura del pecho. Empuja hacia adelante botando el aire y vuelve lento tomando aire. ⚠️ No aguantes la respiración y no despegues la espalda del respaldo.",
+     "equip": "Máquina de pecho",
+     "muscle": "Pectorales · tríceps",
+     "video": "assets/impulso-total/press-pecho-sentado.mp4?v=1"
+    },
+    {
+     "name": "Abducción de cadera en máquina",
+     "sets": "3 × 12-15 por lado",
+     "rest": "75 seg",
+     "tip": "Sentada con la espalda apoyada, abre las piernas contra las almohadillas de forma controlada y vuelve lento. Este ejercicio ayuda a tu equilibrio al caminar. ⚠️ No abras más de lo cómodo ni dejes que el peso cierre las piernas de golpe.",
+     "equip": "Máquina de abductores",
+     "muscle": "Glúteo medio · cadera",
+     "video": "assets/impulso-total/abduccion-cadera-maquina.mp4?v=1"
+    },
+    {
+     "name": "Elevación de talones de pie",
+     "sets": "3 × 12-15",
+     "rest": "75 seg",
+     "tip": "De pie, afírmate siempre de la máquina con las manos. Sube en punta de pies lentamente, aguanta un segundo arriba y baja controlado. Fortalece tobillos y pantorrillas para caminar más segura. ⚠️ No te sueltes del apoyo y no rebotes abajo.",
+     "equip": "Máquina · con apoyo de manos",
+     "muscle": "Pantorrillas · tobillos",
+     "video": "assets/impulso-total/elevacion-talones-de-pie.mp4?v=1"
+    }
+   ]
+  },
+  {
+   "weekday": "Miércoles",
+   "title": "Cuerpo completo · día 2",
+   "focus": "Postura · espalda · piernas · brazos",
+   "warmup": "Trotadora curva caminando lento — 8 minutos",
+   "cooldownTitle": "Calentamiento y vuelta a la calma",
+   "cooldown": "Antes de empezar: 8 minutos caminando lento en la trotadora curva (afírmate al subir y bajar), más 10 círculos de hombros y 10 de tobillos. Al terminar: 5 minutos de caminata lenta y estira piernas, espalda y brazos, 20 segundos cada uno, sin rebotes y respirando tranquila.",
+   "exercises": [
+    {
+     "name": "Extensión de cuádriceps",
+     "sets": "3 × 12-15",
+     "rest": "90 seg",
+     "tip": "Sentada con la espalda apoyada y el rodillo sobre los tobillos. Estira las piernas lentamente, aprieta un segundo arriba y baja en 3 segundos. Fortalece las piernas para pararte de una silla con facilidad. ⚠️ Usa poco peso: si sientes dolor en la rodilla, detente y avísale al profesor.",
+     "equip": "Máquina de extensión",
+     "muscle": "Cuádriceps",
+     "video": "assets/impulso-total/extension-cuadriceps.mp4?v=1"
+    },
+    {
+     "name": "Remo frontal",
+     "sets": "3 × 10-12",
+     "rest": "90 seg",
+     "tip": "Sentada con el pecho apoyado en el cojín. Tira de las manillas hacia tu cintura juntando los omóplatos atrás y vuelve lento. Mejora la postura y ayuda a no encorvarse. ⚠️ No te balancees ni encojas los hombros hacia las orejas.",
+     "equip": "Máquina de remo",
+     "muscle": "Espalda media · postura",
+     "video": "assets/impulso-total/remo-frontal.mp4?v=1"
+    },
+    {
+     "name": "Curl femoral de pie",
+     "sets": "3 × 10-12 por pierna",
+     "rest": "75 seg",
+     "tip": "De pie, afírmate de las manillas y apoya la pierna en el rodillo. Dobla la rodilla llevando el talón hacia el glúteo, despacio, y baja controlado. ⚠️ Mantén la cadera quieta y pegada a la máquina; no arquees la espalda baja.",
+     "equip": "Máquina de femoral de pie",
+     "muscle": "Isquiotibiales",
+     "video": "assets/impulso-total/curl-femoral-de-pie.mp4?v=1"
+    },
+    {
+     "name": "Face pull en polea",
+     "sets": "3 × 12-15",
+     "rest": "75 seg",
+     "tip": "Con la cuerda a la altura de la cara, tira hacia tu frente abriendo los codos y juntando los omóplatos; vuelve lento. Es ideal para enderezar la espalda alta y cuidar los hombros. ⚠️ Usa poco peso y no tires con la espalda baja.",
+     "equip": "Polea · cuerda",
+     "muscle": "Hombros posteriores · espalda alta",
+     "video": "assets/impulso-total/face-pull-polea.mp4?v=1"
+    },
+    {
+     "name": "Curl de bíceps con discos",
+     "sets": "3 × 15",
+     "rest": "75 seg",
+     "tip": "De pie, con los codos pegados al cuerpo, sube el disco doblando solo los codos y baja lento. Fortalece los brazos para cargar bolsas y objetos del día a día. ⚠️ Usa un disco liviano y no balancees el cuerpo para subirlo.",
+     "equip": "Disco liviano",
+     "muscle": "Bíceps",
+     "video": "assets/impulso-total/curl-biceps-discos.mp4?v=1"
+    }
+   ]
+  },
+  {
+   "weekday": "Viernes",
+   "title": "Cuerpo completo · día 3",
+   "focus": "Piernas · espalda · hombros · brazos",
+   "warmup": "Bicicleta de spinning muy suave — 8 minutos",
+   "cooldownTitle": "Calentamiento y vuelta a la calma",
+   "cooldown": "Antes de empezar: 8 minutos de bicicleta muy suave, más 10 círculos de hombros y 10 de tobillos. Al terminar: 5 minutos de caminata lenta y estira piernas, espalda y brazos, 20 segundos cada uno, sin rebotes y respirando tranquila.",
+   "exercises": [
+    {
+     "name": "Sentadilla en Smith",
+     "sets": "3 × 10-12",
+     "rest": "90 seg",
+     "tip": "La barra guiada te da seguridad: pies un poco adelante, baja como si fueras a sentarte en una silla solo hasta donde estés cómoda y sube empujando con los talones. Al principio hazla solo con la barra, sin discos. ⚠️ Mantén la espalda recta y no dejes que las rodillas se junten hacia adentro.",
+     "equip": "Barra guiada (Smith)",
+     "muscle": "Cuádriceps · glúteos",
+     "video": "assets/impulso-total/sentadilla-smith.mp4?v=1"
+    },
+    {
+     "name": "Remo en T con apoyo de pecho",
+     "sets": "3 × 10-12",
+     "rest": "90 seg",
+     "tip": "Apoya bien el pecho en el cojín, así tu espalda baja descansa. Tira de las manillas hacia la cintura juntando los omóplatos y baja lento. ⚠️ No despegues el pecho del apoyo ni tires con impulso.",
+     "equip": "Máquina n.º 25 · apoyo de pecho",
+     "muscle": "Dorsales · espalda alta",
+     "video": "assets/silueta-de-acero/remo-t-apoyo-pecho.mp4?v=1"
+    },
+    {
+     "name": "Press militar en máquina",
+     "sets": "3 × 8-10",
+     "rest": "90 seg",
+     "tip": "Sentada con la espalda apoyada, empuja las manillas hacia arriba sin bloquear los codos y baja lento hasta la altura de los hombros. ⚠️ No arquees la zona lumbar; si sientes molestia en el hombro, baja el peso o detente.",
+     "equip": "Máquina de hombros",
+     "muscle": "Hombros · tríceps",
+     "video": "assets/impulso-total/press-militar.mp4?v=1"
+    },
+    {
+     "name": "Pantorrilla sentado",
+     "sets": "3 × 15",
+     "rest": "75 seg",
+     "tip": "Sentada, con las rodillas bajo la almohadilla, sube los talones lo más alto que puedas, aguanta un segundo y baja lento. Es la forma más segura de fortalecer los tobillos, sin cargar la espalda. ⚠️ Saca el seguro con cuidado y vuelve a ponerlo al terminar.",
+     "equip": "Máquina de pantorrilla sentado",
+     "muscle": "Sóleo · pantorrillas",
+     "video": "assets/impulso-total/pantorrilla-sentado.mp4?v=1"
+    },
+    {
+     "name": "Extensión de tríceps en polea",
+     "sets": "3 × 12-15",
+     "rest": "75 seg",
+     "tip": "De pie, con los codos pegados al cuerpo, empuja la barra hacia abajo hasta estirar los brazos y sube lento hasta la altura del pecho. ⚠️ Solo se mueven los antebrazos: no separes los codos del cuerpo ni te inclines sobre la barra.",
+     "equip": "Polea alta · barra",
+     "muscle": "Tríceps",
+     "video": "assets/impulso-total/extension-triceps-polea.mp4?v=1"
+    }
+   ]
+  }
+ ]
+}
