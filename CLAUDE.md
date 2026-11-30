@@ -1482,6 +1482,16 @@ Siempre que el usuario pida agregar una nueva receta de comidas saludables (más
 6. **Publicar directamente en `main`** — no esperar PR ni rama de desarrollo, para que quede reflejada inmediatamente en el sitio en vivo
 7. **Confirmarle al usuario el link en vivo** y la receta agregada al cierre
 
+## Hojas de recetas para imprimir: conservante y duración (regla permanente, desde 30-11-2026)
+
+La dueña pidió (30-11-2026: "la duración siempre haz lo mismo con todas mis recetas") que **toda hoja de receta para
+imprimir** (galletas, queques, waffles, etc.) lleve siempre: **propionato de calcio** en los secos (0,1-0,3 % del peso
+de harinas y polvos, máx. 1 g; ej. 0,5 g para ~165 g, 0,3 g para ~115 g), **sorbato** solo si la receta tiene relleno
+húmedo (40 gotas de su solución, como en sus rellenos), y un recuadro verde «⏳ Duración» con: días con conservante en
+frasco/bolsa cerrada y lugar fresco, «con calor, en el refrigerador», congeladas 2 meses, y días sin conservante.
+Referencias: galleta New York normal 7-10 días (sin: 3-4); mini snickerdoodles 10-14 (sin: 5-6); rellenas 7-10 (sin: 3-4).
+Las hojas se arman en HTML A4 de una sola página, se pasan a PDF y se le envían; no se suben al repo.
+
 ## Estilo deportivo del mesón y Control Físico (desde 07-10-2026)
 
 A pedido de la dueña ("me encanta el diseño de la caja"), `control.html` y
