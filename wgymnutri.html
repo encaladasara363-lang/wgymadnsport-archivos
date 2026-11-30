@@ -714,7 +714,7 @@ function metaDia(iso){
 var NUTRI_RUTINAS = [
  ["entrenar-mujeres3","Baja de Peso Mujeres · 3 días","wgym_mujeres3_v1_"],
  ["entrenar-intermedio-mujeres","Enfocada en Glúteos · 3 días","wgym_intermedio_mujeres_v1_"],
- ["vida-activa","Vida Activa · Tercera Edad · 3 días","wgym_vida_activa_v1_"],
+ ["vida-activa","Vida Activa · Tercera Edad · 5 días","wgym_vida_activa_v1_"],
  ["impulso-total","Impulso Total · 5 días","wgym_impulso_total_v1_"],
  ["mujeres-en-movimiento","Mujeres en Movimiento · 5 días","wgym_mujeres_movimiento_v1_"],
  ["entrenar-mujeres","Principiante Mujeres · 5 días","wgym_entrena_mujeres_v1_"],
@@ -3039,7 +3039,7 @@ try{ if(navigator.storage && navigator.storage.persist) navigator.storage.persis
 
 /* Actualización automática (10-10-2026, como la tarjeta): si nutri-version.txt trae un
    número mayor, la página se recarga sola. Al cambiar wgymnutri.html, subir LOS DOS números. */
-var NUTRI_VERSION = "2026113001", ultimaRevVersion = 0;
+var NUTRI_VERSION = "2026113002", ultimaRevVersion = 0;
 function recargarFresco_(v){
  /* Recarga pidiendo la página nueva (11-10-2026): location.reload() podía traer la copia
     guardada del teléfono (GitHub guarda la página ~10 min) y el socio seguía con la versión
