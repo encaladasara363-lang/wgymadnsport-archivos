@@ -61,9 +61,10 @@
      "equip": "Máquina de extensión",
      "muscle": "Cuádriceps",
      "img": [
-      "img/rutinas/vida-activa/extcuad-inicio.jpg",
-      "img/rutinas/vida-activa/extcuad-final.jpg"
-     ]
+      "img/rutinas/vida-activa/extension-cuadriceps-inicio.jpg",
+      "img/rutinas/vida-activa/extension-cuadriceps-final.jpg"
+     ],
+     "formato": "ancho"
     },
     {
      "name": "Apertura",
@@ -390,9 +391,10 @@
      "equip": "Máquina de extensión",
      "muscle": "Cuádriceps",
      "img": [
-      "img/rutinas/vida-activa/extcuad-inicio.jpg",
-      "img/rutinas/vida-activa/extcuad-final.jpg"
-     ]
+      "img/rutinas/vida-activa/extension-cuadriceps-inicio.jpg",
+      "img/rutinas/vida-activa/extension-cuadriceps-final.jpg"
+     ],
+     "formato": "ancho"
     },
     {
      "name": "TRX en banca",
