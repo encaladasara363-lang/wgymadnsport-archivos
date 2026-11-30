@@ -151,10 +151,9 @@
      "equip": "Polea",
      "muscle": "Tríceps",
      "img": [
-      "img/rutinas/vida-activa/triceps-inicio.jpg",
-      "img/rutinas/vida-activa/triceps-final.jpg"
-     ],
-     "formato": "ancho"
+      "img/rutinas/vida-activa/triceps-polea-inicio.jpg",
+      "img/rutinas/vida-activa/triceps-polea-final.jpg"
+     ]
     },
     {
      "name": "Elevación frontal",
@@ -342,10 +341,9 @@
      "equip": "Polea",
      "muscle": "Tríceps",
      "img": [
-      "img/rutinas/vida-activa/triceps-inicio.jpg",
-      "img/rutinas/vida-activa/triceps-final.jpg"
-     ],
-     "formato": "ancho"
+      "img/rutinas/vida-activa/triceps-polea-inicio.jpg",
+      "img/rutinas/vida-activa/triceps-polea-final.jpg"
+     ]
     },
     {
      "name": "Cardio",
