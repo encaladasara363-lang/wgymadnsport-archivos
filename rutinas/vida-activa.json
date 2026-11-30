@@ -11,7 +11,7 @@
    "focus": "Piernas · pecho · equilibrio",
    "warmup": "Bicicleta de spinning muy suave — 8 minutos",
    "cooldownTitle": "Estiramiento final",
-   "cooldown": "Al terminar el cardio, estira piernas, espalda y brazos, 20 segundos cada uno, sin rebotes y respirando tranquila.",
+   "cooldown": "Al terminar el cardio en bicicleta, estira piernas, espalda y brazos, 20 segundos cada uno, sin rebotes y respirando tranquila.",
    "exercises": [
     {
      "name": "Calentamiento",
@@ -82,12 +82,12 @@
      "sets": "10 minutos",
      "series": 1,
      "rest": "—",
-     "tip": "Camina 10 minutos a un ritmo cómodo, en que puedas conversar sin ahogarte. Termina estirando piernas, espalda y brazos, 20 segundos cada uno. ⚠️ Si te mareas o te falta el aire, baja la velocidad y afírmate.",
-     "equip": "Trotadora",
+     "tip": "Pedalea 10 minutos en la bicicleta a un ritmo cómodo, en que puedas conversar sin ahogarte, con la espalda derecha y las manos en el manubrio. Termina estirando piernas, espalda y brazos, 20 segundos cada uno. ⚠️ Ajusta el asiento para que la rodilla quede apenas doblada abajo; si te mareas, baja el ritmo y detente con calma.",
+     "equip": "Bicicleta estática",
      "muscle": "Corazón · resistencia",
      "img": [
-      "img/rutinas/vida-activa/cardio-inicio.jpg",
-      "img/rutinas/vida-activa/cardio-final.jpg"
+      "img/rutinas/vida-activa/cardio-bici-inicio.jpg",
+      "img/rutinas/vida-activa/cardio-bici-final.jpg"
      ],
      "formato": "ancho"
     }
@@ -99,7 +99,7 @@
    "focus": "Espalda · brazos · hombros",
    "warmup": "Bicicleta de spinning muy suave — 8 minutos",
    "cooldownTitle": "Estiramiento final",
-   "cooldown": "Al terminar el cardio, estira piernas, espalda y brazos, 20 segundos cada uno, sin rebotes y respirando tranquila.",
+   "cooldown": "Al terminar el cardio en bicicleta, estira piernas, espalda y brazos, 20 segundos cada uno, sin rebotes y respirando tranquila.",
    "exercises": [
     {
      "name": "Calentamiento",
@@ -170,12 +170,12 @@
      "sets": "10 minutos",
      "series": 1,
      "rest": "—",
-     "tip": "Camina 10 minutos a un ritmo cómodo, en que puedas conversar sin ahogarte. Termina estirando piernas, espalda y brazos, 20 segundos cada uno. ⚠️ Si te mareas o te falta el aire, baja la velocidad y afírmate.",
-     "equip": "Trotadora",
+     "tip": "Pedalea 10 minutos en la bicicleta a un ritmo cómodo, en que puedas conversar sin ahogarte, con la espalda derecha y las manos en el manubrio. Termina estirando piernas, espalda y brazos, 20 segundos cada uno. ⚠️ Ajusta el asiento para que la rodilla quede apenas doblada abajo; si te mareas, baja el ritmo y detente con calma.",
+     "equip": "Bicicleta estática",
      "muscle": "Corazón · resistencia",
      "img": [
-      "img/rutinas/vida-activa/cardio-inicio.jpg",
-      "img/rutinas/vida-activa/cardio-final.jpg"
+      "img/rutinas/vida-activa/cardio-bici-inicio.jpg",
+      "img/rutinas/vida-activa/cardio-bici-final.jpg"
      ],
      "formato": "ancho"
     }
@@ -187,7 +187,7 @@
    "focus": "Piernas · cintura · resistencia",
    "warmup": "Bicicleta de spinning muy suave — 8 minutos",
    "cooldownTitle": "Estiramiento final",
-   "cooldown": "Al terminar el cardio, estira piernas, espalda y brazos, 20 segundos cada uno, sin rebotes y respirando tranquila.",
+   "cooldown": "Al terminar el cardio en bicicleta, estira piernas, espalda y brazos, 20 segundos cada uno, sin rebotes y respirando tranquila.",
    "exercises": [
     {
      "name": "Calentamiento",
@@ -257,12 +257,12 @@
      "sets": "10 minutos",
      "series": 1,
      "rest": "—",
-     "tip": "Camina 10 minutos a un ritmo cómodo, en que puedas conversar sin ahogarte. Termina estirando piernas, espalda y brazos, 20 segundos cada uno. ⚠️ Si te mareas o te falta el aire, baja la velocidad y afírmate.",
-     "equip": "Trotadora",
+     "tip": "Pedalea 10 minutos en la bicicleta a un ritmo cómodo, en que puedas conversar sin ahogarte, con la espalda derecha y las manos en el manubrio. Termina estirando piernas, espalda y brazos, 20 segundos cada uno. ⚠️ Ajusta el asiento para que la rodilla quede apenas doblada abajo; si te mareas, baja el ritmo y detente con calma.",
+     "equip": "Bicicleta estática",
      "muscle": "Corazón · resistencia",
      "img": [
-      "img/rutinas/vida-activa/cardio-inicio.jpg",
-      "img/rutinas/vida-activa/cardio-final.jpg"
+      "img/rutinas/vida-activa/cardio-bici-inicio.jpg",
+      "img/rutinas/vida-activa/cardio-bici-final.jpg"
      ],
      "formato": "ancho"
     }
@@ -274,7 +274,7 @@
    "focus": "Espalda · hombros · pecho · brazos",
    "warmup": "Bicicleta de spinning muy suave — 8 minutos",
    "cooldownTitle": "Estiramiento final",
-   "cooldown": "Al terminar el cardio, estira piernas, espalda y brazos, 20 segundos cada uno, sin rebotes y respirando tranquila.",
+   "cooldown": "Al terminar el cardio en bicicleta, estira piernas, espalda y brazos, 20 segundos cada uno, sin rebotes y respirando tranquila.",
    "exercises": [
     {
      "name": "Calentamiento",
@@ -345,12 +345,12 @@
      "sets": "10 minutos",
      "series": 1,
      "rest": "—",
-     "tip": "Camina 10 minutos a un ritmo cómodo, en que puedas conversar sin ahogarte. Termina estirando piernas, espalda y brazos, 20 segundos cada uno. ⚠️ Si te mareas o te falta el aire, baja la velocidad y afírmate.",
-     "equip": "Trotadora",
+     "tip": "Pedalea 10 minutos en la bicicleta a un ritmo cómodo, en que puedas conversar sin ahogarte, con la espalda derecha y las manos en el manubrio. Termina estirando piernas, espalda y brazos, 20 segundos cada uno. ⚠️ Ajusta el asiento para que la rodilla quede apenas doblada abajo; si te mareas, baja el ritmo y detente con calma.",
+     "equip": "Bicicleta estática",
      "muscle": "Corazón · resistencia",
      "img": [
-      "img/rutinas/vida-activa/cardio-inicio.jpg",
-      "img/rutinas/vida-activa/cardio-final.jpg"
+      "img/rutinas/vida-activa/cardio-bici-inicio.jpg",
+      "img/rutinas/vida-activa/cardio-bici-final.jpg"
      ],
      "formato": "ancho"
     }
@@ -362,7 +362,7 @@
    "focus": "Piernas · espalda · hombros · cintura",
    "warmup": "Bicicleta de spinning muy suave — 8 minutos",
    "cooldownTitle": "Estiramiento final",
-   "cooldown": "Al terminar el cardio, estira piernas, espalda y brazos, 20 segundos cada uno, sin rebotes y respirando tranquila.",
+   "cooldown": "Al terminar el cardio en bicicleta, estira piernas, espalda y brazos, 20 segundos cada uno, sin rebotes y respirando tranquila.",
    "exercises": [
     {
      "name": "Calentamiento",
@@ -445,12 +445,12 @@
      "sets": "10 minutos",
      "series": 1,
      "rest": "—",
-     "tip": "Camina 10 minutos a un ritmo cómodo, en que puedas conversar sin ahogarte. Termina estirando piernas, espalda y brazos, 20 segundos cada uno. ⚠️ Si te mareas o te falta el aire, baja la velocidad y afírmate.",
-     "equip": "Trotadora",
+     "tip": "Pedalea 10 minutos en la bicicleta a un ritmo cómodo, en que puedas conversar sin ahogarte, con la espalda derecha y las manos en el manubrio. Termina estirando piernas, espalda y brazos, 20 segundos cada uno. ⚠️ Ajusta el asiento para que la rodilla quede apenas doblada abajo; si te mareas, baja el ritmo y detente con calma.",
+     "equip": "Bicicleta estática",
      "muscle": "Corazón · resistencia",
      "img": [
-      "img/rutinas/vida-activa/cardio-inicio.jpg",
-      "img/rutinas/vida-activa/cardio-final.jpg"
+      "img/rutinas/vida-activa/cardio-bici-inicio.jpg",
+      "img/rutinas/vida-activa/cardio-bici-final.jpg"
      ],
      "formato": "ancho"
     }
