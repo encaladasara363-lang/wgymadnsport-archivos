@@ -125,9 +125,10 @@
      "equip": "Máquina Hammer",
      "muscle": "Espalda · dorsales",
      "img": [
-      "img/rutinas/vida-activa/hammer-inicio.jpg",
-      "img/rutinas/vida-activa/hammer-final.jpg"
-     ]
+      "img/rutinas/vida-activa/remo-hammer-inicio.jpg",
+      "img/rutinas/vida-activa/remo-hammer-final.jpg"
+     ],
+     "formato": "ancho"
     },
     {
      "name": "Remo bajo polea",
@@ -315,9 +316,10 @@
      "equip": "Máquina Hammer",
      "muscle": "Espalda · dorsales",
      "img": [
-      "img/rutinas/vida-activa/hammer-inicio.jpg",
-      "img/rutinas/vida-activa/hammer-final.jpg"
-     ]
+      "img/rutinas/vida-activa/remo-hammer-inicio.jpg",
+      "img/rutinas/vida-activa/remo-hammer-final.jpg"
+     ],
+     "formato": "ancho"
     },
     {
      "name": "Apertura",
