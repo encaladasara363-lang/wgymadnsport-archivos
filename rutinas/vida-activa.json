@@ -7,8 +7,8 @@
  "dias": [
   {
    "weekday": "Lunes",
-   "title": "Día 1",
-   "focus": "Pecho · piernas · espalda",
+   "title": "Piernas y pecho",
+   "focus": "Piernas · pecho · equilibrio",
    "warmup": "Bicicleta de spinning muy suave — 8 minutos",
    "cooldownTitle": "Estiramiento final",
    "cooldown": "Al terminar el cardio, estira piernas, espalda y brazos, 20 segundos cada uno, sin rebotes y respirando tranquila.",
@@ -27,6 +27,44 @@
      ]
     },
     {
+     "name": "TRX en banca",
+     "sets": "4 × 15",
+     "rest": "60 seg",
+     "tip": "Toma las manillas del TRX con los brazos estirados, baja lento hasta sentarte en la banca y vuelve a pararte empujando con los talones. Las cintas te ayudan a no perder el equilibrio. ⚠️ No sueltes las manillas y no dejes que las rodillas se vayan hacia adentro.",
+     "equip": "TRX · banca",
+     "muscle": "Cuádriceps · glúteos · equilibrio",
+     "img": [
+      "img/rutinas/vida-activa/trx-inicio.jpg",
+      "img/rutinas/vida-activa/trx-final.jpg"
+     ],
+     "formato": "ancho"
+    },
+    {
+     "name": "Aductores",
+     "sets": "4 × 15",
+     "rest": "60 seg",
+     "tip": "Sentada con la espalda apoyada, cierra las piernas contra las almohadillas de forma lenta y vuelve a abrir controlando. ⚠️ No abras más de lo cómodo ni dejes que el peso te abra las piernas de golpe.",
+     "equip": "Máquina de aductores",
+     "muscle": "Aductores · parte interna del muslo",
+     "img": [
+      "img/rutinas/vida-activa/aductores-inicio.jpg",
+      "img/rutinas/vida-activa/aductores-final.jpg"
+     ],
+     "formato": "ancho"
+    },
+    {
+     "name": "Extensión cuádriceps",
+     "sets": "4 × 15",
+     "rest": "60 seg",
+     "tip": "Sentada con la espalda apoyada y el rodillo sobre los tobillos. Estira las piernas lentamente y baja en 3 segundos. ⚠️ Usa poco peso: si duele la rodilla, detente y avisa al profesor.",
+     "equip": "Máquina de extensión",
+     "muscle": "Cuádriceps",
+     "img": [
+      "img/rutinas/vida-activa/extcuad-inicio.jpg",
+      "img/rutinas/vida-activa/extcuad-final.jpg"
+     ]
+    },
+    {
      "name": "Apertura",
      "sets": "4 × 15",
      "rest": "60 seg",
@@ -40,17 +78,41 @@
      "formato": "ancho"
     },
     {
-     "name": "TRX en banca",
-     "sets": "4 × 15",
-     "rest": "60 seg",
-     "tip": "Toma las manillas del TRX con los brazos estirados, baja lento hasta sentarte en la banca y vuelve a pararte empujando con los talones. Las cintas te ayudan a no perder el equilibrio. ⚠️ No sueltes las manillas y no dejes que las rodillas se vayan hacia adentro.",
-     "equip": "TRX · banca",
-     "muscle": "Cuádriceps · glúteos · equilibrio",
+     "name": "Cardio",
+     "sets": "10 minutos",
+     "series": 1,
+     "rest": "—",
+     "tip": "Camina 10 minutos a un ritmo cómodo, en que puedas conversar sin ahogarte. Termina estirando piernas, espalda y brazos, 20 segundos cada uno. ⚠️ Si te mareas o te falta el aire, baja la velocidad y afírmate.",
+     "equip": "Trotadora",
+     "muscle": "Corazón · resistencia",
      "img": [
-      "img/rutinas/vida-activa/trx-inicio.jpg",
-      "img/rutinas/vida-activa/trx-final.jpg"
+      "img/rutinas/vida-activa/cardio-inicio.jpg",
+      "img/rutinas/vida-activa/cardio-final.jpg"
      ],
      "formato": "ancho"
+    }
+   ]
+  },
+  {
+   "weekday": "Martes",
+   "title": "Espalda y brazos",
+   "focus": "Espalda · brazos · hombros",
+   "warmup": "Bicicleta de spinning muy suave — 8 minutos",
+   "cooldownTitle": "Estiramiento final",
+   "cooldown": "Al terminar el cardio, estira piernas, espalda y brazos, 20 segundos cada uno, sin rebotes y respirando tranquila.",
+   "exercises": [
+    {
+     "name": "Calentamiento",
+     "sets": "10 minutos",
+     "series": 1,
+     "rest": "—",
+     "tip": "Camina a ritmo suave en la trotadora, afirmada de las barandas al subir y al bajar. Al final mueve suave los hombros y los tobillos. ⚠️ Sube y baja de la máquina solo con la cinta detenida.",
+     "equip": "Trotadora",
+     "muscle": "Calentamiento general",
+     "img": [
+      "img/rutinas/vida-activa/calent-inicio.jpg",
+      "img/rutinas/vida-activa/calent-final.jpg"
+     ]
     },
     {
      "name": "Remo máquina Hammer",
@@ -65,15 +127,41 @@
      ]
     },
     {
-     "name": "Aductores",
+     "name": "Remo bajo polea",
      "sets": "4 × 15",
      "rest": "60 seg",
-     "tip": "Sentada con la espalda apoyada, cierra las piernas contra las almohadillas de forma lenta y vuelve a abrir controlando. ⚠️ No abras más de lo cómodo ni dejes que el peso te abra las piernas de golpe.",
-     "equip": "Máquina de aductores",
-     "muscle": "Aductores · parte interna del muslo",
+     "tip": "Sentada con la espalda derecha y las rodillas un poco dobladas, tira de la manilla hacia la cintura juntando los omóplatos y vuelve lento. ⚠️ No te tires hacia atrás ni redondees la espalda.",
+     "equip": "Polea baja",
+     "muscle": "Espalda · postura",
      "img": [
-      "img/rutinas/vida-activa/aductores-inicio.jpg",
-      "img/rutinas/vida-activa/aductores-final.jpg"
+      "img/rutinas/vida-activa/remobajo-inicio.jpg",
+      "img/rutinas/vida-activa/remobajo-final.jpg"
+     ],
+     "formato": "ancho"
+    },
+    {
+     "name": "Tríceps polea",
+     "sets": "4 × 15",
+     "rest": "60 seg",
+     "tip": "De pie, con los codos pegados al cuerpo, empuja la manilla hacia abajo hasta estirar los brazos y sube lento. ⚠️ Solo se mueven los antebrazos: no separes los codos del cuerpo.",
+     "equip": "Polea",
+     "muscle": "Tríceps",
+     "img": [
+      "img/rutinas/vida-activa/triceps-inicio.jpg",
+      "img/rutinas/vida-activa/triceps-final.jpg"
+     ],
+     "formato": "ancho"
+    },
+    {
+     "name": "Elevación frontal",
+     "sets": "4 × 15",
+     "rest": "60 seg",
+     "tip": "De pie, con un disco liviano tomado con las dos manos, súbelo al frente hasta la altura de los hombros y baja lento. ⚠️ No arquees la espalda ni balancees el cuerpo para subirlo.",
+     "equip": "Disco liviano",
+     "muscle": "Hombros",
+     "img": [
+      "img/rutinas/vida-activa/elevfrontal-inicio.jpg",
+      "img/rutinas/vida-activa/elevfrontal-final.jpg"
      ],
      "formato": "ancho"
     },
@@ -95,96 +183,8 @@
   },
   {
    "weekday": "Miércoles",
-   "title": "Día 2",
-   "focus": "Piernas · brazos · espalda",
-   "warmup": "Trotadora curva caminando lento — 8 minutos",
-   "cooldownTitle": "Estiramiento final",
-   "cooldown": "Al terminar el cardio, estira piernas, espalda y brazos, 20 segundos cada uno, sin rebotes y respirando tranquila.",
-   "exercises": [
-    {
-     "name": "Calentamiento",
-     "sets": "10 minutos",
-     "series": 1,
-     "rest": "—",
-     "tip": "Camina a ritmo suave en la trotadora, afirmada de las barandas al subir y al bajar. Al final mueve suave los hombros y los tobillos. ⚠️ Sube y baja de la máquina solo con la cinta detenida.",
-     "equip": "Trotadora",
-     "muscle": "Calentamiento general",
-     "img": [
-      "img/rutinas/vida-activa/calent-inicio.jpg",
-      "img/rutinas/vida-activa/calent-final.jpg"
-     ]
-    },
-    {
-     "name": "Extensión cuádriceps",
-     "sets": "4 × 15",
-     "rest": "60 seg",
-     "tip": "Sentada con la espalda apoyada y el rodillo sobre los tobillos. Estira las piernas lentamente y baja en 3 segundos. ⚠️ Usa poco peso: si duele la rodilla, detente y avisa al profesor.",
-     "equip": "Máquina de extensión",
-     "muscle": "Cuádriceps",
-     "img": [
-      "img/rutinas/vida-activa/extcuad-inicio.jpg",
-      "img/rutinas/vida-activa/extcuad-final.jpg"
-     ]
-    },
-    {
-     "name": "TRX en banca",
-     "sets": "4 × 15",
-     "rest": "60 seg",
-     "tip": "Toma las manillas del TRX con los brazos estirados, baja lento hasta sentarte en la banca y vuelve a pararte empujando con los talones. Las cintas te ayudan a no perder el equilibrio. ⚠️ No sueltes las manillas y no dejes que las rodillas se vayan hacia adentro.",
-     "equip": "TRX · banca",
-     "muscle": "Cuádriceps · glúteos · equilibrio",
-     "img": [
-      "img/rutinas/vida-activa/trx-inicio.jpg",
-      "img/rutinas/vida-activa/trx-final.jpg"
-     ],
-     "formato": "ancho"
-    },
-    {
-     "name": "Tríceps polea",
-     "sets": "4 × 15",
-     "rest": "60 seg",
-     "tip": "De pie, con los codos pegados al cuerpo, empuja la manilla hacia abajo hasta estirar los brazos y sube lento. ⚠️ Solo se mueven los antebrazos: no separes los codos del cuerpo.",
-     "equip": "Polea",
-     "muscle": "Tríceps",
-     "img": [
-      "img/rutinas/vida-activa/triceps-inicio.jpg",
-      "img/rutinas/vida-activa/triceps-final.jpg"
-     ],
-     "formato": "ancho"
-    },
-    {
-     "name": "Remo bajo polea",
-     "sets": "4 × 15",
-     "rest": "60 seg",
-     "tip": "Sentada con la espalda derecha y las rodillas un poco dobladas, tira de la manilla hacia la cintura juntando los omóplatos y vuelve lento. ⚠️ No te tires hacia atrás ni redondees la espalda.",
-     "equip": "Polea baja",
-     "muscle": "Espalda · postura",
-     "img": [
-      "img/rutinas/vida-activa/remobajo-inicio.jpg",
-      "img/rutinas/vida-activa/remobajo-final.jpg"
-     ],
-     "formato": "ancho"
-    },
-    {
-     "name": "Cardio",
-     "sets": "10 minutos",
-     "series": 1,
-     "rest": "—",
-     "tip": "Camina 10 minutos a un ritmo cómodo, en que puedas conversar sin ahogarte. Termina estirando piernas, espalda y brazos, 20 segundos cada uno. ⚠️ Si te mareas o te falta el aire, baja la velocidad y afírmate.",
-     "equip": "Trotadora",
-     "muscle": "Corazón · resistencia",
-     "img": [
-      "img/rutinas/vida-activa/cardio-inicio.jpg",
-      "img/rutinas/vida-activa/cardio-final.jpg"
-     ],
-     "formato": "ancho"
-    }
-   ]
-  },
-  {
-   "weekday": "Viernes",
-   "title": "Día 3",
-   "focus": "Piernas · hombros · espalda · cintura",
+   "title": "Piernas y cintura",
+   "focus": "Piernas · cintura · resistencia",
    "warmup": "Bicicleta de spinning muy suave — 8 minutos",
    "cooldownTitle": "Estiramiento final",
    "cooldown": "Al terminar el cardio, estira piernas, espalda y brazos, 20 segundos cada uno, sin rebotes y respirando tranquila.",
@@ -216,28 +216,15 @@
      "formato": "ancho"
     },
     {
-     "name": "Hombro posterior",
+     "name": "Aductores",
      "sets": "4 × 15",
      "rest": "60 seg",
-     "tip": "Sentada mirando hacia la máquina, con el pecho apoyado, abre los brazos hacia atrás juntando los omóplatos y vuelve lento. Ayuda a enderezar la espalda. ⚠️ Usa poco peso y no encojas los hombros.",
-     "equip": "Máquina de aperturas (al revés)",
-     "muscle": "Hombros posteriores · espalda alta",
+     "tip": "Sentada con la espalda apoyada, cierra las piernas contra las almohadillas de forma lenta y vuelve a abrir controlando. ⚠️ No abras más de lo cómodo ni dejes que el peso te abra las piernas de golpe.",
+     "equip": "Máquina de aductores",
+     "muscle": "Aductores · parte interna del muslo",
      "img": [
-      "img/rutinas/vida-activa/hombropost-inicio.jpg",
-      "img/rutinas/vida-activa/hombropost-final.jpg"
-     ],
-     "formato": "ancho"
-    },
-    {
-     "name": "Elevación frontal",
-     "sets": "4 × 15",
-     "rest": "60 seg",
-     "tip": "De pie, con un disco liviano tomado con las dos manos, súbelo al frente hasta la altura de los hombros y baja lento. ⚠️ No arquees la espalda ni balancees el cuerpo para subirlo.",
-     "equip": "Disco liviano",
-     "muscle": "Hombros",
-     "img": [
-      "img/rutinas/vida-activa/elevfrontal-inicio.jpg",
-      "img/rutinas/vida-activa/elevfrontal-final.jpg"
+      "img/rutinas/vida-activa/aductores-inicio.jpg",
+      "img/rutinas/vida-activa/aductores-final.jpg"
      ],
      "formato": "ancho"
     },
@@ -280,11 +267,201 @@
      "formato": "ancho"
     }
    ]
+  },
+  {
+   "weekday": "Jueves",
+   "title": "Espalda y hombros",
+   "focus": "Espalda · hombros · pecho · brazos",
+   "warmup": "Bicicleta de spinning muy suave — 8 minutos",
+   "cooldownTitle": "Estiramiento final",
+   "cooldown": "Al terminar el cardio, estira piernas, espalda y brazos, 20 segundos cada uno, sin rebotes y respirando tranquila.",
+   "exercises": [
+    {
+     "name": "Calentamiento",
+     "sets": "10 minutos",
+     "series": 1,
+     "rest": "—",
+     "tip": "Camina a ritmo suave en la trotadora, afirmada de las barandas al subir y al bajar. Al final mueve suave los hombros y los tobillos. ⚠️ Sube y baja de la máquina solo con la cinta detenida.",
+     "equip": "Trotadora",
+     "muscle": "Calentamiento general",
+     "img": [
+      "img/rutinas/vida-activa/calent-inicio.jpg",
+      "img/rutinas/vida-activa/calent-final.jpg"
+     ]
+    },
+    {
+     "name": "Hombro posterior",
+     "sets": "4 × 15",
+     "rest": "60 seg",
+     "tip": "Sentada mirando hacia la máquina, con el pecho apoyado, abre los brazos hacia atrás juntando los omóplatos y vuelve lento. Ayuda a enderezar la espalda. ⚠️ Usa poco peso y no encojas los hombros.",
+     "equip": "Máquina de aperturas (al revés)",
+     "muscle": "Hombros posteriores · espalda alta",
+     "img": [
+      "img/rutinas/vida-activa/hombropost-inicio.jpg",
+      "img/rutinas/vida-activa/hombropost-final.jpg"
+     ],
+     "formato": "ancho"
+    },
+    {
+     "name": "Remo máquina Hammer",
+     "sets": "4 × 15",
+     "rest": "60 seg",
+     "tip": "Sentada con la espalda derecha, tira de las manillas hacia abajo llevando los codos hacia el cuerpo y sube lento. ⚠️ No encojas los hombros ni tires con impulso; usa poco peso.",
+     "equip": "Máquina Hammer",
+     "muscle": "Espalda · dorsales",
+     "img": [
+      "img/rutinas/vida-activa/hammer-inicio.jpg",
+      "img/rutinas/vida-activa/hammer-final.jpg"
+     ]
+    },
+    {
+     "name": "Apertura",
+     "sets": "4 × 15",
+     "rest": "60 seg",
+     "tip": "Sentada con la espalda apoyada y los codos a la altura de los hombros. Junta las manillas frente al pecho y abre lento. ⚠️ No dejes que los brazos se vayan detrás del cuerpo al abrir.",
+     "equip": "Máquina de aperturas",
+     "muscle": "Pecho",
+     "img": [
+      "img/rutinas/vida-activa/apertura-inicio.jpg",
+      "img/rutinas/vida-activa/apertura-final.jpg"
+     ],
+     "formato": "ancho"
+    },
+    {
+     "name": "Tríceps polea",
+     "sets": "4 × 15",
+     "rest": "60 seg",
+     "tip": "De pie, con los codos pegados al cuerpo, empuja la manilla hacia abajo hasta estirar los brazos y sube lento. ⚠️ Solo se mueven los antebrazos: no separes los codos del cuerpo.",
+     "equip": "Polea",
+     "muscle": "Tríceps",
+     "img": [
+      "img/rutinas/vida-activa/triceps-inicio.jpg",
+      "img/rutinas/vida-activa/triceps-final.jpg"
+     ],
+     "formato": "ancho"
+    },
+    {
+     "name": "Cardio",
+     "sets": "10 minutos",
+     "series": 1,
+     "rest": "—",
+     "tip": "Camina 10 minutos a un ritmo cómodo, en que puedas conversar sin ahogarte. Termina estirando piernas, espalda y brazos, 20 segundos cada uno. ⚠️ Si te mareas o te falta el aire, baja la velocidad y afírmate.",
+     "equip": "Trotadora",
+     "muscle": "Corazón · resistencia",
+     "img": [
+      "img/rutinas/vida-activa/cardio-inicio.jpg",
+      "img/rutinas/vida-activa/cardio-final.jpg"
+     ],
+     "formato": "ancho"
+    }
+   ]
+  },
+  {
+   "weekday": "Viernes",
+   "title": "Cuerpo completo",
+   "focus": "Piernas · espalda · hombros · cintura",
+   "warmup": "Bicicleta de spinning muy suave — 8 minutos",
+   "cooldownTitle": "Estiramiento final",
+   "cooldown": "Al terminar el cardio, estira piernas, espalda y brazos, 20 segundos cada uno, sin rebotes y respirando tranquila.",
+   "exercises": [
+    {
+     "name": "Calentamiento",
+     "sets": "10 minutos",
+     "series": 1,
+     "rest": "—",
+     "tip": "Camina a ritmo suave en la trotadora, afirmada de las barandas al subir y al bajar. Al final mueve suave los hombros y los tobillos. ⚠️ Sube y baja de la máquina solo con la cinta detenida.",
+     "equip": "Trotadora",
+     "muscle": "Calentamiento general",
+     "img": [
+      "img/rutinas/vida-activa/calent-inicio.jpg",
+      "img/rutinas/vida-activa/calent-final.jpg"
+     ]
+    },
+    {
+     "name": "Extensión cuádriceps",
+     "sets": "4 × 15",
+     "rest": "60 seg",
+     "tip": "Sentada con la espalda apoyada y el rodillo sobre los tobillos. Estira las piernas lentamente y baja en 3 segundos. ⚠️ Usa poco peso: si duele la rodilla, detente y avisa al profesor.",
+     "equip": "Máquina de extensión",
+     "muscle": "Cuádriceps",
+     "img": [
+      "img/rutinas/vida-activa/extcuad-inicio.jpg",
+      "img/rutinas/vida-activa/extcuad-final.jpg"
+     ]
+    },
+    {
+     "name": "TRX en banca",
+     "sets": "4 × 15",
+     "rest": "60 seg",
+     "tip": "Toma las manillas del TRX con los brazos estirados, baja lento hasta sentarte en la banca y vuelve a pararte empujando con los talones. Las cintas te ayudan a no perder el equilibrio. ⚠️ No sueltes las manillas y no dejes que las rodillas se vayan hacia adentro.",
+     "equip": "TRX · banca",
+     "muscle": "Cuádriceps · glúteos · equilibrio",
+     "img": [
+      "img/rutinas/vida-activa/trx-inicio.jpg",
+      "img/rutinas/vida-activa/trx-final.jpg"
+     ],
+     "formato": "ancho"
+    },
+    {
+     "name": "Remo bajo polea",
+     "sets": "4 × 15",
+     "rest": "60 seg",
+     "tip": "Sentada con la espalda derecha y las rodillas un poco dobladas, tira de la manilla hacia la cintura juntando los omóplatos y vuelve lento. ⚠️ No te tires hacia atrás ni redondees la espalda.",
+     "equip": "Polea baja",
+     "muscle": "Espalda · postura",
+     "img": [
+      "img/rutinas/vida-activa/remobajo-inicio.jpg",
+      "img/rutinas/vida-activa/remobajo-final.jpg"
+     ],
+     "formato": "ancho"
+    },
+    {
+     "name": "Elevación frontal",
+     "sets": "4 × 15",
+     "rest": "60 seg",
+     "tip": "De pie, con un disco liviano tomado con las dos manos, súbelo al frente hasta la altura de los hombros y baja lento. ⚠️ No arquees la espalda ni balancees el cuerpo para subirlo.",
+     "equip": "Disco liviano",
+     "muscle": "Hombros",
+     "img": [
+      "img/rutinas/vida-activa/elevfrontal-inicio.jpg",
+      "img/rutinas/vida-activa/elevfrontal-final.jpg"
+     ],
+     "formato": "ancho"
+    },
+    {
+     "name": "Giro con banda",
+     "sets": "4 × 20 giros",
+     "rest": "60 seg",
+     "tip": "De pie, de lado a la banda y con los brazos al frente, gira el tronco despacio llevando la banda hacia el otro lado y vuelve controlando. ⚠️ Gira sin mover los pies y sin tirones; si molesta la espalda, achica el giro.",
+     "equip": "Banda elástica",
+     "muscle": "Cintura · abdominales",
+     "img": [
+      "img/rutinas/vida-activa/giro-inicio.jpg",
+      "img/rutinas/vida-activa/giro-final.jpg"
+     ]
+    },
+    {
+     "name": "Cardio",
+     "sets": "10 minutos",
+     "series": 1,
+     "rest": "—",
+     "tip": "Camina 10 minutos a un ritmo cómodo, en que puedas conversar sin ahogarte. Termina estirando piernas, espalda y brazos, 20 segundos cada uno. ⚠️ Si te mareas o te falta el aire, baja la velocidad y afírmate.",
+     "equip": "Trotadora",
+     "muscle": "Corazón · resistencia",
+     "img": [
+      "img/rutinas/vida-activa/cardio-inicio.jpg",
+      "img/rutinas/vida-activa/cardio-final.jpg"
+     ],
+     "formato": "ancho"
+    }
+   ]
   }
  ],
  "diasSemana": [
   0,
+  1,
   2,
+  3,
   4
  ]
 }
