@@ -74,8 +74,8 @@
      "equip": "Máquina de aperturas",
      "muscle": "Pecho",
      "img": [
-      "img/rutinas/vida-activa/apertura-inicio.jpg",
-      "img/rutinas/vida-activa/apertura-final.jpg"
+      "img/rutinas/vida-activa/apertura-maquina-inicio.jpg",
+      "img/rutinas/vida-activa/apertura-maquina-final.jpg"
      ],
      "formato": "ancho"
     },
@@ -327,8 +327,8 @@
      "equip": "Máquina de aperturas",
      "muscle": "Pecho",
      "img": [
-      "img/rutinas/vida-activa/apertura-inicio.jpg",
-      "img/rutinas/vida-activa/apertura-final.jpg"
+      "img/rutinas/vida-activa/apertura-maquina-inicio.jpg",
+      "img/rutinas/vida-activa/apertura-maquina-final.jpg"
      ],
      "formato": "ancho"
     },
