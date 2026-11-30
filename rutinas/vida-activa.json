@@ -22,9 +22,10 @@
      "equip": "Trotadora",
      "muscle": "Calentamiento general",
      "img": [
-      "img/rutinas/vida-activa/calent-inicio.jpg",
-      "img/rutinas/vida-activa/calent-final.jpg"
-     ]
+      "img/rutinas/vida-activa/calent-trotadora-inicio.jpg",
+      "img/rutinas/vida-activa/calent-trotadora-final.jpg"
+     ],
+     "formato": "ancho"
     },
     {
      "name": "TRX en banca",
@@ -110,9 +111,10 @@
      "equip": "Trotadora",
      "muscle": "Calentamiento general",
      "img": [
-      "img/rutinas/vida-activa/calent-inicio.jpg",
-      "img/rutinas/vida-activa/calent-final.jpg"
-     ]
+      "img/rutinas/vida-activa/calent-trotadora-inicio.jpg",
+      "img/rutinas/vida-activa/calent-trotadora-final.jpg"
+     ],
+     "formato": "ancho"
     },
     {
      "name": "Remo máquina Hammer",
@@ -198,9 +200,10 @@
      "equip": "Trotadora",
      "muscle": "Calentamiento general",
      "img": [
-      "img/rutinas/vida-activa/calent-inicio.jpg",
-      "img/rutinas/vida-activa/calent-final.jpg"
-     ]
+      "img/rutinas/vida-activa/calent-trotadora-inicio.jpg",
+      "img/rutinas/vida-activa/calent-trotadora-final.jpg"
+     ],
+     "formato": "ancho"
     },
     {
      "name": "TRX en banca",
@@ -285,9 +288,10 @@
      "equip": "Trotadora",
      "muscle": "Calentamiento general",
      "img": [
-      "img/rutinas/vida-activa/calent-inicio.jpg",
-      "img/rutinas/vida-activa/calent-final.jpg"
-     ]
+      "img/rutinas/vida-activa/calent-trotadora-inicio.jpg",
+      "img/rutinas/vida-activa/calent-trotadora-final.jpg"
+     ],
+     "formato": "ancho"
     },
     {
      "name": "Hombro posterior",
@@ -373,9 +377,10 @@
      "equip": "Trotadora",
      "muscle": "Calentamiento general",
      "img": [
-      "img/rutinas/vida-activa/calent-inicio.jpg",
-      "img/rutinas/vida-activa/calent-final.jpg"
-     ]
+      "img/rutinas/vida-activa/calent-trotadora-inicio.jpg",
+      "img/rutinas/vida-activa/calent-trotadora-final.jpg"
+     ],
+     "formato": "ancho"
     },
     {
      "name": "Extensión cuádriceps",
