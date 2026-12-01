@@ -467,7 +467,13 @@ function elegirDelGrupo(cat, alElegir, lista){
 /* Waffles fuera de la tienda (07-11-2026, la dueña: "elimina la sección de waffles"): no salen en el inventario ni en Vender. */
 /* Helados de palito fuera de la tienda (10-11-2026, la dueña: "bórrame la sección de helados de palito"), igual que los waffles. */
 /* Proteínas antiguas fuera (10-11-2026): el Clear se devolvió por vencido y la dueña trabaja solo con la Prostar ("la Prostar es nueva, con esa trabajaré"). */
-function esWaffle(p){ return p && (p.cat === "Waffles" || /^waffle/i.test(p.n || "") || /^(batido de prote|tarro de prote|batido ganador)/i.test(p.n || "") || /^smoothie proteico choco (frutilla|oreo)/i.test(p.n || "") || /^muffin proteico (chocolate|frutilla)/i.test(p.n || "") /* 19-11-2026: un solo «Muffin proteico» */ || p.cat === "Helados de palito" || p.cat === "Paletas" || /^(helado de palito|paleta proteica)/i.test(p.n || "")); }
+/* 🍦 Solo 14 helados (01-12-2026, la dueña: "tengo 4 de cada uno, los demás todos los borras"): los demás sabores de
+   Helados quedan fuera de la tienda y de la vitrina (siguen en la planilla). La clave es el nombre; si el nombre es solo
+   «Helado proteico», se le suma el detalle (así cargó Nutella y M&M's). Mismo listado en tarjeta.html. */
+var HELADOS_SI = ["MANJARATE","CAPUCHINO","BANANA CHOCO MANI","BERRY CREAM","PISTACHO DORADO","PISTACHO MENTA","OREO","OREO CREAM","AVELLANA MANJAR","BANANA SPLIT NUEZ","BANANA SPLIT","COCO VAINILLA","MANGO CHIA","LUCUMA NUEZ","SUENO DE NUTELLA","NUTELLA","M&M'S CONFETI CHOCO","M&M'S"];
+function claveHelado(p){ var k = normTxt(p.n).replace(/\s+/g, " ").trim(); if(k === "HELADO PROTEICO") k += " " + normTxt(p.det).replace(/\s+/g, " ").trim(); return k.replace(/^HELADO PROTEICO /, ""); }
+function heladoFuera(p){ return (p.cat === "Helados" || /^helado proteico/i.test(p.n || "")) && HELADOS_SI.indexOf(claveHelado(p)) < 0; }
+function esWaffle(p){ return p && (heladoFuera(p) || p.cat === "Waffles" || /^waffle/i.test(p.n || "") || /^(batido de prote|tarro de prote|batido ganador)/i.test(p.n || "") || /^smoothie proteico choco (frutilla|oreo)/i.test(p.n || "") || /^muffin proteico (chocolate|frutilla)/i.test(p.n || "") /* 19-11-2026: un solo «Muffin proteico» */ || p.cat === "Helados de palito" || p.cat === "Paletas" || /^(helado de palito|paleta proteica)/i.test(p.n || "")); }
 function activos(){ return S.productos.filter(function(p){ return p.activo && !retirada(p) && !esWaffle(p); }); }
 /* 🏷 Ropa vendida (26-10-2026, la dueña: casi toda la ropa es de una sola prenda; "cuando se venda una prenda que se
    coloque vendido automático y que se quede en la tienda por 15 días y luego la eliminas"): una prenda sin stock con
@@ -694,7 +700,7 @@ setInterval(function(){ if(pend.length) enviarPendientes(); }, 30000);
   var on = document.documentElement.classList.toggle("rosa");
   try{ localStorage.setItem("wgym_tienda_tema_v2", on ? "rosa" : "oscuro"); }catch(e){}
   toast(on ? "🎨 Fondo rosita (solo en este equipo). Toca 🎨 de nuevo para volver al negro." : "🎨 Volviste al fondo negro.", 3500); }; })();
-var TIENDA_VERSION = "2026111901";
+var TIENDA_VERSION = "2026120101";
 setInterval(function(){ if(clave && !document.hidden && $("velo").hidden && !$("app").hidden) enviarPendientes().then(function(){ cargar(true); }); }, 30000);
 function revisarVersion(){
  fetch("tienda-version.txt?t=" + Date.now(), { cache:"no-store" }).then(function(r){ return r.ok ? r.text() : ""; }).then(function(v){
@@ -1381,7 +1387,7 @@ function formProducto(p, codNuevo, base){
   '<p class="muted" style="font-size:14px;margin:4px 0 0">¿No trae código? Déjalo vacío y créalo en 🏷 Códigos para imprimir la etiqueta.</p>' +
   '<div class="grid2"><div><label class="lab" for="fCosto">Te costó (c/u)</label><input class="inp" id="fCosto" inputmode="decimal" value="' + esc(p.costo) + '" placeholder="$"></div><div><label class="lab" for="fPrecio">Lo vendes a</label><input class="inp" id="fPrecio" inputmode="decimal" value="' + esc(p.precio) + '" placeholder="$"></div></div>' +
   '<div id="fSug"></div>' +
-  '<div class="grid2">' + (nuevo ? '<div><label class="lab" for="fStock">¿Cuántos tienes?</label><input class="inp" id="fStock" inputmode="numeric" value="' + esc(p.stock) + '" placeholder="0"></div>' : '<div><label class="lab" for="fStock">Stock (cuántos hay)</label><input class="inp" id="fStock" inputmode="numeric" value="' + esc(p.stock) + '"></div>') +
+  '<div class="grid2">' + (nuevo ? '<div><label class="lab" for="fStock">¿Cuántos tienes?</label><input class="inp" id="fStock" inputmode="numeric" value="' + esc(p.stock) + '" placeholder="0"></div>' : '<div><label class="lab" for="fStock">Stock (cuántos hay)</label><input class="inp" id="fStock" inputmode="numeric" value="' + esc(p._st !== undefined ? p._st : p.stock) + '"></div>') +
   '<div><label class="lab" for="fMin">Avisar cuando queden</label><input class="inp" id="fMin" inputmode="numeric" value="' + esc(p.min) + '"></div></div>' +
   '<input type="hidden" id="fVence" value="' + esc(p.vence || "") + '">' +  /* «Vence» sacado de la ficha (11-11-2026, la dueña); se conserva la fecha guardada */
   (S.v < 25 ? '<p class="muted" style="font-size:14px;margin:4px 0 0">Para que la fecha quede guardada, instala la Versión 25 del Apps Script.</p>' : '') +
@@ -2348,13 +2354,14 @@ function repararCodificados(){
   api("tiendaProducto", { datos:JSON.stringify(p) })["catch"](function(){});
  });
 }
-try{ var qs = new URLSearchParams(location.search); if(qs.get("nuevo")){ ENLACE = {}; ENLACE_QS = location.search.slice(1).replace(/(^|&)tv=\d*/g, ""); ["n","cat","det","costo","precio","stock","min","foto","cod","tipo","pronto","porfoto"].forEach(function(k){ if(qs.has(k)) ENLACE[k] = sinPorcentajes(qs.get(k)); }); history.replaceState(null, "", location.pathname); } }catch(e){}
+try{ var qs = new URLSearchParams(location.search); if(qs.get("nuevo")){ ENLACE = {}; ENLACE_QS = location.search.slice(1).replace(/(^|&)tv=\d*/g, ""); ["id","n","cat","det","costo","precio","stock","min","foto","cod","tipo","pronto","porfoto"].forEach(function(k){ if(qs.has(k)) ENLACE[k] = sinPorcentajes(qs.get(k)); }); history.replaceState(null, "", location.pathname); } }catch(e){}
 function usarEnlace(){
  if(!ENLACE) return; var b = ENLACE; ENLACE = null;
  if(b.cat) b.cat = catNueva(b.cat);
  /* Mismo código de barras = mismo producto, aunque cambie el nombre (24-10-2026: «Trident Infinit Menta» pasó a «Peppermint»). */
  /* porfoto=1 (15-11-2026): cambiar el nombre de un producto ya cargado; se busca por su foto. */
- var ya = (b.porfoto && b.foto ? activos().filter(function(p){ return p.foto === b.foto; })[0] : null) || (b.cod && b.cod !== "auto" ? porCodigo(b.cod) : null) || activos().filter(function(p){ return normTxt(p.n) === normTxt(b.n) && normTxt(p.det) === normTxt(b.det || ""); })[0] ||
+ /* id=… (01-12-2026): el producto exacto de la planilla (las fotos subidas desde el celular no se pueden buscar por ruta). */
+ var ya = (b.id ? S.productos.filter(function(p){ return p.id === b.id; })[0] : null) || (b.porfoto && b.foto ? activos().filter(function(p){ return p.foto === b.foto; })[0] : null) || (b.cod && b.cod !== "auto" ? porCodigo(b.cod) : null) || activos().filter(function(p){ return normTxt(p.n) === normTxt(b.n) && normTxt(p.det) === normTxt(b.det || ""); })[0] ||
   /* Solo foto (27-10-2026): un enlace con foto + tipo marca como americana/nueva una prenda ya cargada. */
   (!b.n && b.foto ? activos().filter(function(p){ return p.foto === b.foto; })[0] : null);
  tab = "inv"; document.querySelectorAll("#nav button").forEach(function(x){ x.setAttribute("aria-pressed", x.dataset.tab === "inv"); }); render();
@@ -2363,6 +2370,8 @@ function usarEnlace(){
  if(ya){ var cambio = Object.assign({}, ya); ["n","cat","det","costo","precio","min","foto"].forEach(function(k){ if(b[k] !== undefined && b[k] !== "") cambio[k] = b[k]; });
   if(b.tipo) cambio.ext = Object.assign({}, ya.ext || {}, { tipo:b.tipo === "americana" ? "americana" : "nueva" });
   if(b.pronto) cambio.ext = Object.assign({}, cambio.ext || ya.ext || {}, { pronto:{ f:"" } });
+  /* stock=N (01-12-2026): deja escrito el stock nuevo en la ficha; al Guardar, la diferencia se anota como ajuste. */
+  if(b.stock !== undefined && b.stock !== "" && !isNaN(b.stock)) cambio._st = b.stock;
   toast("«" + ya.n + "» ya está en tu inventario: revisa el cambio y toca Guardar.", 5000); formProducto(cambio); return; }
  if(b.cod === "auto") b.cod = nuevoCodigo();
  /* «Llega pronto» desde el enlace (08-11-2026, Berry Cream: la dueña lo quiere en la tienda antes de tenerlo). */
