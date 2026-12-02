@@ -1491,6 +1491,8 @@ húmedo (40 gotas de su solución, como en sus rellenos), y un recuadro verde «
 frasco/bolsa cerrada y lugar fresco, «con calor, en el refrigerador», congeladas 2 meses, y días sin conservante.
 Referencias: galleta New York normal 7-10 días (sin: 3-4); mini snickerdoodles 10-14 (sin: 5-6); rellenas 7-10 (sin: 3-4).
 Las hojas se arman en HTML A4 de una sola página, se pasan a PDF y se le envían; no se suben al repo.
+Los ingredientes van **siempre en este orden: Húmedos primero, después Secos** (y al final extras: relleno, baño, cobertura),
+en las hojas y en las recetas del chat (la dueña, 02-12-2026).
 
 ## Estilo deportivo del mesón y Control Físico (desde 07-10-2026)
 
