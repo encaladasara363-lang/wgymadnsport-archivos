@@ -54,8 +54,8 @@ Sitio en vivo: https://encaladasara363-lang.github.io/wgymadnsport-archivos/
 6. **Validar** que los arrays quedaron bien formados antes de publicar
    (por ejemplo cargando el fragmento con Node y contando socios) — un
    JSON/JS mal cerrado rompe la página para todos los que la abran.
-7. **De paso, revisar los 3 meses vencidos**: cualquier socio cuya `fv` ya
-   pasó hace **3 meses o más** (meses calendario, no 90 días fijos) se saca
+7. **De paso, revisar el mes vencido**: cualquier socio cuya `fv` ya
+   pasó hace **1 mes o más** (mes calendario; desde 02-12-2026, antes 3 meses) se saca
    directo de `socios.json`, `LISTA_BASE` y `SOCIOS` en la misma tanda —
    avisando siempre nombre, apellido y hace cuánto estaba vencido (nunca en
    silencio).
