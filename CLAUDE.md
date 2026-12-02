@@ -691,7 +691,9 @@ de `socios.json` directamente, sin preguntar antes.
 - Si nadie cumple el mes, no hace falta decir nada al respecto.
 - **La lista real del mesón y la tablet es la hoja «Socios» de la planilla** (ya no hay `LISTA_BASE`/`SOCIOS` en
   `control.html`/`pantalla.html`): Claude no puede borrar filas ahí, así que además de limpiar `socios.json` hay que
-  decirle a la dueña cómo borrarlas en la hoja (ordenar por FV y borrar el bloque con FV menor al corte).
+  decirle a la dueña que toque **«🧹 Borrar vencidos +1 mes (N)»** en el mesón (`control.html`, arriba junto a «Nuevo
+  socio», 02-12-2026, la dueña: "qué enredado" ordenar la hoja): `limpiarVencidos_` borra de la hoja, uno por uno con
+  `borrarSocio`, a todo socio con fecha anterior al corte (`corteVencidos_`, mismo día del mes anterior); aparece solo si hay alguno.
 
 ### Avisos por Gmail sobre vencidos (regla permanente)
 

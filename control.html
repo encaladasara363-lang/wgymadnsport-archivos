@@ -364,6 +364,8 @@ table.socios td.acc{ text-align:right; padding-right:0; white-space:nowrap; }
 <button class="btn btn-rojo" id="bNuevoArriba" type="button" onclick="document.getElementById('bNuevo').click()">
 <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg> Nuevo socio</button>
 <!-- «Marcar salida a todos» arriba (11-11-2026, la dueña); usa el botón del panel «Ingresos de hoy», que queda escondido. -->
+<!-- 🧹 Borrar vencidos hace 1 mes o más, de un toque (02-12-2026, la dueña: "qué enredado" ordenar la hoja a mano). -->
+<button class="btn btn-rojo" id="bLimpiarVencidos" type="button" hidden onclick="limpiarVencidos_()">🧹 Borrar vencidos +1 mes</button>
 <button class="btn btn-rojo" id="bSalidaTodos" type="button" hidden onclick="var b=document.querySelector('#ingresosPanel .ing-todos');if(b&&!b.disabled)b.click()">🚪 Marcar salida a todos</button>
 <script>setInterval(function(){var o=document.querySelector("#ingresosPanel .ing-todos"),b=document.getElementById("bSalidaTodos");if(!b)return;var ver=!!(o&&!o.hidden);if(b.hidden===ver)b.hidden=!ver;if(o){if(b.textContent!=="🚪 "+o.textContent)b.textContent="🚪 "+o.textContent;b.disabled=o.disabled;}},700);</script>
 </div>
@@ -2265,7 +2267,34 @@ archivo.addEventListener("change", function(){
 document.getElementById("qLista").addEventListener("input", pintarTabla);
 document.getElementById("orden").addEventListener("change", pintarTabla);
 
-function pintar(){ pintarKpis(); pintarTabla(); pintarFeed(); }
+function pintar(){ pintarKpis(); pintarTabla(); pintarFeed(); pintarLimpiar_(); }
+/* 🧹 Vencidos hace 1 mes o más (02-12-2026, regla de la dueña: antes 3 meses). Los borra de la hoja «Socios»
+   uno por uno con borrarSocio (POST con la clave), igual que el basurero de cada fila. */
+function corteVencidos_(){ var d = new Date(hoyISO() + "T12:00:00"); var dia = d.getDate(); d.setDate(1); d.setMonth(d.getMonth() - 1);
+ var fin = new Date(d.getFullYear(), d.getMonth() + 1, 0).getDate(); d.setDate(Math.min(dia, fin));
+ return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
+function vencidosViejos_(){ var c = corteVencidos_(); return socios.filter(function(s){ return s.v && /^\d{4}-\d{2}-\d{2}$/.test(s.v) && s.v < c; }); }
+var limpiando_ = false;
+function pintarLimpiar_(){ var b = document.getElementById("bLimpiarVencidos"); if(!b || limpiando_) return;
+ var n = vencidosViejos_().length; b.hidden = !n; b.textContent = "🧹 Borrar vencidos +1 mes (" + n + ")"; }
+function limpiarVencidos_(){
+ var lista = vencidosViejos_(); if(!lista.length || limpiando_) return;
+ if(!confirm("Se van a borrar " + lista.length + " socios que vencieron antes del " + fechaCL(corteVencidos_()) + ".\n\nNo se puede deshacer. ¿Seguir?")) return;
+ var b = document.getElementById("bLimpiarVencidos"), i = 0, malos = []; limpiando_ = true; b.disabled = true;
+ (function sig(){
+  if(i >= lista.length){
+   limpiando_ = false; b.disabled = false; guardar(); pintar();
+   alert(malos.length ? "Listo. No se pudieron borrar " + malos.length + ": " + malos.join(", ") + ". Toca el botón otra vez para reintentar." : "✅ Listo: se borraron " + lista.length + " socios vencidos.");
+   return;
+  }
+  var s = lista[i++]; b.textContent = "🧹 Borrando " + i + " de " + lista.length + "…";
+  borrarSocioApi(s, function(ok, info){
+   if(ok){ var k = socios.findIndex(function(x){ return x.id === s.id; }); if(k > -1) socios.splice(k, 1); }
+   else { malos.push(s.n + " " + s.a); if(info === "sin clave"){ i = lista.length; } }
+   sig();
+  });
+ })();
+}
 
 function reloj(){
  var d = new Date();
