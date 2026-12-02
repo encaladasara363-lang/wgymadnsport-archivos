@@ -365,7 +365,7 @@ table.socios td.acc{ text-align:right; padding-right:0; white-space:nowrap; }
 <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg> Nuevo socio</button>
 <!-- «Marcar salida a todos» arriba (11-11-2026, la dueña); usa el botón del panel «Ingresos de hoy», que queda escondido. -->
 <!-- 🧹 Borrar vencidos hace 1 mes o más, de un toque (02-12-2026, la dueña: "qué enredado" ordenar la hoja a mano). -->
-<button class="btn btn-rojo" id="bLimpiarVencidos" type="button" hidden onclick="limpiarVencidos_()">🧹 Borrar vencidos +1 mes</button>
+<button class="btn btn-rojo" id="bLimpiarVencidos" type="button" hidden>🧹 Borrar vencidos +1 mes</button>
 <button class="btn btn-rojo" id="bSalidaTodos" type="button" hidden onclick="var b=document.querySelector('#ingresosPanel .ing-todos');if(b&&!b.disabled)b.click()">🚪 Marcar salida a todos</button>
 <script>setInterval(function(){var o=document.querySelector("#ingresosPanel .ing-todos"),b=document.getElementById("bSalidaTodos");if(!b)return;var ver=!!(o&&!o.hidden);if(b.hidden===ver)b.hidden=!ver;if(o){if(b.textContent!=="🚪 "+o.textContent)b.textContent="🚪 "+o.textContent;b.disabled=o.disabled;}},700);</script>
 </div>
@@ -2275,6 +2275,8 @@ function corteVencidos_(){ var d = new Date(hoyISO() + "T12:00:00"); var dia = d
  return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
 function vencidosViejos_(){ var c = corteVencidos_(); return socios.filter(function(s){ return s.v && /^\d{4}-\d{2}-\d{2}$/.test(s.v) && s.v < c; }); }
 var limpiando_ = false;
+window.limpiarVencidos_ = function(){ limpiarVencidos_(); };
+(function(){ var b = document.getElementById("bLimpiarVencidos"); if(b) b.addEventListener("click", limpiarVencidos_); })();
 function pintarLimpiar_(){ var b = document.getElementById("bLimpiarVencidos"); if(!b || limpiando_) return;
  var n = vencidosViejos_().length; b.hidden = !n; b.textContent = "🧹 Borrar vencidos +1 mes (" + n + ")"; }
 function limpiarVencidos_(){
