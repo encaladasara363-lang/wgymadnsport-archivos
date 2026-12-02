@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-14",
+ "actualizado": "2026-12-02",
  "nota": "Lista unica de socios. La leen la tarjeta virtual y todas las apps de rutina.",
  "socios": [
   {
@@ -9,14 +9,6 @@
    "plan": "Full Mensual",
    "monto": 33000,
    "fv": 46348
-  },
-  {
-   "n": "ALEXIS",
-   "a": "ACUÑA",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46290
   },
   {
    "n": "DAMARIS",
@@ -51,22 +43,6 @@
    "fv": 46340
   },
   {
-   "n": "PABLO",
-   "a": "AGUILERA",
-   "rut": "Sin Rut",
-   "plan": "Estudiante Profesor",
-   "monto": 28000,
-   "fv": 46298
-  },
-  {
-   "n": "ANTONELLA",
-   "a": "AGUIRRE",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46290
-  },
-  {
    "n": "CLAUDIA",
    "a": "ALARCON",
    "rut": "Sin Rut",
@@ -89,30 +65,6 @@
    "plan": "Full Mensual",
    "monto": 33000,
    "fv": 46348
-  },
-  {
-   "n": "JOAQUIN",
-   "a": "ALBAYAY",
-   "rut": "Sin Rut",
-   "plan": "Estudiante Profesor",
-   "monto": 28000,
-   "fv": 46277
-  },
-  {
-   "n": "FRANCHESCA",
-   "a": "ALCAYAGA",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46261
-  },
-  {
-   "n": "BRAYAN",
-   "a": "ALVAREZ",
-   "rut": "Sin Rut",
-   "plan": "Tres Veces a La Semana",
-   "monto": 28000,
-   "fv": 46295
   },
   {
    "n": "DEMIAN",
@@ -147,53 +99,12 @@
    "fv": 46364
   },
   {
-   "n": "KEIDY",
-   "a": "ANDRADE",
-   "rut": "Sin Rut",
-   "plan": "Estudiante Profesor",
-   "monto": 28000,
-   "fv": 46304,
-   "medId": "a7e8c196"
-  },
-  {
-   "n": "NATALIA",
-   "a": "ANDRADE",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46324
-  },
-  {
-   "n": "ALANYS",
-   "a": "ANDRADES",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46316
-  },
-  {
-   "n": "NATALIA",
-   "a": "ANDRADES",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46324
-  },
-  {
    "n": "VICTORIA",
    "a": "ANGEL",
    "rut": "Sin Rut",
    "plan": "Funcionario Público",
    "monto": 28000,
    "fv": 46358
-  },
-  {
-   "n": "MARIA",
-   "a": "ANTONIETA",
-   "rut": "Sin Rut",
-   "plan": "Pase Diario",
-   "monto": 4000,
-   "fv": 46318
   },
   {
    "n": "ALEX",
@@ -209,7 +120,7 @@
    "rut": "Sin Rut",
    "plan": "Estudiante Profesor",
    "monto": 28000,
-   "fv": 46354,
+   "fv": 46386,
    "medId": "1c6b6756"
   },
   {
@@ -218,7 +129,7 @@
    "rut": "Sin Rut",
    "plan": "Full Mensual",
    "monto": 33000,
-   "fv": 46318
+   "fv": 46372
   },
   {
    "n": "ALONSO",
@@ -251,7 +162,7 @@
    "rut": "Sin Rut",
    "plan": "Mensual Turno",
    "monto": 23000,
-   "fv": 46335
+   "fv": 46375
   },
   {
    "n": "JUAN",
@@ -262,20 +173,12 @@
    "fv": 46339
   },
   {
-   "n": "PAULINA",
-   "a": "ARAYA",
-   "rut": "Sin Rut",
-   "plan": "Funcionario Público",
-   "monto": 28000,
-   "fv": 46295
-  },
-  {
    "n": "SEBASTIAN",
    "a": "ARAYA",
    "rut": "Sin Rut",
    "plan": "Full Mensual",
    "monto": 33000,
-   "fv": 46340
+   "fv": 46386
   },
   {
    "n": "NICOLE",
@@ -283,7 +186,7 @@
    "rut": "Sin Rut",
    "plan": "Estudiante Profesor",
    "monto": 28000,
-   "fv": 46336
+   "fv": 46381
   },
   {
    "n": "CHRISTIAN",
@@ -292,14 +195,6 @@
    "plan": "Estudiante Profesor",
    "monto": 28000,
    "fv": 46355
-  },
-  {
-   "n": "KRIHSHNA",
-   "a": "ARTEAGA",
-   "rut": "Sin Rut",
-   "plan": "Pase Diario",
-   "monto": 4000,
-   "fv": 46302
   },
   {
    "n": "EMELY",
@@ -315,7 +210,7 @@
    "rut": "Sin Rut",
    "plan": "Tres Veces a La Semana",
    "monto": 28000,
-   "fv": 46353
+   "fv": 46388
   },
   {
    "n": "JOSE",
@@ -332,15 +227,6 @@
    "plan": "Full Mensual",
    "monto": 33000,
    "fv": 46335
-  },
-  {
-   "n": "CELINDA",
-   "a": "BARJA",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46309,
-   "medId": "a2ee2e98"
   },
   {
    "n": "CAMILA",
@@ -366,14 +252,6 @@
    "monto": 28000,
    "fv": 46342,
    "medId": "f61857aa"
-  },
-  {
-   "n": "VICTORIA",
-   "a": "BEROIZA",
-   "rut": "Sin Rut",
-   "plan": "Estudiante Profesor",
-   "monto": 28000,
-   "fv": 46292
   },
   {
    "n": "KEVIN",
@@ -422,15 +300,7 @@
    "rut": "Sin Rut",
    "plan": "Mensual Turno",
    "monto": 23000,
-   "fv": 46355
-  },
-  {
-   "n": "BETSY",
-   "a": "BRIONES",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46277
+   "fv": 46385
   },
   {
    "n": "HUGO",
@@ -439,38 +309,6 @@
    "plan": "Mensual Turno",
    "monto": 23000,
    "fv": 46365
-  },
-  {
-   "n": "MATTIAS",
-   "a": "BROWN",
-   "rut": "Sin Rut",
-   "plan": "Estudiante Profesor",
-   "monto": 28000,
-   "fv": 46296
-  },
-  {
-   "n": "FANY",
-   "a": "BUNTIN",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46316
-  },
-  {
-   "n": "FANNY",
-   "a": "BUNTING",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46316
-  },
-  {
-   "n": "CLAUDIO",
-   "a": "BUSTAMANTE",
-   "rut": "Sin Rut",
-   "plan": "Plan Semanal",
-   "monto": 15000,
-   "fv": 46272
   },
   {
    "n": "DARWIN",
@@ -518,7 +356,7 @@
    "rut": "Sin Rut",
    "plan": "Mensual Turno",
    "monto": 23000,
-   "fv": 46336
+   "fv": 46373
   },
   {
    "n": "IAN",
@@ -537,28 +375,12 @@
    "fv": 46353
   },
   {
-   "n": "CHRISTIAN",
-   "a": "CAMPOS",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46290
-  },
-  {
    "n": "IGNACIO",
    "a": "CANDIA",
    "rut": "Sin Rut",
    "plan": "Mensual Turno",
    "monto": 23000,
-   "fv": 46341
-  },
-  {
-   "n": "JUAN",
-   "a": "CARLOS",
-   "rut": "Sin Rut",
-   "plan": "Pase Diario",
-   "monto": 4000,
-   "fv": 46318
+   "fv": 46375
   },
   {
    "n": "CATALINA",
@@ -569,37 +391,12 @@
    "fv": 46365
   },
   {
-   "n": "JESSICA",
-   "a": "CARMONA",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46316,
-   "medId": "10c755c8"
-  },
-  {
    "n": "RODRIGO",
    "a": "CARMONA",
    "rut": "Sin Rut",
    "plan": "Estudiante Profesor",
    "monto": 28000,
-   "fv": 46349
-  },
-  {
-   "n": "ANGIE",
-   "a": "CARRASCO",
-   "rut": "Sin Rut",
-   "plan": "Estudiante Profesor",
-   "monto": 28000,
-   "fv": 46320
-  },
-  {
-   "n": "JAVIERA",
-   "a": "CARRASCO",
-   "rut": "Sin Rut",
-   "plan": "Plan Semanal",
-   "monto": 15000,
-   "fv": 46272
+   "fv": 46381
   },
   {
    "n": "JORGE",
@@ -610,20 +407,12 @@
    "fv": 46342
   },
   {
-   "n": "MILENKA",
-   "a": "CARRASCO",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46293
-  },
-  {
    "n": "CAROLINA",
    "a": "CARVAJAL",
    "rut": "Sin Rut",
    "plan": "Full Mensual",
    "monto": 33000,
-   "fv": 46365
+   "fv": 46396
   },
   {
    "n": "DANIELA",
@@ -666,14 +455,6 @@
    "fv": 46364
   },
   {
-   "n": "GISELA",
-   "a": "CASTILLO",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46275
-  },
-  {
    "n": "ANDREA",
    "a": "CASTRO",
    "rut": "Sin Rut",
@@ -682,44 +463,12 @@
    "fv": 46361
   },
   {
-   "n": "KATHIA",
-   "a": "CEBEÑO",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46322
-  },
-  {
-   "n": "KATHIA",
-   "a": "CEDEÑO",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46322
-  },
-  {
-   "n": "JORDAN",
-   "a": "CERDA",
-   "rut": "Sin Rut",
-   "plan": "Pase Diario",
-   "monto": 4000,
-   "fv": 46300
-  },
-  {
    "n": "SHOVHIT",
    "a": "CHANDRA",
    "rut": "Sin Rut",
    "plan": "Full Mensual",
    "monto": 33000,
    "fv": 46345
-  },
-  {
-   "n": "JOSE",
-   "a": "CHOCK",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46275
   },
   {
    "n": "ALVARO",
@@ -746,14 +495,6 @@
    "fv": 46346
   },
   {
-   "n": "FAVIO",
-   "a": "CLAVELO",
-   "rut": "Sin Rut",
-   "plan": "Funcionario Público",
-   "monto": 28000,
-   "fv": 46259
-  },
-  {
    "n": "ULISES",
    "a": "CONDORI",
    "rut": "Sin Rut",
@@ -767,7 +508,7 @@
    "rut": "Sin Rut",
    "plan": "Mensual Tercera Edad",
    "monto": 23000,
-   "fv": 46354
+   "fv": 46386
   },
   {
    "n": "HECTOR",
@@ -783,15 +524,7 @@
    "rut": "Sin Rut",
    "plan": "Mensual Turno",
    "monto": 23000,
-   "fv": 46353
-  },
-  {
-   "n": "MAXIMILIANO",
-   "a": "CONTRERAS",
-   "rut": "Sin Rut",
-   "plan": "Estudiante Profesor",
-   "monto": 28000,
-   "fv": 46316
+   "fv": 46386
   },
   {
    "n": "MARIA",
@@ -807,7 +540,7 @@
    "rut": "Sin Rut",
    "plan": "Full Mensual",
    "monto": 33000,
-   "fv": 46347
+   "fv": 46379
   },
   {
    "n": "DANIEL",
@@ -834,14 +567,6 @@
    "fv": 46356
   },
   {
-   "n": "SONIA",
-   "a": "CUBA",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46248
-  },
-  {
    "n": "ANDREA",
    "a": "CUELLA",
    "rut": "Sin Rut",
@@ -850,60 +575,12 @@
    "fv": 46332
   },
   {
-   "n": "CAROLINA",
-   "a": "CUELLA",
-   "rut": "Sin Rut",
-   "plan": "Funcionario Público",
-   "monto": 28000,
-   "fv": 46265
-  },
-  {
-   "n": "RODRIGO",
-   "a": "CUELLA",
-   "rut": "Sin Rut",
-   "plan": "Pase Diario",
-   "monto": 4000,
-   "fv": 46307
-  },
-  {
-   "n": "DARKKO",
-   "a": "CUELLAR",
-   "rut": "Sin Rut",
-   "plan": "Pase Diario",
-   "monto": 4000,
-   "fv": 46298
-  },
-  {
-   "n": "VALENTINA",
-   "a": "CUELLAR",
-   "rut": "Sin Rut",
-   "plan": "Estudiante Profesor",
-   "monto": 28000,
-   "fv": 46317
-  },
-  {
    "n": "RODRIGO",
    "a": "CUELLO",
    "rut": "Sin Rut",
    "plan": "Mensual Turno",
    "monto": 23000,
    "fv": 46342
-  },
-  {
-   "n": "MILAN",
-   "a": "CVITANIC",
-   "rut": "Sin Rut",
-   "plan": "Estudiante Profesor",
-   "monto": 28000,
-   "fv": 46266
-  },
-  {
-   "n": "TOMISLAV",
-   "a": "CVITANIC",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46266
   },
   {
    "n": "ALEJANDRA",
@@ -919,7 +596,7 @@
    "rut": "Sin Rut",
    "plan": "Estudiante Profesor",
    "monto": 28000,
-   "fv": 46345
+   "fv": 46379
   },
   {
    "n": "ALEJANDRA",
@@ -972,36 +649,12 @@
    "medId": "b72be41d"
   },
   {
-   "n": "WILLI",
-   "a": "ENCALADA",
-   "rut": "Sin Rut",
-   "plan": "Pase Diario",
-   "monto": 4000,
-   "fv": 46307
-  },
-  {
-   "n": "ALDO",
-   "a": "ENCINA",
-   "rut": "Sin Rut",
-   "plan": "Mensual Turno",
-   "monto": 23000,
-   "fv": 46269
-  },
-  {
-   "n": "YESSICA",
-   "a": "ESCALERA",
-   "rut": "Sin Rut",
-   "plan": "Mensual Turno",
-   "monto": 23000,
-   "fv": 46264
-  },
-  {
    "n": "JUAN",
    "a": "ESCALONA",
    "rut": "Sin Rut",
    "plan": "Estudiante Profesor",
    "monto": 28000,
-   "fv": 46349
+   "fv": 46380
   },
   {
    "n": "JOSEFA",
@@ -1010,14 +663,6 @@
    "plan": "Mensual Turno",
    "monto": 23000,
    "fv": 46365
-  },
-  {
-   "n": "BENJAMIN",
-   "a": "ESPINOZA",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46317
   },
   {
    "n": "JHON",
@@ -1041,7 +686,7 @@
    "rut": "Sin Rut",
    "plan": "Estudiante Profesor",
    "monto": 28000,
-   "fv": 46352,
+   "fv": 46386,
    "medId": "a4206a00"
   },
   {
@@ -1051,15 +696,6 @@
    "plan": "Full Mensual",
    "monto": 33000,
    "fv": 46334
-  },
-  {
-   "n": "CLAUDIA",
-   "a": "FERNANDEZ",
-   "rut": "Sin Rut",
-   "plan": "Funcionario Público",
-   "monto": 28000,
-   "fv": 46303,
-   "medId": "cc71d37d"
   },
   {
    "n": "DANIEL",
@@ -1078,28 +714,12 @@
    "fv": 46358
   },
   {
-   "n": "PAOLA",
-   "a": "FERRER",
-   "rut": "Sin Rut",
-   "plan": "Estudiante Profesor",
-   "monto": 28000,
-   "fv": 46290
-  },
-  {
    "n": "DANA",
    "a": "FIGUEROA",
    "rut": "Sin Rut",
    "plan": "Funcionario Público",
    "monto": 28000,
    "fv": 46331
-  },
-  {
-   "n": "ROBERTO",
-   "a": "FIGUEROA",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46269
   },
   {
    "n": "BENJAMIN",
@@ -1143,52 +763,12 @@
    "fv": 46368
   },
   {
-   "n": "DEBORA",
-   "a": "GAJARDO",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46261
-  },
-  {
-   "n": "CAMILO",
-   "a": "GALLEGILLOS",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46250
-  },
-  {
-   "n": "LUIS",
-   "a": "GARCIA",
-   "rut": "Sin Rut",
-   "plan": "Estudiante Profesor",
-   "monto": 28000,
-   "fv": 46277
-  },
-  {
    "n": "ROSALIA",
    "a": "GARMENDIA",
    "rut": "Sin Rut",
    "plan": "Plan Especial",
    "monto": 20000,
-   "fv": 46349
-  },
-  {
-   "n": "BENJAMIN",
-   "a": "GODOY",
-   "rut": "Sin Rut",
-   "plan": "Mensual Turno",
-   "monto": 23000,
-   "fv": 46257
-  },
-  {
-   "n": "JENNY",
-   "a": "GOMEZ",
-   "rut": "Sin Rut",
-   "plan": "Mensual Turno",
-   "monto": 23000,
-   "fv": 46295
+   "fv": 46379
   },
   {
    "n": "KATHERINE",
@@ -1196,7 +776,7 @@
    "rut": "Sin Rut",
    "plan": "Full Mensual",
    "monto": 33000,
-   "fv": 46356
+   "fv": 46386
   },
   {
    "n": "EMILIANO",
@@ -1214,14 +794,6 @@
    "monto": 28000,
    "fv": 46358,
    "medId": "7a66e512"
-  },
-  {
-   "n": "SERGIO",
-   "a": "GUAPA",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46272
   },
   {
    "n": "GUISELA",
@@ -1245,7 +817,7 @@
    "rut": "Sin Rut",
    "plan": "Estudiante Profesor",
    "monto": 28000,
-   "fv": 46335,
+   "fv": 46373,
    "medId": "fe117710"
   },
   {
@@ -1297,29 +869,13 @@
    "fv": 46339
   },
   {
-   "n": "MARIA JOSE",
-   "a": "HERNANDEZ",
-   "rut": "Sin Rut",
-   "plan": "Tres Veces a La Semana",
-   "monto": 28000,
-   "fv": 46295
-  },
-  {
    "n": "VALENTINA",
    "a": "HERNANDEZ",
    "rut": "Sin Rut",
    "plan": "Estudiante Profesor",
    "monto": 28000,
-   "fv": 46347,
+   "fv": 46379,
    "medId": "acd1c299"
-  },
-  {
-   "n": "ARACELY",
-   "a": "HERRERA",
-   "rut": "Sin Rut",
-   "plan": "Mensual Turno",
-   "monto": 23000,
-   "fv": 46297
   },
   {
    "n": "ISABEL",
@@ -1327,31 +883,7 @@
    "rut": "Sin Rut",
    "plan": "Full Mensual",
    "monto": 33000,
-   "fv": 46342
-  },
-  {
-   "n": "MARIA",
-   "a": "HERRERA",
-   "rut": "Sin Rut",
-   "plan": "Mensual Turno",
-   "monto": 23000,
-   "fv": 46253
-  },
-  {
-   "n": "NICOLE",
-   "a": "HERRERA",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46275
-  },
-  {
-   "n": "NINA",
-   "a": "HERRERA",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46275
+   "fv": 46375
   },
   {
    "n": "LUISA",
@@ -1359,7 +891,7 @@
    "rut": "Sin Rut",
    "plan": "Full Mensual",
    "monto": 33000,
-   "fv": 46340
+   "fv": 46372
   },
   {
    "n": "JUAN",
@@ -1370,20 +902,12 @@
    "fv": 46331
   },
   {
-   "n": "WENDY",
-   "a": "HUAYTA",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46277
-  },
-  {
    "n": "CHRISTIAN",
    "a": "IBACETA",
    "rut": "Sin Rut",
    "plan": "Mensual Turno",
    "monto": 23000,
-   "fv": 46317
+   "fv": 46386
   },
   {
    "n": "KATHERINE",
@@ -1391,23 +915,7 @@
    "rut": "Sin Rut",
    "plan": "Estudiante Profesor",
    "monto": 28000,
-   "fv": 46339
-  },
-  {
-   "n": "EINER",
-   "a": "JAIMES",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46289
-  },
-  {
-   "n": "AGUSTIN",
-   "a": "JERONIMO",
-   "rut": "Sin Rut",
-   "plan": "Estudiante Profesor",
-   "monto": 28000,
-   "fv": 46320
+   "fv": 46386
   },
   {
    "n": "FRANCISCA",
@@ -1419,27 +927,11 @@
   },
   {
    "n": "MARIA",
-   "a": "JOSE",
-   "rut": "Sin Rut",
-   "plan": "Pase Diario",
-   "monto": 4000,
-   "fv": 46319
-  },
-  {
-   "n": "MARIA",
    "a": "JOSE RODRIGUEZ",
    "rut": "Sin Rut",
    "plan": "Full Mensual",
    "monto": 33000,
    "fv": 46362
-  },
-  {
-   "n": "MARIA",
-   "a": "JUANA",
-   "rut": "Sin Rut",
-   "plan": "Pase Diario",
-   "monto": 4000,
-   "fv": 46307
   },
   {
    "n": "CAMILA",
@@ -1455,7 +947,7 @@
    "rut": "Sin Rut",
    "plan": "Mensual Turno",
    "monto": 23000,
-   "fv": 46343
+   "fv": 46380
   },
   {
    "n": "KRYS",
@@ -1487,7 +979,7 @@
    "rut": "Sin Rut",
    "plan": "Mensual Turno",
    "monto": 23000,
-   "fv": 46354
+   "fv": 46384
   },
   {
    "n": "JUAN",
@@ -1496,22 +988,6 @@
    "plan": "Mensual Turno",
    "monto": 23000,
    "fv": 46333
-  },
-  {
-   "n": "ANTONELLA",
-   "a": "LLANQUE",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46248
-  },
-  {
-   "n": "ELIZABETH",
-   "a": "LLIULLI",
-   "rut": "Sin Rut",
-   "plan": "Tres Veces a La Semana",
-   "monto": 28000,
-   "fv": 46285
   },
   {
    "n": "MARLEN",
@@ -1538,30 +1014,6 @@
    "fv": 46341
   },
   {
-   "n": "GLORIA",
-   "a": "LOPEZ",
-   "rut": "Sin Rut",
-   "plan": "Tres Veces a La Semana",
-   "monto": 28000,
-   "fv": 46309
-  },
-  {
-   "n": "LUNA",
-   "a": "LOPEZ",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46269
-  },
-  {
-   "n": "MILAGROS",
-   "a": "LOPEZ",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46261
-  },
-  {
    "n": "PAMELA",
    "a": "LOPEZ",
    "rut": "Sin Rut",
@@ -1576,14 +1028,6 @@
    "plan": "Mensual Tercera Edad",
    "monto": 23000,
    "fv": 46361
-  },
-  {
-   "n": "JOSE",
-   "a": "LUIS",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46310
   },
   {
    "n": "VALERIA",
@@ -1602,36 +1046,12 @@
    "fv": 46331
   },
   {
-   "n": "NEGRO",
-   "a": "MAMANI",
-   "rut": "Sin Rut",
-   "plan": "Pase Diario",
-   "monto": 4000,
-   "fv": 46307
-  },
-  {
-   "n": "RICARDO",
-   "a": "MAMANNI",
-   "rut": "Sin Rut",
-   "plan": "Estudiante Profesor",
-   "monto": 28000,
-   "fv": 46264
-  },
-  {
    "n": "ANA",
    "a": "MARIA GONZALEZ",
    "rut": "Sin Rut",
    "plan": "Mensual Tercera Edad",
    "monto": 23000,
-   "fv": 46352
-  },
-  {
-   "n": "CLAUDIA",
-   "a": "MARIN",
-   "rut": "Sin Rut",
-   "plan": "Estudiante Profesor",
-   "monto": 28000,
-   "fv": 46316
+   "fv": 46382
   },
   {
    "n": "CONSTANZA",
@@ -1658,31 +1078,6 @@
    "fv": 46356
   },
   {
-   "n": "FERNANDA",
-   "a": "MARTINEZ",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46289
-  },
-  {
-   "n": "IDALBA",
-   "a": "MARTINEZ",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46277,
-   "medId": "94bbbba8"
-  },
-  {
-   "n": "LUIS",
-   "a": "MARTINEZ",
-   "rut": "Sin Rut",
-   "plan": "Mensual Tercera Edad",
-   "monto": 23000,
-   "fv": 46321
-  },
-  {
    "n": "LUISA",
    "a": "MARTINEZ",
    "rut": "Sin Rut",
@@ -1707,38 +1102,6 @@
    "fv": 46358
   },
   {
-   "n": "MATIA",
-   "a": "MEJIAS",
-   "rut": "Sin Rut",
-   "plan": "Pase Diario",
-   "monto": 4000,
-   "fv": 46301
-  },
-  {
-   "n": "MATIAS",
-   "a": "MEJIAS",
-   "rut": "Sin Rut",
-   "plan": "Pase Diario",
-   "monto": 4000,
-   "fv": 46303
-  },
-  {
-   "n": "FRANSISCA",
-   "a": "MIRANDA",
-   "rut": "Sin Rut",
-   "plan": "Pase Diario",
-   "monto": 4000,
-   "fv": 46316
-  },
-  {
-   "n": "GABRIEL",
-   "a": "MOLINA",
-   "rut": "Sin Rut",
-   "plan": "Mensual Turno",
-   "monto": 23000,
-   "fv": 46291
-  },
-  {
    "n": "RODRIGO",
    "a": "MOLINA",
    "rut": "Sin Rut",
@@ -1753,14 +1116,6 @@
    "plan": "Full Mensual",
    "monto": 33000,
    "fv": 46361
-  },
-  {
-   "n": "MIGUEL",
-   "a": "MONSALVES",
-   "rut": "Sin Rut",
-   "plan": "Mensual Turno",
-   "monto": 23000,
-   "fv": 46261
   },
   {
    "n": "ISIDRO",
@@ -1779,29 +1134,12 @@
    "fv": 46352
   },
   {
-   "n": "MONICA",
-   "a": "MONTEROS",
-   "rut": "Sin Rut",
-   "plan": "Tres Veces a La Semana",
-   "monto": 28000,
-   "fv": 46310,
-   "medId": "40bf815f"
-  },
-  {
-   "n": "CARLA",
-   "a": "MORALES",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46257
-  },
-  {
    "n": "EDITA",
    "a": "MORALES",
    "rut": "Sin Rut",
    "plan": "Estudiante Profesor",
    "monto": 28000,
-   "fv": 46338
+   "fv": 46374
   },
   {
    "n": "EYMILEE",
@@ -1809,7 +1147,7 @@
    "rut": "Sin Rut",
    "plan": "Full Mensual",
    "monto": 33000,
-   "fv": 46336
+   "fv": 46386
   },
   {
    "n": "NATACHA",
@@ -1820,14 +1158,6 @@
    "fv": 46342
   },
   {
-   "n": "TRAYSI",
-   "a": "MUÑOZ",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46254
-  },
-  {
    "n": "GERSON",
    "a": "NAIL",
    "rut": "Sin Rut",
@@ -1836,29 +1166,13 @@
    "fv": 46342
   },
   {
-   "n": "ANDRES",
-   "a": "NAVEA",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46321
-  },
-  {
    "n": "DANAE",
    "a": "NECULPAN",
    "rut": "Sin Rut",
    "plan": "Estudiante Profesor",
    "monto": 28000,
-   "fv": 46347,
+   "fv": 46379,
    "medId": "5a2fce06"
-  },
-  {
-   "n": "HELMUT",
-   "a": "NIEDMANN",
-   "rut": "Sin Rut",
-   "plan": "Estudiante Profesor",
-   "monto": 28000,
-   "fv": 46325
   },
   {
    "n": "SIMON",
@@ -1867,14 +1181,6 @@
    "plan": "Estudiante Profesor",
    "monto": 28000,
    "fv": 46331
-  },
-  {
-   "n": "MICHAEL",
-   "a": "NUÑEZ",
-   "rut": "Sin Rut",
-   "plan": "Pase Diario",
-   "monto": 4000,
-   "fv": 46300
   },
   {
    "n": "VALENTINA",
@@ -1925,14 +1231,6 @@
    "fv": 46336
   },
   {
-   "n": "ALEXANDER",
-   "a": "ONTANEDA",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46323
-  },
-  {
    "n": "MAURICIO",
    "a": "ONTANEDA",
    "rut": "Sin Rut",
@@ -1971,15 +1269,6 @@
    "plan": "Full Mensual",
    "monto": 33000,
    "fv": 46358
-  },
-  {
-   "n": "BELEN",
-   "a": "OSES",
-   "rut": "Sin Rut",
-   "plan": "Estudiante Profesor",
-   "monto": 28000,
-   "fv": 46310,
-   "medId": "4d1d42ab"
   },
   {
    "n": "MARIA",
@@ -2023,38 +1312,6 @@
    "fv": 46371
   },
   {
-   "n": "ARACELY",
-   "a": "PANIAGUA",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46258
-  },
-  {
-   "n": "MARTINA",
-   "a": "PAREDES",
-   "rut": "Sin Rut",
-   "plan": "Estudiante Profesor",
-   "monto": 28000,
-   "fv": 46324
-  },
-  {
-   "n": "TANYA",
-   "a": "PAULSEN",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46307
-  },
-  {
-   "n": "ANDRES",
-   "a": "PAVES",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46299
-  },
-  {
    "n": "ANDRES",
    "a": "PAVEZ",
    "rut": "Sin Rut",
@@ -2063,20 +1320,12 @@
    "fv": 46342
   },
   {
-   "n": "YANETH",
-   "a": "PERCCA",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46261
-  },
-  {
    "n": "ALAN",
    "a": "PEREIRA",
    "rut": "Sin Rut",
    "plan": "Funcionario Público",
    "monto": 28000,
-   "fv": 46327
+   "fv": 46372
   },
   {
    "n": "ANTONIO",
@@ -2087,28 +1336,12 @@
    "fv": 46365
   },
   {
-   "n": "JIMENA",
-   "a": "PEREZ",
-   "rut": "Sin Rut",
-   "plan": "Pase Diario",
-   "monto": 4000,
-   "fv": 46309
-  },
-  {
    "n": "LUIS",
    "a": "PEREZ",
    "rut": "Sin Rut",
    "plan": "Full Mensual",
    "monto": 33000,
    "fv": 46358
-  },
-  {
-   "n": "CAMILA",
-   "a": "PEÑA",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46269
   },
   {
    "n": "JEAN",
@@ -2120,22 +1353,6 @@
    "medId": "f3c9a58d"
   },
   {
-   "n": "YAJAIRA",
-   "a": "PINEDA",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46275
-  },
-  {
-   "n": "PABLO",
-   "a": "PINO",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46324
-  },
-  {
    "n": "CRISTOBAL",
    "a": "PIZARRO",
    "rut": "Sin Rut",
@@ -2144,29 +1361,12 @@
    "fv": 46358
   },
   {
-   "n": "GABRIEL",
-   "a": "PIÑOL",
-   "rut": "Sin Rut",
-   "plan": "Mensual Turno",
-   "monto": 23000,
-   "fv": 46303
-  },
-  {
    "n": "MILLARAY",
    "a": "PLAZA",
    "rut": "Sin Rut",
    "plan": "Full Mensual",
    "monto": 33000,
-   "fv": 46339
-  },
-  {
-   "n": "RODRIGO",
-   "a": "PLAZA",
-   "rut": "Sin Rut",
-   "plan": "Tres Veces a La Semana",
-   "monto": 28000,
-   "fv": 46302,
-   "medId": "412609ba"
+   "fv": 46372
   },
   {
    "n": "CLAUDIA",
@@ -2190,15 +1390,7 @@
    "rut": "Sin Rut",
    "plan": "Full Mensual",
    "monto": 33000,
-   "fv": 46348
-  },
-  {
-   "n": "IVAN",
-   "a": "POZHO",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46275
+   "fv": 46380
   },
   {
    "n": "DIEGO",
@@ -2217,20 +1409,12 @@
    "fv": 46369
   },
   {
-   "n": "MICHEL",
-   "a": "QUINZACARA",
-   "rut": "Sin Rut",
-   "plan": "Mensual Turno",
-   "monto": 23000,
-   "fv": 46265
-  },
-  {
    "n": "ALAN",
    "a": "RAMIREZ",
    "rut": "Sin Rut",
    "plan": "Estudiante Profesor",
    "monto": 28000,
-   "fv": 46320
+   "fv": 46381
   },
   {
    "n": "MARYORY",
@@ -2242,44 +1426,12 @@
    "medId": "54a207db"
   },
   {
-   "n": "MAURICIO",
-   "a": "RAMIREZ",
-   "rut": "Sin Rut",
-   "plan": "Mensual Turno",
-   "monto": 23000,
-   "fv": 46327
-  },
-  {
-   "n": "MAYORI",
-   "a": "RAMIREZ",
-   "rut": "Sin Rut",
-   "plan": "Tres Veces a La Semana",
-   "monto": 28000,
-   "fv": 46269
-  },
-  {
    "n": "OBRAIN",
    "a": "RAMIREZ",
    "rut": "Sin Rut",
    "plan": "Mensual Turno",
    "monto": 23000,
-   "fv": 46367
-  },
-  {
-   "n": "CLAUDIA",
-   "a": "RAMOS",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46277
-  },
-  {
-   "n": "SARAH",
-   "a": "RAMOS",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46277
+   "fv": 46368
   },
   {
    "n": "ASLY",
@@ -2290,28 +1442,12 @@
    "fv": 46359
   },
   {
-   "n": "SAMUEL",
-   "a": "REES",
-   "rut": "Sin Rut",
-   "plan": "Full Mensual",
-   "monto": 33000,
-   "fv": 46275
-  },
-  {
    "n": "JUAN",
    "a": "REYES",
    "rut": "Sin Rut",
    "plan": "Mensual Turno",
    "monto": 23000,
-   "fv": 46339
-  },
-  {
-   "n": "LUIS",
-   "a": "RIOS",
-   "rut": "Sin Rut",
-   "plan": "Mensual Turno",
-   "monto": 23000,
-   "fv": 46318
+   "fv": 46372
   },
   {
    "n": "DANIEL",
@@ -2319,7 +1455,7 @@
    "rut": "Sin Rut",
    "plan": "Full Mensual",
    "monto": 33000,
-   "fv": 46339
+   "fv": 46372
   },
   {
    "n": "SEBASTIAN",
@@ -2359,7 +1495,7 @@
    "rut": "Sin Rut",
    "plan": "Tres Veces a La Semana",
    "monto": 28000,
-   "fv": 46340
+   "fv": 46372
   },
   {
    "n": "MARGARITA",
@@ -2367,24 +1503,7 @@
    "rut": "Sin Rut",
    "plan": "Plan Semanal",
    "monto": 15000,
-   "fv": 46344
-  },
-  {
-   "n": "VALENTINA",
-   "a": "RODRIGUEZ",
-   "rut": "Sin Rut",
-   "plan": "Estudiante Profesor",
-   "monto": 28000,
-   "fv": 46323,
-   "medId": "c4f25509"
-  },
-  {
-   "n": "ALERSON",
-   "a": "ROJAS",
-   "rut": "Sin Rut",
-   "plan": "Pase Diario",
-   "monto": 4000,
-   "fv": 46298
+   "fv": 46357
   },
   {
    "n": "ANDREA",
@@ -2392,7 +1511,7 @@
    "rut": "Sin Rut",
    "plan": "Tres Veces a La Semana",
    "monto": 28000,
-   "fv": 46352
+   "fv": 46388
   },
   {
    "n": "ANTONIA",
@@ -2428,14 +1547,6 @@
    "fv": 46336
   },
   {
-   "n": "LUIS",
-   "a": "ROMO",
-   "rut": "Sin Rut",
-   "plan": "Mensual Turno",
-   "monto": 23000,
-   "fv": 46297
-  },
-  {
    "n": "JOSEFA",
    "a": "RONDON",
    "rut": "Sin Rut",
@@ -2460,20 +1571,12 @@
    "fv": 46340
   },
   {
-   "n": "NATALIA",
-   "a": "ROZAS",
-   "rut": "Sin Rut",
-   "plan": "Funcionario Público",
-   "monto": 28000,
-   "fv": 46317
-  },
-  {
    "n": "LUCAS",
    "a": "RUIZ",
    "rut": "Sin Rut",
    "plan": "Estudiante Profesor",
    "monto": 28000,
-   "fv": 46336
+   "fv": 46372
   },
   {
    "n": "SAMUEL",
@@ -2481,15 +1584,7 @@
    "rut": "Sin Rut",
    "plan": "Full Mensual",
    "monto": 33000,
-   "fv": 46339
-  },
-  {
-   "n": "GABRIEL",
-   "a": "RUZ",
-   "rut": "Sin Rut",
-   "plan": "Mensual Turno",
-   "monto": 23000,
-   "fv": 46258
+   "fv": 46386
   },
   {
    "n": "ALVARO",
@@ -2517,22 +1612,6 @@
    "medId": "8136cbfd"
   },
   {
-   "n": "DIEGO",
-   "a": "SALAZAR",
-   "rut": "Sin Rut",
-   "plan": "Mensual Turno",
-   "monto": 23000,
-   "fv": 46265
-  },
-  {
-   "n": "NINA",
-   "a": "SALAZAR",
-   "rut": "Sin Rut",
-   "plan": "Tres Veces a La Semana",
-   "monto": 28000,
-   "fv": 46251
-  },
-  {
    "n": "JONATHAN",
    "a": "SALDIAS",
    "rut": "Sin Rut",
@@ -2557,20 +1636,12 @@
    "fv": 46358
   },
   {
-   "n": "ANA MARIA",
-   "a": "SANABRIA",
-   "rut": "Sin Rut",
-   "plan": "Tres Veces a La Semana",
-   "monto": 28000,
-   "fv": 46295
-  },
-  {
    "n": "SHARAY",
    "a": "SANCHEZ",
    "rut": "Sin Rut",
    "plan": "Estudiante Profesor",
    "monto": 28000,
-   "fv": 46348
+   "fv": 46380
   },
   {
    "n": "DARINKA",
@@ -2578,7 +1649,7 @@
    "rut": "Sin Rut",
    "plan": "Funcionario Público",
    "monto": 28000,
-   "fv": 46354
+   "fv": 46386
   },
   {
    "n": "MARIA",
@@ -2586,7 +1657,7 @@
    "rut": "Sin Rut",
    "plan": "Full Mensual",
    "monto": 33000,
-   "fv": 46347
+   "fv": 46379
   },
   {
    "n": "LUDJAN",
@@ -2594,7 +1665,7 @@
    "rut": "Sin Rut",
    "plan": "Estudiante Profesor",
    "monto": 28000,
-   "fv": 46338
+   "fv": 46372
   },
   {
    "n": "CAMILA",
@@ -2610,7 +1681,7 @@
    "rut": "Sin Rut",
    "plan": "Tres Veces a La Semana",
    "monto": 28000,
-   "fv": 46352
+   "fv": 46382
   },
   {
    "n": "JOAQUIN",
@@ -2638,14 +1709,6 @@
    "medId": "39056e6e"
   },
   {
-   "n": "JHANKARLA",
-   "a": "SUAREZ",
-   "rut": "Sin Rut",
-   "plan": "Estudiante Profesor",
-   "monto": 28000,
-   "fv": 46275
-  },
-  {
    "n": "LIDER",
    "a": "SULLA",
    "rut": "Sin Rut",
@@ -2659,39 +1722,7 @@
    "rut": "Sin Rut",
    "plan": "Tres Veces a La Semana",
    "monto": 28000,
-   "fv": 46339
-  },
-  {
-   "n": "PAUL",
-   "a": "TORO",
-   "rut": "Sin Rut",
-   "plan": "Mensual Turno",
-   "monto": 23000,
-   "fv": 46278
-  },
-  {
-   "n": "AMBER",
-   "a": "TORRES",
-   "rut": "Sin Rut",
-   "plan": "Plan Semanal",
-   "monto": 15000,
-   "fv": 46272
-  },
-  {
-   "n": "MARIA",
-   "a": "TORRES",
-   "rut": "Sin Rut",
-   "plan": "Tres Veces a La Semana",
-   "monto": 28000,
-   "fv": 46254
-  },
-  {
-   "n": "DONNA",
-   "a": "URIZAR",
-   "rut": "Sin Rut",
-   "plan": "Estudiante Profesor",
-   "monto": 28000,
-   "fv": 46279
+   "fv": 46388
   },
   {
    "n": "MAURICIO",
@@ -2710,30 +1741,6 @@
    "fv": 46358
   },
   {
-   "n": "MAURICIO",
-   "a": "VALDIVIA",
-   "rut": "Sin Rut",
-   "plan": "Mensual Turno",
-   "monto": 23000,
-   "fv": 46327
-  },
-  {
-   "n": "PATRICIO",
-   "a": "VALDIVIA",
-   "rut": "Sin Rut",
-   "plan": "Mensual Turno",
-   "monto": 23000,
-   "fv": 46327
-  },
-  {
-   "n": "ANTONIO",
-   "a": "VALENCIA",
-   "rut": "Sin Rut",
-   "plan": "Mensual Turno",
-   "monto": 23000,
-   "fv": 46297
-  },
-  {
    "n": "CAMILA",
    "a": "VALENZUELA",
    "rut": "Sin Rut",
@@ -2750,22 +1757,6 @@
    "fv": 46358
   },
   {
-   "n": "JOHAN",
-   "a": "VALLE",
-   "rut": "Sin Rut",
-   "plan": "Mensual Turno",
-   "monto": 23000,
-   "fv": 46265
-  },
-  {
-   "n": "ALEXIS",
-   "a": "VARAS",
-   "rut": "Sin Rut",
-   "plan": "Funcionario Público",
-   "monto": 28000,
-   "fv": 46248
-  },
-  {
    "n": "ANDREA",
    "a": "VARAS",
    "rut": "Sin Rut",
@@ -2779,7 +1770,7 @@
    "rut": "Sin Rut",
    "plan": "Full Mensual",
    "monto": 33000,
-   "fv": 46363
+   "fv": 46394
   },
   {
    "n": "ADELIO",
@@ -2796,30 +1787,6 @@
    "plan": "Mensual Turno",
    "monto": 23000,
    "fv": 46362
-  },
-  {
-   "n": "YOHANNA",
-   "a": "VEGA",
-   "rut": "Sin Rut",
-   "plan": "Tres Veces a La Semana",
-   "monto": 28000,
-   "fv": 46291
-  },
-  {
-   "n": "GABRIELA",
-   "a": "VELARDE",
-   "rut": "Sin Rut",
-   "plan": "Estudiante Profesor",
-   "monto": 28000,
-   "fv": 46266
-  },
-  {
-   "n": "LORETO",
-   "a": "VELIZ",
-   "rut": "Sin Rut",
-   "plan": "Funcionario Público",
-   "monto": 28000,
-   "fv": 46292
   },
   {
    "n": "ALFREDO",
@@ -2847,15 +1814,6 @@
    "fv": 46358
   },
   {
-   "n": "DANIELA",
-   "a": "VERGARA",
-   "rut": "Sin Rut",
-   "plan": "Estudiante Profesor",
-   "monto": 28000,
-   "fv": 46323,
-   "medId": "a4f0efc2"
-  },
-  {
    "n": "MARIU",
    "a": "VERGARA",
    "rut": "Sin Rut",
@@ -2877,7 +1835,7 @@
    "rut": "Sin Rut",
    "plan": "Full Mensual",
    "monto": 33000,
-   "fv": 46352
+   "fv": 46382
   },
   {
    "n": "ALANIS",
@@ -2901,7 +1859,7 @@
    "rut": "Sin Rut",
    "plan": "Tres Veces a La Semana",
    "monto": 28000,
-   "fv": 46354
+   "fv": 46386
   },
   {
    "n": "EMERSON",

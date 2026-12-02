@@ -670,16 +670,16 @@ identificar al socio al fusionar, y se descarta antes de guardar.
    confirmar con el dueño antes de enlazarla en `socios.json` — nunca
    asumirla por descarte ni por parecido de edad/estatura.
 
-### Borrar solo de la planilla a quien lleve 3 meses o más vencido (regla permanente)
+### Borrar solo de la planilla a quien lleve 1 mes o más vencido (regla permanente, desde 02-12-2026; antes 3 meses)
 
 Cada vez que se edite `socios.json` por cualquier motivo (renovación,
 socio nuevo, corrección), aprovechar esa misma pasada para revisar la
 fecha de vencimiento (`fv`) de TODOS los socios: a cualquiera cuya
-fecha ya haya pasado hace **3 meses o más** contados desde hoy, sacarlo
+fecha ya haya pasado hace **1 mes o más** contado desde hoy (la dueña, 02-12-2026: "durante un mes, no tres meses como antes"), sacarlo
 de `socios.json` directamente, sin preguntar antes.
 
 - El corte es por meses calendario, no por 90 días fijos: si hoy es
-  11 de septiembre, el corte es el 11 de junio — vencido antes de esa
+  11 de septiembre, el corte es el 11 de agosto — vencido antes de esa
   fecha se borra, vencido después se queda (aunque ya esté vencido).
 - Es SOLO borrar, no una alerta ni un archivo aparte: la persona sale
   de `socios.json`, de `LISTA_BASE` y de `SOCIOS` en la misma tanda,
@@ -688,7 +688,10 @@ de `socios.json` directamente, sin preguntar antes.
   nombre, apellido y hace cuánto estaba vencido) — nunca borrar en
   silencio, para que la usuaria pueda decir "no, a ese no, todavía me
   va a pagar" si corresponde.
-- Si nadie cumple los 3 meses, no hace falta decir nada al respecto.
+- Si nadie cumple el mes, no hace falta decir nada al respecto.
+- **La lista real del mesón y la tablet es la hoja «Socios» de la planilla** (ya no hay `LISTA_BASE`/`SOCIOS` en
+  `control.html`/`pantalla.html`): Claude no puede borrar filas ahí, así que además de limpiar `socios.json` hay que
+  decirle a la dueña cómo borrarlas en la hoja (ordenar por FV y borrar el bloque con FV menor al corte).
 
 ### Avisos por Gmail sobre vencidos (regla permanente)
 
