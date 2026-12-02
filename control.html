@@ -338,6 +338,19 @@ table.socios td.acc{ text-align:right; padding-right:0; white-space:nowrap; }
 
 <link rel="stylesheet" href="estilo-deportivo.css?v=6">
 <link rel="stylesheet" href="meson-rosa.css?v=23">
+<style>
+/* Lápiz y basurero siempre a la vista (02-12-2026, la dueña: "no me sale el basurero para borrar";
+   quedaba fuera de la pantalla, a la derecha de la tabla). */
+table.socios td.acc{ position:sticky; right:0; z-index:1; }
+table.socios th:last-child{ position:sticky; right:0; top:0; z-index:3; }
+table.socios th:last-child, table.socios td.acc{ background:#FFF0F6; box-shadow:-6px 0 8px -6px rgba(0,0,0,.25); }
+html:not(.rosa) table.socios th:last-child, html:not(.rosa) table.socios td.acc{ background:#141416; }
+table.socios td.acc{ padding:0 4px !important; }
+table.socios .iconbtn{ width:44px; height:44px; display:inline-flex; align-items:center; justify-content:center; border:2px solid #E6A3BE; margin-left:4px; background:#fff; }
+table.socios .iconbtn svg{ width:24px; height:24px; stroke:#3A0A24; }
+table.socios .iconbtn.borrar{ border-color:#E30613; }
+table.socios .iconbtn.borrar svg{ stroke:#E30613; }
+</style>
 <header class="top">
 <button id="temaMeson" type="button" title="Cambiar el fondo (rosado / negro) solo en este equipo" onclick="var h=document.documentElement,on=h.classList.toggle('rosa');try{localStorage.setItem('wgym_meson_tema_v1',on?'rosa':'negro')}catch(e){}">🎨</button>
 <img class="logo" id="topLogo" alt="WGYMADNSPORT">
