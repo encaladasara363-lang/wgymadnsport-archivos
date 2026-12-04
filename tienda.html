@@ -340,7 +340,7 @@ var CHECKIN_URL = "https://script.google.com/macros/s/AKfycbzDpqUW70UbZTQtH8X20E
 var CLAVE_ADMIN_LS = "wgym_clave_admin_v1";          /* la misma del mesón: en la compu de recepción ya está guardada */
 var CLAVE_CACHE = "wgym_tienda_cache_v1";           /* última foto del inventario, para abrir al instante y sin señal */
 var CLAVE_PEND = "wgym_tienda_pend_v1";             /* ventas / entradas que no alcanzaron a llegar a la planilla */
-var CATS = [["Bebestibles","🥤"],["Snacks","🍫"],["Helados","🍦"],["Smoothies","🍹"],["Resina","🔑"],["Pases diarios","🎟"],["Suplementos","💊"],["Accesorios","🧤"],["Ropa mujer","👚"],["Ropa hombre","👕"],["Zapatillas","👟"],["Packs","🎁"],["Otro","📦"]];
+var CATS = [["Bebestibles","🥤"],["Snacks","🍫"],["Helados","🍦"],["Smoothies","🍹"],["Dulces variados","🍪"],["Resina","🔑"],["Pases diarios","🎟"],["Suplementos","💊"],["Accesorios","🧤"],["Ropa mujer","👚"],["Ropa hombre","👕"],["Zapatillas","👟"],["Packs","🎁"],["Otro","📦"]];
 var PAGOS = [["efectivo","💵 Efectivo"],["transferencia","🏦 Transferencia"],["tarjeta","💳 Tarjeta"],["fiado","📒 Fiado"]];
 
 function $(id){ return document.getElementById(id); }
@@ -575,7 +575,7 @@ function esBatido(p){ return !!p && /^(batido|smoothie|pre ?entreno granizado)/i
    anota +1 «RETIRADO #tok» justo antes de la venta (el stock queda igual que si se hubiera vendido directo). */
 var HORAS_APARTADO = [24, 48, 72];
 /* Snacks y bebestibles (aguas, latas) no se apartan (la dueña, 27-10-2026: "en todo menos en los snack y las aguas"). */
-var SIN_APARTAR = ["Snacks", "Bebestibles", "Helados", "Smoothies", "Pases diarios"];
+var SIN_APARTAR = ["Snacks", "Bebestibles", "Helados", "Smoothies", "Dulces variados", "Pases diarios"];
 function sePuedeApartar(p){ return SIN_APARTAR.indexOf(catNueva(p.cat)) < 0 && !esPack(p); }
 function fmtCL(ms){ return new Intl.DateTimeFormat("sv-SE", { timeZone:"America/Santiago", year:"numeric", month:"2-digit", day:"2-digit", hour:"2-digit", minute:"2-digit" }).format(new Date(ms)).replace("T", " ").slice(0, 16); }
 function apartados(){
@@ -700,7 +700,7 @@ setInterval(function(){ if(pend.length) enviarPendientes(); }, 30000);
   var on = document.documentElement.classList.toggle("rosa");
   try{ localStorage.setItem("wgym_tienda_tema_v2", on ? "rosa" : "oscuro"); }catch(e){}
   toast(on ? "🎨 Fondo rosita (solo en este equipo). Toca 🎨 de nuevo para volver al negro." : "🎨 Volviste al fondo negro.", 3500); }; })();
-var TIENDA_VERSION = "2026120102";
+var TIENDA_VERSION = "2026120401";
 setInterval(function(){ if(clave && !document.hidden && $("velo").hidden && !$("app").hidden) enviarPendientes().then(function(){ cargar(true); }); }, 30000);
 function revisarVersion(){
  fetch("tienda-version.txt?t=" + Date.now(), { cache:"no-store" }).then(function(r){ return r.ok ? r.text() : ""; }).then(function(v){
@@ -1732,7 +1732,7 @@ function verPlata(){
  if(!r.l.length) h += '<p class="muted">Todavía no hay ventas ni compras desde el ' + desdeTxt() + '.</p>';
  /* Cada sección con su color de borde y título (11-11-2026, la dueña: "me pierdo y visualmente me confundo"). */
  /* Bebestibles en celeste suave (11-11-2026, la dueña: el rojo "es muy intenso"); cada sección mantiene su color fijo. */
- var COLOR_FIJO = { "Bebestibles":"#9ED9F0", "Smoothies":"#3BA9FF", "Suplementos":"#FF8A00", "Helados":"#B46CFF", "Ropa y accesorios":"#C9C9C9", "Snacks":"#00C2B8", "Resina":"#D4AF37", "Helados de palito":"#9BE15D" };
+ var COLOR_FIJO = { "Bebestibles":"#9ED9F0", "Smoothies":"#3BA9FF", "Suplementos":"#FF8A00", "Helados":"#B46CFF", "Ropa y accesorios":"#C9C9C9", "Snacks":"#00C2B8", "Resina":"#D4AF37", "Dulces variados":"#E8A33D", "Helados de palito":"#9BE15D" };
  var COLORES_SEC = ["#F4A261", "#3BA9FF", "#FF8A00", "#B46CFF", "#C9C9C9", "#00C2B8", "#D4AF37", "#9BE15D"];
  var nSec = 0;
  r.l.forEach(function(o){
