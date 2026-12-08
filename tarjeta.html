@@ -2426,8 +2426,9 @@ function renderEvolucion(s){
  function grupoRank_(plan){
   var p = normName(plan || "").toLowerCase();
   if(/diario|semanal/.test(p)) return "";
-  if(/turno/.test(p)) return "turno";
-  if(/(tres|3) veces/.test(p)) return "tres";
+  /* Solo concursan los planes mensuales (08-12-2026, la dueña): Turno y 3 veces por semana ya no ven el ranking. */
+  if(/turno/.test(p)) return "";
+  if(/(tres|3) veces/.test(p)) return "";
   return "mensual";
  }
  function renderRanking_(s){
@@ -2440,7 +2441,7 @@ function renderEvolucion(s){
   /* Un solo ranking con todos los planes (13-10-2026, la dueña: "quiero que aparezcan todos los
      planes en el celular de mis socios y yo solo ver qué plan corresponde a quién"). El grupo se
      sigue guardando para que el mesón muestre el plan de cada uno. */
-  box.innerHTML = '<p class="pago-kicker">🏆 Ranking del mes · ' + mesTx + '</p><p class="rank-sub">Días que entrenaste en WGYM este mes, con todos los socios del gimnasio. ¡Quien más viene, más arriba queda!</p><div id="rankCuerpo"><p class="rank-sub">Cargando…</p></div>';
+  box.innerHTML = '<p class="pago-kicker">🏆 Ranking del mes · ' + mesTx + '</p><p class="rank-sub">Días que entrenaste en WGYM este mes, con los socios de plan mensual. ¡Quien más viene, más arriba queda!</p><div id="rankCuerpo"><p class="rank-sub">Cargando…</p></div>';
   var cuerpo = box.querySelector("#rankCuerpo");
   function unirse(){
    cuerpo.innerHTML = '<p class="rank-sub" id="rankMios"></p><div class="rank-unir"><input id="rankApodo" maxlength="18" placeholder="Tu apodo (ej: LaFlaca)" autocomplete="off"><button type="button" class="pago-btn principal" id="rankOk">Unirme</button></div><p class="rank-nota">Usa un apodo: en el ranking nunca aparece tu nombre.</p>';
@@ -2461,7 +2462,7 @@ function renderEvolucion(s){
   salidaJsonp({ action:"listarRetos" }, function(d){
    if(!document.getElementById("rankCuerpo")) return;
    if(!d || !d.retos){ cuerpo.innerHTML = '<p class="rank-sub">' + (d ? 'El ranking se activa cuando el gimnasio actualice su sistema.' : 'No se pudo cargar el ranking. Revisa tu internet.') + '</p>'; return; }
-   var mio = yo.id.slice(0, 6), todos = d.lista || [], l = todos.slice().sort(function(a, b){ return b.pts - a.pts; }), pos = -1;
+   var mio = yo.id.slice(0, 6), todos = (d.lista || []).filter(function(x){ return !x.g || x.g === "mensual"; }), l = todos.slice().sort(function(a, b){ return b.pts - a.pts; }), pos = -1;
    l.forEach(function(x, i){ if(x.id === mio) pos = i; });
    var enLista = todos.some(function(x){ return x.id === mio; });
    /* Si no aparece, o cambió de plan, se vuelve a guardar con su grupo actual. */
@@ -2779,7 +2780,7 @@ function renderEvolucion(s){
     compara TARJETA_VERSION con tarjeta-version.txt del sitio y, si hay
     una más nueva, la página se recarga sola (el nombre ya aparece
     puesto). Al cambiar tarjeta.html, subir los DOS números juntos. */
- var TARJETA_VERSION = "2026120402", ultimaRevisionVersion = 0;
+ var TARJETA_VERSION = "2026120801", ultimaRevisionVersion = 0;
 function recargarFresco_(v){
  /* Recarga pidiendo la página nueva (11-10-2026): location.reload() podía traer la copia
     guardada del teléfono (GitHub guarda la página ~10 min) y el socio seguía con la versión

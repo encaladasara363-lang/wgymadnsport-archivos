@@ -713,16 +713,17 @@ function verRankingAdmin_(mes){
   b.disabled = false; b.textContent = mes ? txt : "🔄 Actualizar ranking";
   if(ok && mes && d.mes !== mes){ box.innerHTML = '<p class="rank-ayuda">Para ver el mes pasado falta instalar la Versión 30 del sistema de Google.</p>'; return; }
   if(!ok){ box.innerHTML = '<p class="rank-ayuda">' + (d === "sin conexión" ? 'Sin conexión. Revisa el internet e intenta de nuevo.' : d === "sin clave" ? 'Falta la clave de administración.' : 'No se pudo cargar (' + escRank_(d) + '). Si recién se agregó, falta actualizar el sistema de Google a la Versión 20.') + '</p>'; return; }
-  var l = d.lista || [];
+  /* Solo concursan los planes mensuales (08-12-2026, la dueña). */
+  var l = (d.lista || []).filter(function(x){ return (x.g || "mensual") === "mensual"; });
   document.getElementById("rankMes").textContent = (mes ? "Mes pasado · " : "") + (d.mes || "") + " · " + l.length + (l.length === 1 ? " socio" : " socios");
   /* Un ranking por grupo de plan (11-10-2026, la dueña): Mensuales, Turno (máx. 14 días)
      y 3 veces por semana (máx. 12). Semanal y pase diario no participan. */
-  var grupos = [["mensual", "Mensuales"], ["turno", "Plan Turno · máximo 14 días"], ["tres", "3 veces por semana · máximo 12 días"]];
+  var grupos = [["mensual", "Planes mensuales"]];
   box.innerHTML = l.length ? grupos.map(function(gr){
    var lg = l.filter(function(x){ return (x.g || "mensual") === gr[0]; });
    /* Cada plan en su carpeta cerrada (13-10-2026, la dueña: "que no se haga tan larga la fila
       para abajo"); el título ya muestra quién va primero. */
-   return '<details class="rank-carpeta"><summary class="rank-grupo">📁 ' + gr[1] + ' · ' + lg.length + (lg.length ? ' <span class="rank-lider">🥇 ' + escRank_(lg[0].apodo) + ' · ' + lg[0].pts + (lg[0].pts === 1 ? ' día' : ' días') + '</span>' : '') + '</summary>' + (lg.length ? '<table class="rank-tabla"><thead><tr><th>#</th><th>Apodo</th><th>Nombre real</th><th>Días</th></tr></thead><tbody>' +
+   return '<details class="rank-carpeta" open><summary class="rank-grupo">📁 ' + gr[1] + ' · ' + lg.length + (lg.length ? ' <span class="rank-lider">🥇 ' + escRank_(lg[0].apodo) + ' · ' + lg[0].pts + (lg[0].pts === 1 ? ' día' : ' días') + '</span>' : '') + '</summary>' + (lg.length ? '<table class="rank-tabla"><thead><tr><th>#</th><th>Apodo</th><th>Nombre real</th><th>Días</th></tr></thead><tbody>' +
     lg.map(function(x, i){ return '<tr><td>' + (i < 3 ? ["🥇","🥈","🥉"][i] : (i + 1) + "°") + '</td><td><b>' + escRank_(x.apodo) + '</b></td><td>' + escRank_(x.nombre) + '</td><td class="rank-dias">' + x.pts + '</td></tr>'; }).join("") + '</tbody></table>'
     : '<p class="rank-ayuda">Nadie de este grupo se ha unido este mes.</p>') + '</details>';
   }).join("") + (d.grupos ? '' : '<p class="rank-ayuda">Para separar por grupos falta actualizar el sistema de Google a la Versión 21: por ahora todos aparecen como Mensuales.</p>')
