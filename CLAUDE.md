@@ -424,6 +424,7 @@ ver cuándo el gym está más vacío.
   que entrega lugar, apodo, NOMBRE REAL y días de todos los unidos (`calcularRetos_` con
   nombre). Los nombres nunca salen por las acciones públicas. **Versión 20 instalada por la
   dueña el 10-10-2026 a las 21:45, verificada idéntica al repo** (volver atrás: Versión 19).
+  **Solo planes mensuales desde el 08-12-2026 (la dueña: "que concursen solo los planes mensuales"):** `grupoRank_` devuelve "" para Turno y 3 veces por semana (igual que semanal y pase diario), así que no ven el cuadro; la tarjeta muestra solo filas con `g` mensual (o sin grupo) y el mesón una sola carpeta abierta «Planes mensuales». Lo de más abajo sobre los tres rankings por plan queda como historia.
   **🎡 Ruleta de desempate (17-11-2026, la dueña: dos socios van empatados y solo uno gana; eligió la ruleta):** `ruleta.html`
   (página aparte, botón «🎡 Ruleta de desempate» junto a «Ver ranking del mes» en `control.html`): la dueña escribe los nombres
   empatados (un nombre por línea; se guardan solo en ese equipo, `wgym_ruleta_nombres_v1`, nunca en el repo), «¡GIRAR!» gira
