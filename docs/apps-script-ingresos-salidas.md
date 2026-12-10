@@ -274,3 +274,13 @@ Se instala igual que las anteriores (o con el botón de `copiar-codigo.html`); p
 - Responden `v: 30` y `siguen: true`.
 
 Se instala igual que las anteriores (o con el botón de `copiar-codigo.html`); para volver atrás: Versión 29.
+
+## Versión 31 (10-12-2026): 🗑 Tienda — borrar productos de verdad
+
+- Acción nueva `tiendaBorrar` (POST con la clave): saca la fila del producto de «Tienda productos» (la dueña: "no quiero
+  ocultar, sino borrarlo"). Las ventas y movimientos anteriores se quedan.
+- Hoja nueva «Tienda borrados» (fecha, id, nombre, categoría), para que el resumen siga sumando esas ventas en su sección.
+- `tiendaListar` responde `v: 31` y `borrados`.
+- Incluye también los cambios de la Versión 30 (ranking), por si no se había instalado.
+
+Se instala igual que las anteriores (o con el botón de `copiar-codigo.html`); para volver atrás: Versión 30.
