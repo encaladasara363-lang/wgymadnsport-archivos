@@ -700,7 +700,7 @@ setInterval(function(){ if(pend.length) enviarPendientes(); }, 30000);
   var on = document.documentElement.classList.toggle("rosa");
   try{ localStorage.setItem("wgym_tienda_tema_v2", on ? "rosa" : "oscuro"); }catch(e){}
   toast(on ? "🎨 Fondo rosita (solo en este equipo). Toca 🎨 de nuevo para volver al negro." : "🎨 Volviste al fondo negro.", 3500); }; })();
-var TIENDA_VERSION = "2026120401";
+var TIENDA_VERSION = "2026121001";
 setInterval(function(){ if(clave && !document.hidden && $("velo").hidden && !$("app").hidden) enviarPendientes().then(function(){ cargar(true); }); }, 30000);
 function revisarVersion(){
  fetch("tienda-version.txt?t=" + Date.now(), { cache:"no-store" }).then(function(r){ return r.ok ? r.text() : ""; }).then(function(v){
@@ -1393,8 +1393,10 @@ function formProducto(p, codNuevo, base){
   (S.v < 25 ? '<p class="muted" style="font-size:14px;margin:4px 0 0">Para que la fecha quede guardada, instala la Versión 25 del Apps Script.</p>' : '') +
   (S.v >= 26 ? htmlExtraForm(p, nuevo) : '') +
   (nuevo ? '' : '<p class="muted" style="font-size:14px">Puedes cambiar el stock aquí mismo (queda anotado como ajuste). Las ventas lo descuentan solas.</p>') +
-  '<p class="err" id="fErr" hidden></p><button class="btn rojo" id="fOk" style="margin-top:12px">💾 Guardar</button>' +
-  (nuevo ? '' : '<button class="btn oro" id="fPub" style="margin-top:8px">📸 Crear publicación para redes</button><button class="btn" id="fAj" style="margin-top:8px">⚖️ Ajustar stock (se rompió, se perdió, conteo)</button><button class="btn" id="fDel" style="margin-top:8px;color:#FF8A8F">🗑 Ya no lo vendo (ocultar)</button>'));
+  /* 10-12-2026 (la dueña: "lo oculto y se vuelve a poner"): «Ocultar» va ANTES de «Guardar», para que el Guardar pegado abajo
+     no quede encima del 🗑 y se toque sin querer (guardar volvía a dejar activo el producto). */
+  (nuevo ? '' : '<button class="btn oro" id="fPub" style="margin-top:8px">📸 Crear publicación para redes</button><button class="btn" id="fAj" style="margin-top:8px">⚖️ Ajustar stock (se rompió, se perdió, conteo)</button><button class="btn" id="fDel" style="margin-top:8px;color:#FF8A8F">🗑 Ya no lo vendo (ocultar)</button>') +
+  '<p class="err" id="fErr" hidden></p><button class="btn rojo" id="fOk" style="margin-top:12px">💾 Guardar</button>');
  function sug(){
   var c = num($("fCosto").value), pr = num($("fPrecio").value), h = "";
   if(c > 0){ h = '<p class="lab" style="margin-top:8px">Precio sugerido (toca uno):</p><div class="chips">' + [[1.5,"+50 %"],[1.7,"+70 %"],[2,"El doble"]].map(function(x){ return '<button class="chip" data-sug="' + redondeo(c * x[0]) + '">' + x[1] + ' · ' + plata(redondeo(c * x[0])) + '</button>'; }).join("") + '</div>'; }
@@ -1432,6 +1434,8 @@ function formProducto(p, codNuevo, base){
  $("fOk").onclick = function(){
   var x = { id:nuevo ? "" : p.id, n:$("fN").value.trim(), cat:$("fCat").value, det:$("fDet").value.trim(), cod:$("fCod").value.replace(/\s/g, ""), costo:num($("fCosto").value), precio:num($("fPrecio").value), min:num($("fMin").value), foto:fotoForm, vence:$("fVence").value || "" };
   if(nuevo) x.stock = Math.max(0, Math.round(num($("fStock").value)));
+  /* Guardar nunca vuelve a activar un producto oculto (10-12-2026): se manda el estado que tiene ahora. */
+  if(!nuevo){ var actual = prod(p.id); if((actual || p).activo === false) x.activo = false; }
   if(S.v >= 26) x.ext = leerExtraForm(p, x);
   /* Stock editable en la ficha (25-10-2026, la dueña: "en el stock no puedo editar"): la diferencia se anota como ajuste. */
   var stTxt = nuevo ? "" : $("fStock").value.trim(), difSt = (!nuevo && stTxt !== "") ? Math.max(0, Math.round(num(stTxt))) - (Number(p.stock) || 0) : 0;
@@ -1448,8 +1452,10 @@ function formProducto(p, codNuevo, base){
  if($("fAj")) $("fAj").onclick = function(){ formEntrada(p, true); };
  if($("fDel")) $("fDel").onclick = function(){
   if(!confirm("¿Ocultar «" + p.n + "»? Las ventas anteriores no se borran.")) return;
-  var x = Object.assign({}, p, { activo:false });
-  api("tiendaProducto", { datos:JSON.stringify(x) }).then(function(d){ S.productos = d.productos || S.productos; aplicarPendientes(); guardarCache(); cerrarHoja(); render(); toast("Producto ocultado"); })["catch"](function(e){ toast(e.motivo || "No se pudo"); });
+  var x = Object.assign({}, p, { activo:false }), q = prod(p.id);
+  if(q) q.activo = false; /* se esconde al tiro en pantalla, sin esperar a la planilla */
+  cerrarHoja(); render();
+  api("tiendaProducto", { datos:JSON.stringify(x) }).then(function(d){ S.productos = d.productos || S.productos; aplicarPendientes(); guardarCache(); render(); toast("✅ «" + p.n + "» ocultado"); })["catch"](function(e){ if(q) q.activo = true; render(); toast("No se pudo ocultar: " + (e.motivo || "revisa tu internet e intenta de nuevo"), 5000); });
  };
 }
 /* 🧁 Hice muffins (11-11-2026, la dueña: "que se descuente la proteína del tarro lo que estoy usando en los muffins"):
@@ -1492,7 +1498,7 @@ function formEntrada(p, ajuste){
   var quitarPronto = !ajuste && prontoDe(p) && S.v >= 26;
   api("tiendaEntrada", { datos:JSON.stringify(datos) }).then(function(d){
    if((venceNueva && venceNueva !== (p.vence || "")) || quitarPronto){
-    var x = { id:p.id, n:p.n, cat:p.cat, det:p.det, cod:p.cod, costo:datos.costo || p.costo, precio:p.precio, min:p.min, foto:p.foto || "", vence:venceNueva || p.vence || "" };
+    var x = { id:p.id, n:p.n, cat:p.cat, det:p.det, cod:p.cod, costo:datos.costo || p.costo, precio:p.precio, min:p.min, foto:p.foto || "", vence:venceNueva || p.vence || "", activo:p.activo !== false };
     if(quitarPronto){ x.ext = Object.assign({}, p.ext || {}); delete x.ext.pronto; }
     return api("tiendaProducto", { datos:JSON.stringify(x) });
    }
