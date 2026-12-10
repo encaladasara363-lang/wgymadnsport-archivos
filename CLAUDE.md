@@ -1551,6 +1551,12 @@ productos» y «Tienda movimientos», acciones `tienda*` de `docs/apps-script/In
   `activo`, y el Apps Script lo guardaba como «sí»: cualquier Guardar volvía a activar un producto oculto. Ahora la ficha manda
   `activo:false` si el producto está oculto (también «Llegó mercadería»), el botón «🗑 Ya no lo vendo (ocultar)» va ANTES del
   «💾 Guardar» pegado abajo y el producto se esconde al tiro (si la planilla falla, vuelve a aparecer con el aviso).
+- **🗑 Borrar productos de verdad (10-12-2026, la dueña: "quiero un botón donde pueda borrar las cosas que ya no vendo, no
+  ocultar sino borrarlo"):** con la **Versión 31 del Apps Script** (`tiendaBorrar`, hoja «Tienda borrados»; pendiente que la
+  dueña la instale, volver atrás: Versión 30) el botón de la ficha dice «🗑 Borrar producto (ya no lo vendo)» y saca la fila
+  de la planilla (`borrarProducto`); en 📦 Inventario, «🗑 Borrar productos ocultos (N)» (`verOcultos`) borra los que ya
+  estaban ocultos, de a uno o todos. Las ventas anteriores siguen en el resumen en su sección (`catDeMov` usa `S.borrados`).
+  Sin la Versión 31, el botón sigue ocultando como antes.
 - **📒 Fiados:** quién debe y cuánto; «Pagó» con el medio de pago. **«📒 Fiado» en cada venta de 📊 Resumen (27-10-2026, la dueña ya había cobrado una venta y no supo dejarla fiada):** `formAFiado` pide quién debe y cuánto pagó; anula la venta y la vuelve a anotar igual como fiado (lo pagado va como abono).
 - **🏷 Códigos:** a lo que no trae código le crea un EAN-13 propio que empieza con 200 (rango de uso interno) e
   imprime etiquetas A4 de 3 × 8 con nombre, precio y código (`svgEAN`; probado: ZXing las lee). Desde el 26-10-2026 se elige el tipo de hoja: A4 de 3 × 8 (24) o la hoja adhesiva **chica de 5 × 7 cm, lisa** que usa la dueña (2 etiquetas de 5 × 3,5 cm por hoja con línea para recortar; clase `.fchica` y página 50 × 70 mm puesta al imprimir en `#pagEtq`); el equipo recuerda la elección (`wgym_tienda_etq_formato_v1`). El detalle (color · talla) va en una franja negra propia bajo el nombre, también en la lista para elegir (24-10-2026, la dueña: "a los short ponle el color en el código de barra"). La lista para elegir etiquetas muestra la foto de cada producto (`.etq-ph`; si no tiene foto, el ícono de su categoría).

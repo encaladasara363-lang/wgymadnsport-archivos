@@ -745,6 +745,7 @@ function accionIngresosPost_(e) {
     case "tiendaCierre": return tiendaCierre_(e);
     case "tiendaAbono": return tiendaAbono_(e);
     case "tiendaGasto": return tiendaGasto_(e);
+    case "tiendaBorrar": return tiendaBorrar_(e);
   }
   return null;
 }
@@ -818,7 +819,7 @@ function tiendaListar_(e) {
         precio: Number(d[i][6]) || 0, costo: Number(d[i][7]) || 0, total: Number(d[i][8]) || 0, pago: String(d[i][9] || ""),
         cliente: String(d[i][10] || ""), nota: String(d[i][11] || ""), est: est });
     }
-    return respond_(e, { ok: true, tienda: true, v: 29, hoy: diaCL_(Date.now()), desde: desde, productos: productosTienda_(), movs: movs, total: total, cierres: cierresTienda_(desde), gastos: gastosTienda_() });
+    return respond_(e, { ok: true, tienda: true, v: 31, hoy: diaCL_(Date.now()), desde: desde, productos: productosTienda_(), movs: movs, total: total, cierres: cierresTienda_(desde), gastos: gastosTienda_(), borrados: borradosTienda_() });
   });
 }
 /* 🛍 Vitrina pública para la tarjeta de los socios (25-10-2026, la dueña eligió la idea 1): solo nombre,
@@ -896,6 +897,27 @@ function tiendaVitrina_(e) {
   var r = { ok: true, vitrina: true, productos: l };
   try { if (cache) cache.put("tienda_vitrina", JSON.stringify(r), 60); } catch (err) {}
   return respond_(e, r);
+}
+/* 🗑 Borrar de verdad un producto (Versión 31, 10-12-2026, la dueña: "no quiero ocultar, sino borrarlo"). Saca su fila de
+   «Tienda productos»; las ventas y movimientos anteriores se quedan. En «Tienda borrados» queda solo id, nombre y
+   categoría, para que el resumen siga sumando esas ventas en su sección. */
+function hojaTiendaB_() { return hojaTienda_("Tienda borrados", ["Fecha", "Id", "Nombre", "Categoría"]); }
+function borradosTienda_() {
+  var d = hojaTiendaB_().getDataRange().getValues(), l = [];
+  for (var i = 1; i < d.length; i++) if (d[i][1]) l.push({ id: String(d[i][1]), n: String(d[i][2] || ""), cat: String(d[i][3] || "") });
+  return l;
+}
+function tiendaBorrar_(e) {
+  return conClaveTienda_(e, true, function () {
+    var id = String(e.parameter.id || ""); if (!id) return respond_(e, { ok: false, error: "faltan datos" });
+    var p = productosTienda_().filter(function (q) { return q.id === id; })[0];
+    if (p) {
+      hojaTiendaB_().appendRow([ahoraTienda_(), p.id, p.n, p.cat]);
+      hojaTiendaP_().deleteRow(p.fila);
+      try { CacheService.getScriptCache().remove("tienda_vitrina"); } catch (err) {}
+    }
+    return respond_(e, { ok: true, tienda: true, borrado: !!p, productos: productosTienda_(), borrados: borradosTienda_() });
+  });
 }
 /* Crear o editar un producto. Si es nuevo y trae stock, ese stock queda como «entrada» (compra) con su costo. */
 function tiendaProducto_(e) {

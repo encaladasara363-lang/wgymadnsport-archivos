@@ -665,7 +665,7 @@ function pintarSync(estado){
 function cargar(silencioso){
  if(!silencioso) pintarSync("cargando");
  return api("tiendaListar", {}).then(function(d){
-  S = { productos:d.productos || [], movs:d.movs || [], total:d.total || {}, hoy:d.hoy || hoyISO(), desde:d.desde, v:d.v || 24, cierres:d.cierres || [], gastos:d.gastos || [] };
+  S = { productos:d.productos || [], movs:d.movs || [], total:d.total || {}, hoy:d.hoy || hoyISO(), desde:d.desde, v:d.v || 24, cierres:d.cierres || [], gastos:d.gastos || [], borrados:d.borrados || [] };
   aplicarPendientes(); repararCodificados(); fotosConModelo(); guardarCache(); pintarSync(); render(); revisarApartados(); return true;
  })["catch"](function(e){
   if(e.motivo === "clave incorrecta"){ salir("La clave guardada no funcionó. Escríbela de nuevo."); return false; }
@@ -700,7 +700,7 @@ setInterval(function(){ if(pend.length) enviarPendientes(); }, 30000);
   var on = document.documentElement.classList.toggle("rosa");
   try{ localStorage.setItem("wgym_tienda_tema_v2", on ? "rosa" : "oscuro"); }catch(e){}
   toast(on ? "🎨 Fondo rosita (solo en este equipo). Toca 🎨 de nuevo para volver al negro." : "🎨 Volviste al fondo negro.", 3500); }; })();
-var TIENDA_VERSION = "2026121001";
+var TIENDA_VERSION = "2026121002";
 setInterval(function(){ if(clave && !document.hidden && $("velo").hidden && !$("app").hidden) enviarPendientes().then(function(){ cargar(true); }); }, 30000);
 function revisarVersion(){
  fetch("tienda-version.txt?t=" + Date.now(), { cache:"no-store" }).then(function(r){ return r.ok ? r.text() : ""; }).then(function(v){
@@ -734,7 +734,7 @@ $("gOk").onclick = function(){
  clave = c; $("gOk").disabled = true; $("gOk").textContent = "Revisando…";
  api("tiendaListar", {}).then(function(d){
   try{ localStorage.setItem(CLAVE_ADMIN_LS, c); }catch(e){}
-  S = { productos:d.productos || [], movs:d.movs || [], total:d.total || {}, hoy:d.hoy || hoyISO(), desde:d.desde, v:d.v || 24, cierres:d.cierres || [], gastos:d.gastos || [] };
+  S = { productos:d.productos || [], movs:d.movs || [], total:d.total || {}, hoy:d.hoy || hoyISO(), desde:d.desde, v:d.v || 24, cierres:d.cierres || [], gastos:d.gastos || [], borrados:d.borrados || [] };
   aplicarPendientes(); guardarCache(); entrar(); usarEnlace();
  })["catch"](function(e){
   $("gErr").hidden = false;
@@ -881,6 +881,8 @@ function renderInv(){
   /* «📦 Mis pedidos» se sacó el 11-11-2026 (la dueña: "no lo ocupo"); verPedidos queda sin botón. */
   h += '<button class="btn" id="bPack" style="margin-top:8px;width:100%">🎁 Armar pack</button>';
   if(activos().some(esMuffin)) h += '<button class="btn" id="bMuffin" style="margin-top:8px;width:100%">🧁 Hice muffins</button>';
+  var nocu = ocultos().length;
+  if(nocu && S.v >= 31) h += '<button class="btn" id="bBorrarOcu" style="margin-top:8px;width:100%">🗑 Borrar productos ocultos (' + nocu + ')</button>';
   var na = apartados().length;
   var nr = reservados().length;
   h += '<div class="grid2" style="margin-top:8px"><button class="btn' + (na ? ' oro' : '') + '" id="bApart">📌 Apartados' + (na ? ' (' + na + ')' : '') + '</button><button class="btn' + (nr ? ' oro' : '') + '" id="bReserv">📌 Reservados' + (nr ? ' (' + nr + ')' : '') + '</button></div>';
@@ -903,6 +905,7 @@ function renderInv(){
  if($("bLentos")) $("bLentos").onclick = verNoSeMueven;
  if($("bPack")) $("bPack").onclick = function(){ formPack(); };
  if($("bMuffin")) $("bMuffin").onclick = function(){ formMuffins(); };
+ if($("bBorrarOcu")) $("bBorrarOcu").onclick = verOcultos;
  if($("bPed")) $("bPed").onclick = verPedidos;
  if($("bApart")) $("bApart").onclick = verApartados;
  if($("bReserv")) $("bReserv").onclick = verReservados;
@@ -1395,7 +1398,7 @@ function formProducto(p, codNuevo, base){
   (nuevo ? '' : '<p class="muted" style="font-size:14px">Puedes cambiar el stock aquí mismo (queda anotado como ajuste). Las ventas lo descuentan solas.</p>') +
   /* 10-12-2026 (la dueña: "lo oculto y se vuelve a poner"): «Ocultar» va ANTES de «Guardar», para que el Guardar pegado abajo
      no quede encima del 🗑 y se toque sin querer (guardar volvía a dejar activo el producto). */
-  (nuevo ? '' : '<button class="btn oro" id="fPub" style="margin-top:8px">📸 Crear publicación para redes</button><button class="btn" id="fAj" style="margin-top:8px">⚖️ Ajustar stock (se rompió, se perdió, conteo)</button><button class="btn" id="fDel" style="margin-top:8px;color:#FF8A8F">🗑 Ya no lo vendo (ocultar)</button>') +
+  (nuevo ? '' : '<button class="btn oro" id="fPub" style="margin-top:8px">📸 Crear publicación para redes</button><button class="btn" id="fAj" style="margin-top:8px">⚖️ Ajustar stock (se rompió, se perdió, conteo)</button><button class="btn" id="fDel" style="margin-top:8px;color:#FF8A8F">' + (S.v >= 31 ? '🗑 Borrar producto (ya no lo vendo)' : '🗑 Ya no lo vendo (ocultar)') + '</button>') +
   '<p class="err" id="fErr" hidden></p><button class="btn rojo" id="fOk" style="margin-top:12px">💾 Guardar</button>');
  function sug(){
   var c = num($("fCosto").value), pr = num($("fPrecio").value), h = "";
@@ -1451,11 +1454,49 @@ function formProducto(p, codNuevo, base){
  };
  if($("fAj")) $("fAj").onclick = function(){ formEntrada(p, true); };
  if($("fDel")) $("fDel").onclick = function(){
+  if(S.v >= 31){ borrarProducto(p, false, cerrarHoja); return; }
   if(!confirm("¿Ocultar «" + p.n + "»? Las ventas anteriores no se borran.")) return;
   var x = Object.assign({}, p, { activo:false }), q = prod(p.id);
   if(q) q.activo = false; /* se esconde al tiro en pantalla, sin esperar a la planilla */
   cerrarHoja(); render();
   api("tiendaProducto", { datos:JSON.stringify(x) }).then(function(d){ S.productos = d.productos || S.productos; aplicarPendientes(); guardarCache(); render(); toast("✅ «" + p.n + "» ocultado"); })["catch"](function(e){ if(q) q.activo = true; render(); toast("No se pudo ocultar: " + (e.motivo || "revisa tu internet e intenta de nuevo"), 5000); });
+ };
+}
+/* 🗑 Borrar de verdad (10-12-2026, la dueña: "quiero un botón donde pueda borrar las cosas que ya no vendo, no ocultar sino
+   borrarlo"). Necesita la Versión 31 del Apps Script (tiendaBorrar). Saca el producto de la planilla; las ventas anteriores
+   se quedan en el resumen, en su sección (S.borrados). */
+function ocultos(){ return S.productos.filter(function(p){ return !p.activo; }); }
+function borrarProducto(p, sinPreguntar, antes){
+ if(!sinPreguntar && !confirm("¿Borrar «" + p.n + (p.det ? " · " + p.det : "") + "» para siempre?\n\nSe borra de tu inventario. Las ventas anteriores siguen en el resumen.")) return Promise.resolve(false);
+ if(antes) antes();
+ var q = prod(p.id), i = S.productos.indexOf(q), quitado = i >= 0 ? S.productos.splice(i, 1)[0] : null;
+ S.borrados = (S.borrados || []).concat([{ id:p.id, n:p.n, cat:p.cat }]);
+ render();
+ return api("tiendaBorrar", { id:p.id }).then(function(d){
+  S.productos = d.productos || S.productos; S.borrados = d.borrados || S.borrados; aplicarPendientes(); guardarCache(); render();
+  if(!sinPreguntar) toast("🗑 «" + p.n + "» borrado"); return true;
+ })["catch"](function(e){
+  if(quitado && !prod(quitado.id)) S.productos.push(quitado); render();
+  toast("No se pudo borrar «" + p.n + "»: " + (e.motivo || "revisa tu internet e intenta de nuevo"), 5000); return false;
+ });
+}
+function verOcultos(){
+ var l = ocultos();
+ if(!l.length){ cerrarHoja(); render(); return; }
+ abrirHoja('<div class="cab"><h3>🗑 Productos ocultos</h3><button class="btn chico volver" id="ocCerrar">← Volver</button></div>' +
+  '<p class="muted">Estos ya no se ven en la tienda. Bórralos para que desaparezcan de la planilla. Las ventas anteriores siguen en el resumen.</p>' +
+  '<button class="btn rojo" id="ocTodos" style="margin-bottom:10px">🗑 Borrar todos (' + l.length + ')</button>' +
+  l.map(function(p){ return '<div class="card"><div class="prod"><div class="ph">' + phHtml(p) + '</div><div class="tx"><b>' + esc(p.n) + '</b><span>' + esc(p.det || p.cat) + '</span></div></div>' +
+   '<button class="btn" data-ocb="' + esc(p.id) + '" style="margin-top:8px">🗑 Borrar</button></div>'; }).join(""));
+ $("ocCerrar").onclick = function(){ cerrarHoja(); render(); };
+ document.querySelectorAll("[data-ocb]").forEach(function(b){ b.onclick = function(){ var p = prod(b.dataset.ocb); if(!p) return;
+  borrarProducto(p).then(function(ok){ if(ok !== false && !$("velo").hidden) verOcultos(); }); }; });
+ $("ocTodos").onclick = function(){
+  if(!confirm("¿Borrar los " + l.length + " productos ocultos para siempre?")) return;
+  var cola = l.slice(), n = 0; $("ocTodos").disabled = true; $("ocTodos").textContent = "Borrando…";
+  (function sig(){ var p = cola.shift();
+   if(!p){ toast("🗑 " + n + " productos borrados"); verOcultos(); return; }
+   borrarProducto(p, true).then(function(ok){ if(ok) n++; sig(); }); })();
  };
 }
 /* 🧁 Hice muffins (11-11-2026, la dueña: "que se descuente la proteína del tarro lo que estoy usando en los muffins"):
@@ -1767,7 +1808,10 @@ function repartos(){ var o = lsGet("wgym_tienda_reparto_v1", {}); return (o && t
 function pctDe(cat){ var o = repartos(); return o[cat || "todo"] != null ? o[cat || "todo"] : (o.todo != null ? o.todo : 30); }
 /* Cada categoría es una caja aparte (24-10-2026, la dueña: "los snack son una recaudación aparte para seguir comprando más snack"). */
 function catNueva(c){ return c === "Bebidas" ? "Bebestibles" : c === "Llaveros" ? "Resina" : c === "Paletas" ? "Helados de palito" : c === "Ropa deportiva" ? "Ropa mujer" : c; }
-function catDeMov(m){ var p = S.productos.filter(function(x){ return x.id === m.id; })[0]; return catNueva(p ? p.cat : (m.cat || "Otro")); }
+function catDeMov(m){ var p = S.productos.filter(function(x){ return x.id === m.id; })[0];
+ /* Producto borrado (Versión 31): sus ventas anteriores siguen sumando en su sección. */
+ if(!p) p = (S.borrados || []).filter(function(x){ return x.id === m.id; })[0];
+ return catNueva(p ? p.cat : (m.cat || "Otro")); }
 function formGasto(){
  abrirHoja('<div class="cab"><h3>🧾 Anotar gasto</h3><button class="btn chico volver" id="gCerrar">← Volver</button></div>' +
   '<label class="lab" for="gDet">¿En qué gastaste?</label><input class="inp" id="gDet" placeholder="Ej: bolsas · etiquetas · hielo · envío">' +
