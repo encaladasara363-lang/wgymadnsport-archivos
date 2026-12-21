@@ -5,9 +5,11 @@ window.MAQUINAS = [
   { id: "prensa-piernas", nombre: "Prensa de piernas", ej: [
     { n: "Prensa de piernas", s: "3 × 8-10", m: "Cuádriceps · glúteos", e: "Prensa", v: "assets/impulso-total/prensa-piernas.mp4",
       t: "Baja hasta donde puedas mantener espalda y pelvis apoyadas. ⚠️ No bloquees las rodillas al estirar." } ] },
-  { id: "sentadilla-pendulo", nombre: "Sentadilla péndulo", ej: [
+  { id: "sentadilla-pendulo", alias: ["pantorrilla-pie"], nombre: "Máquina péndulo", ej: [
     { n: "Sentadilla péndulo en máquina", s: "3 × 8-10", m: "Cuádriceps · glúteos", e: "Máquina péndulo", v: "assets/maquinas/sentadilla-pendulo.mp4",
-      t: "Espalda y hombros apoyados; baja con control y sube empujando con todo el pie. ⚠️ No dejes que las rodillas se vayan hacia adentro." } ] },
+      t: "Espalda y hombros apoyados; baja con control y sube empujando con todo el pie. ⚠️ No dejes que las rodillas se vayan hacia adentro." },
+    { n: "Elevación de talones de pie", s: "3 × 12-15", m: "Pantorrillas", e: "Máquina péndulo", v: "assets/impulso-total/elevacion-talones-de-pie.mp4",
+      t: "Sube y baja en todo el recorrido. ⚠️ No rebotes ni dobles las rodillas." } ] },
   { id: "hack", nombre: "Máquina hack", ej: [
     { n: "Sentadilla hack", s: "3 × 10-12", m: "Cuádriceps · glúteos", e: "Máquina hack", v: "assets/maquinas/sentadilla-hack.mp4",
       t: "Espalda y hombros apoyados en el respaldo, mirando al frente, pies en la plataforma al ancho de las caderas. Baja con control hasta que los muslos queden paralelos y sube empujando con todo el pie. ⚠️ No dejes que las rodillas se vayan hacia adentro ni las bloquees arriba." },
@@ -33,9 +35,6 @@ window.MAQUINAS = [
   { id: "pantorrilla-sentado", nombre: "Pantorrilla sentado", ej: [
     { n: "Pantorrilla sentado", s: "3 × 15", m: "Sóleo · pantorrillas", e: "Máquina", v: "assets/impulso-total/pantorrilla-sentado.mp4", vh: "assets/maquinas/hombre-pantorrilla-sentado.mp4",
       t: "Punta de los pies en la plataforma y el rodillo sobre los muslos. Suelta el seguro, sube los talones lo más alto posible y baja lento. ⚠️ No rebotes abajo." } ] },
-  { id: "pantorrilla-pie", nombre: "Pantorrilla de pie", ej: [
-    { n: "Elevación de talones de pie", s: "3 × 12-15", m: "Pantorrillas", e: "Máquina", v: "assets/impulso-total/elevacion-talones-de-pie.mp4",
-      t: "Sube y baja en todo el recorrido. ⚠️ No rebotes ni dobles las rodillas." } ] },
   { id: "press-pecho", nombre: "Press de pecho", ej: [
     { n: "Press de pecho sentado", s: "3 × 10-12", m: "Pectorales · tríceps", e: "Máquina", v: "assets/impulso-total/press-pecho-sentado.mp4",
       t: "Espalda apoyada y muñecas alineadas; empuja sin bloquear los codos. ⚠️ No despegues la espalda del respaldo." } ] },

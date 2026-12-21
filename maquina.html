@@ -51,13 +51,13 @@
   <main id="app"></main>
   <footer>Donde hay calidad no hay competencia</footer>
 </div>
-<script src="maquinas-datos.js?v=2"></script>
+<script src="maquinas-datos.js?v=3"></script>
 <script>
 (function(){
   var app = document.getElementById("app");
   var L = window.MAQUINAS || [];
   var id = new URLSearchParams(location.search).get("m");
-  var maq = L.filter(function(x){ return x.id === id; })[0];
+  var maq = L.filter(function(x){ return x.id === id || (x.alias || []).indexOf(id) >= 0; })[0];
   function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
   var sexo = "m";
   try { sexo = localStorage.getItem("wgym_maquina_sexo_v1") || "m"; } catch(e) {}
