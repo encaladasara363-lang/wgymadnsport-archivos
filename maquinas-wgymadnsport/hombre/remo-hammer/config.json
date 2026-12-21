@@ -1,0 +1,51 @@
+{
+  "titulo": "REMO SENTADO EN MÁQUINA HAMMER",
+  "series": "3 × 10-12",
+  "partes": [
+    {
+      "video": "fuentes/ejercicio-gemini.mp4",
+      "desde": 0,
+      "hasta": 10,
+      "recorte": [
+        300,
+        0,
+        680,
+        720
+      ],
+      "encaje": {
+        "alto": 860,
+        "x": -46,
+        "y": 175
+      },
+      "repetir": 1,
+      "nota": "Máquina n.º 22 (remo bajo Hammer), modelo hombre visto de espaldas (video de Gemini de la dueña, 21-12-2026). Espalda (dorsales y espalda media) en rojo sobre la polera.",
+      "musculo": [
+        [
+          295,
+          560,
+          50,
+          85
+        ],
+        [
+          425,
+          560,
+          50,
+          85
+        ],
+        [
+          360,
+          470,
+          55,
+          40
+        ]
+      ],
+      "solo_piel": false,
+      "seguir": [
+        420,
+        700,
+        230,
+        490
+      ]
+    }
+  ]
+}
