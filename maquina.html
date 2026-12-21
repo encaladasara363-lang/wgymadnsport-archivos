@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cómo se usa · WGYMADNSPORT</title>
+<meta name="description" content="Video de cómo se usa cada máquina del gimnasio WGYMADNSPORT Tocopilla.">
+<meta name="theme-color" content="#0A0A0B">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:ital,wght@0,600;0,700;1,800&family=Rubik+Distressed&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#0A0A0B;--card:#141416;--line:#2A2A2E;--red:#E30613;--gold:#D4AF37;--yellow:#FFD400;--txt:#F4F4F5;--muted:#B5B5BB}
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg);color:var(--txt);font-family:"Barlow Condensed",Arial Narrow,Arial,sans-serif;font-weight:600;font-size:20px;line-height:1.3}
+  body{background:radial-gradient(ellipse at top,#1d0a0c 0%,var(--bg) 60%) fixed}
+  .wrap{max-width:560px;margin:0 auto;padding:16px 16px 40px}
+  header{display:flex;align-items:center;gap:12px}
+  header img{width:96px;height:auto}
+  header .k{font-family:"Rubik Distressed",Impact,sans-serif;text-transform:uppercase;font-size:22px;color:var(--gold);line-height:1.1}
+  .franja{height:6px;margin:12px 0 18px;background:linear-gradient(90deg,var(--red) 0 70%,var(--gold) 70%)}
+  h1{font-family:"Rubik Distressed",Impact,sans-serif;text-transform:uppercase;font-weight:400;font-size:40px;line-height:1;margin:0 0 6px}
+  .sub{color:var(--muted);font-size:19px;margin:0 0 16px;text-transform:uppercase}
+  .ej{background:var(--card);border:2px solid var(--gold);border-radius:16px;overflow:hidden;margin:0 0 20px}
+  .ej video{display:block;width:100%;aspect-ratio:9/16;max-height:78vh;object-fit:cover;background:#000}
+  .info{padding:14px 16px 16px}
+  .info h2{font-family:"Rubik Distressed",Impact,sans-serif;text-transform:uppercase;font-weight:400;font-size:28px;line-height:1.05;margin:0 0 10px;color:var(--yellow)}
+  .pills{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+  .pill{background:#000;border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:17px;text-transform:uppercase}
+  .pill b{color:var(--gold);font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.5px}
+  .tip{background:#2A0B0E;border-left:5px solid var(--red);border-radius:10px;padding:10px 12px;font-size:19px}
+  .tip .t{display:block;color:var(--red);font-family:Anton,Impact,sans-serif;font-weight:400;font-size:16px;letter-spacing:1px;margin-bottom:2px}
+  .sexo{display:flex;gap:8px;margin:0 0 14px}
+  .sexo button{flex:1;font:inherit;font-weight:800;font-style:italic;text-transform:uppercase;font-size:20px;padding:10px;border-radius:12px;border:2px solid var(--line);background:#000;color:var(--txt)}
+  .sexo button.on{background:var(--red);border-color:var(--red)}
+  .nota{color:var(--muted);font-size:17px;text-align:center;margin:4px 0 18px}
+  .lista{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .lista a{display:block;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:14px 12px;color:var(--txt);text-decoration:none;text-transform:uppercase;font-weight:800;font-style:italic;font-size:19px;line-height:1.1}
+  .lista a small{display:block;color:var(--gold);font-style:normal;font-weight:600;font-size:15px;margin-top:4px}
+  .btn{display:block;text-align:center;margin:8px 0 0;padding:12px;border-radius:12px;background:var(--yellow);color:#000;text-decoration:none;font-weight:800;font-style:italic;text-transform:uppercase;font-size:20px}
+  footer{margin-top:26px;text-align:center;color:var(--yellow);font-family:"Rubik Distressed",Impact,sans-serif;text-transform:uppercase;font-size:20px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="maquinas-wgymadnsport/comun/logo.png" alt="WGYMADNSPORT">
+    <div class="k">Mira cómo<br>se usa</div>
+  </header>
+  <div class="franja"></div>
+  <main id="app"></main>
+  <footer>Donde hay calidad no hay competencia</footer>
+</div>
+<script src="maquinas-datos.js?v=1"></script>
+<script>
+(function(){
+  var app = document.getElementById("app");
+  var L = window.MAQUINAS || [];
+  var id = new URLSearchParams(location.search).get("m");
+  var maq = L.filter(function(x){ return x.id === id; })[0];
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+  var sexo = "m";
+  try { sexo = localStorage.getItem("wgym_maquina_sexo_v1") || "m"; } catch(e) {}
+
+  function lista(){
+    document.title = "Máquinas · WGYMADNSPORT";
+    app.innerHTML = '<h1>Nuestras máquinas</h1><p class="sub">Toca una para ver cómo se usa</p><div class="lista">' +
+      L.map(function(x){ return '<a href="?m=' + x.id + '">' + esc(x.nombre) + '<small>' + (x.ej.length > 1 ? x.ej.length + " ejercicios" : esc(x.ej[0].m)) + '</small></a>'; }).join("") + '</div>';
+  }
+
+  function ficha(){
+    document.title = maq.nombre + " · WGYMADNSPORT";
+    var conH = maq.ej.some(function(e){ return e.vh; });
+    var h = '<h1>' + esc(maq.nombre) + '</h1>';
+    h += '<p class="sub">' + (maq.ej.length > 1 ? maq.ej.length + " ejercicios en esta máquina" : "Así se usa esta máquina") + '</p>';
+    if (conH) h += '<div class="sexo"><button data-s="m">Mujer</button><button data-s="h">Hombre</button></div>';
+    h += maq.ej.map(function(e, i){
+      var src = (sexo === "h" && e.vh) ? e.vh : e.v;
+      return '<section class="ej"><video src="' + src + '" muted loop playsinline preload="' + (i < 2 ? "auto" : "none") + '"' + (i === 0 ? " autoplay" : "") + '></video>' +
+        '<div class="info"><h2>' + esc(e.n) + '</h2><div class="pills">' +
+        '<span class="pill">💪 ' + esc(e.m) + '</span><span class="pill">🏋️ ' + esc(e.e) + '</span>' +
+        '<span class="pill">Referencia <b>' + esc(e.s) + '</b></span></div>' +
+        '<div class="tip"><span class="t">⚠️ POSTURA CORRECTA</span>' + esc(e.t) + '</div></div></section>';
+    }).join("");
+    h += '<p class="nota">Las series son una referencia: sigue las de tu rutina.</p>';
+    h += '<a class="btn" href="maquina.html">Ver todas las máquinas</a>';
+    app.innerHTML = h;
+    app.querySelectorAll(".sexo button").forEach(function(b){
+      b.classList.toggle("on", b.getAttribute("data-s") === sexo);
+      b.onclick = function(){ sexo = b.getAttribute("data-s"); try { localStorage.setItem("wgym_maquina_sexo_v1", sexo); } catch(e) {} ficha(); };
+    });
+    var vids = app.querySelectorAll("video");
+    if ("IntersectionObserver" in window) {
+      var io = new IntersectionObserver(function(en){
+        en.forEach(function(x){
+          var v = x.target;
+          if (x.isIntersecting) { v.preload = "auto"; var p = v.play(); if (p && p.catch) p.catch(function(){}); }
+          else v.pause();
+        });
+      }, { threshold: 0.4 });
+      vids.forEach(function(v){ io.observe(v); });
+    } else vids.forEach(function(v){ v.play(); });
+  }
+
+  if (maq) ficha(); else lista();
+})();
+</script>
+</body>
+</html>

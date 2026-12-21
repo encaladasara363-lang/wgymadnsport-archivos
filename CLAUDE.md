@@ -819,6 +819,18 @@ mismo diseño, para usarlos en sus rutinas con QR. Todo vive en
   costados difuminados y el modelo al 88 % del alto; luego `recorte` en el
   config saca solo la foto.
 
+## Stickers QR en las máquinas (desde 21-12-2026)
+
+La dueña vio en Instagram un gimnasio con un QR pegado en cada máquina que abre un video de cómo se usa, y pidió lo mismo.
+`maquina.html?m=<id>` muestra el video de esa máquina (en bucle, sin sonido), músculo, equipo, series de referencia y la
+alerta de postura; sin `m` muestra la lista de todas. Los datos están en `maquinas-datos.js` (una estación por sticker; la
+«Polea» trae sus 8 ejercicios y la «Máquina Smith» 2; hip thrust y pantorrilla sentado tienen botón Mujer/Hombre). Los videos
+salen de `assets/impulso-total/` y `assets/maquinas/` (540 px, sin audio, desde `maquinas-wgymadnsport/`). Los ejercicios sin
+máquina (plancha, goblet, zancadas, peso muerto sumo, mancuernas, discos, barra) no llevan sticker. Para sumar una máquina:
+agregar su bloque en `maquinas-datos.js`, comprimir su video a `assets/maquinas/` y generar su sticker (A4, 6 por hoja de
+9 × 9 cm: logo, nombre, QR a `maquina.html?m=<id>`, «ESCANEA Y MIRA CÓMO SE USA»; probar el QR antes de enviarlo). Nunca
+cambiar un `id` ya impreso. Sin teléfonos.
+
 ## Publicidad en video con socios (desde 12-10-2026)
 
 `scripts/video-promo-pro.py <video> <salida.mp4>` arma un aviso vertical 720×1280
