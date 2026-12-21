@@ -65,6 +65,8 @@ que con cualquier acción visible públicamente.
 
 ### Números de contacto en toda publicación (regla permanente)
 
+**Desde el 21-12-2026 (la dueña: "no coloques los teléfonos nunca, a no ser que te lo pida"): los avisos y posts para redes NO llevan los números de teléfono salvo que ella los pida para esa pieza.** Lo de abajo vale solo cuando ella pida los números.
+
 El gimnasio usa **dos** números de contacto y ambos deben aparecer juntos
 en todo post, flyer, cartel o pieza nueva que se cree para redes sociales
 o para imprimir — nunca solo uno:
