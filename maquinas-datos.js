@@ -53,6 +53,9 @@ window.MAQUINAS = [
   { id: "remo", nombre: "Remo sentado", ej: [
     { n: "Remo frontal", s: "3 × 10-12", m: "Espalda media", e: "Máquina", v: "assets/impulso-total/remo-frontal.mp4",
       t: "Lleva los agarres hacia ti con el pecho estable y junta los omóplatos. ⚠️ No uses impulso del tronco." } ] },
+  { id: "remo-hammer", nombre: "Remo sentado Hammer", ej: [
+    { n: "Remo sentado en máquina Hammer", s: "3 × 10-12", m: "Dorsales · espalda media", e: "Máquina Hammer n.º 22", vh: "assets/maquinas/hombre-remo-hammer.mp4",
+      t: "Pecho apoyado en el cojín y espalda recta; tira de las manillas hacia la cintura juntando los omóplatos y vuelve lento. ⚠️ No despegues el pecho del cojín, no encojas los hombros ni tires con impulso." } ] },
   { id: "remo-t", nombre: "Remo en T", ej: [
     { n: "Remo en T con apoyo de pecho", s: "3 × 10-12", m: "Espalda media · dorsales", e: "Máquina con apoyo de pecho", v: "assets/maquinas/remo-maquina-25.mp4",
       t: "Pecho firme en el apoyo; tira llevando los codos atrás, junta los omóplatos y baja lento. ⚠️ No despegues el pecho del apoyo." } ] },

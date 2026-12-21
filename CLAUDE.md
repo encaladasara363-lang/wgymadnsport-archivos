@@ -826,7 +826,7 @@ La dueña vio en Instagram un gimnasio con un QR pegado en cada máquina que abr
 alerta de postura; sin `m` muestra la lista de todas. Los datos están en `maquinas-datos.js` (una estación por sticker; la
 «Polea» trae sus 8 ejercicios, la «Máquina Smith» 2 y la «Máquina hack» 2: desde el 21-12-2026 primero la sentadilla hack
 de frente, video de Gemini de la dueña en `maquinas-wgymadnsport/mujer/sentadilla-hack/`, y después la inversa; la «Máquina péndulo» (id `sentadilla-pendulo`) trae la sentadilla péndulo y la pantorrilla de pie, que se hacen en la
-misma máquina (la dueña, 21-12-2026; el id antiguo `pantorrilla-pie` sigue abriéndola por `alias`); hip thrust y pantorrilla sentado tienen botón Mujer/Hombre). Los videos
+misma máquina (la dueña, 21-12-2026; el id antiguo `pantorrilla-pie` sigue abriéndola por `alias`); hip thrust y pantorrilla sentado tienen botón Mujer/Hombre; la «Remo sentado Hammer» (id `remo-hammer`, máquina n.º 22, 21-12-2026) tiene solo el video del modelo hombre, `vh` sin `v`, en `maquinas-wgymadnsport/hombre/remo-hammer/`; la «Remo sentado» es la máquina n.º 23, otra distinta). Los videos
 salen de `assets/impulso-total/` y `assets/maquinas/` (540 px, sin audio, desde `maquinas-wgymadnsport/`). Los ejercicios sin
 máquina (plancha, goblet, zancadas, peso muerto sumo, mancuernas, discos, barra) no llevan sticker. Para sumar una máquina:
 agregar su bloque en `maquinas-datos.js`, comprimir su video a `assets/maquinas/` y generar su sticker (A4, 10 por hoja de

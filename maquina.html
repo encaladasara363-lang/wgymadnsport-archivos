@@ -51,7 +51,7 @@
   <main id="app"></main>
   <footer>Donde hay calidad no hay competencia</footer>
 </div>
-<script src="maquinas-datos.js?v=5"></script>
+<script src="maquinas-datos.js?v=6"></script>
 <script>
 (function(){
   var app = document.getElementById("app");
@@ -70,12 +70,12 @@
 
   function ficha(){
     document.title = maq.nombre + " · WGYMADNSPORT";
-    var conH = maq.ej.some(function(e){ return e.vh; });
+    var conH = maq.ej.some(function(e){ return e.vh && e.v; });
     var h = '<h1>' + esc(maq.nombre) + '</h1>';
     h += '<p class="sub">' + (maq.ej.length > 1 ? maq.ej.length + " ejercicios en esta máquina" : "Así se usa esta máquina") + '</p>';
     if (conH) h += '<div class="sexo"><button data-s="m">Mujer</button><button data-s="h">Hombre</button></div>';
     h += maq.ej.map(function(e, i){
-      var src = (sexo === "h" && e.vh) ? e.vh : e.v;
+      var src = (sexo === "h" && e.vh) ? e.vh : (e.v || e.vh);
       return '<section class="ej"><video src="' + src + '" muted loop playsinline preload="' + (i < 2 ? "auto" : "none") + '"' + (i === 0 ? " autoplay" : "") + '></video>' +
         '<div class="info"><h2>' + esc(e.n) + '</h2><div class="pills">' +
         '<span class="pill">💪 ' + esc(e.m) + '</span><span class="pill">🏋️ ' + esc(e.e) + '</span>' +
