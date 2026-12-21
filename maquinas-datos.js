@@ -50,8 +50,8 @@ window.MAQUINAS = [
   { id: "jalon-cerrado", nombre: "Jalón agarre cerrado", ej: [
     { n: "Jalón agarre cerrado", s: "3 × 10-12", m: "Dorsales · bíceps", e: "Máquina · agarre cerrado", v: "assets/maquinas/jalon-cerrado-obelix.mp4",
       t: "Pecho arriba; lleva el agarre a la parte alta del pecho juntando los omóplatos y sube controlando. ⚠️ No te eches muy atrás ni tires con la zona lumbar." } ] },
-  { id: "remo", nombre: "Remo sentado Hammer", ej: [
-    { n: "Remo sentado en máquina Hammer", s: "3 × 10-12", m: "Espalda media", e: "Máquina Hammer (n.º 23)", v: "assets/impulso-total/remo-frontal.mp4",
+  { id: "remo", nombre: "Remo sentado", ej: [
+    { n: "Remo frontal", s: "3 × 10-12", m: "Espalda media", e: "Máquina", v: "assets/impulso-total/remo-frontal.mp4",
       t: "Lleva los agarres hacia ti con el pecho estable y junta los omóplatos. ⚠️ No uses impulso del tronco." } ] },
   { id: "remo-t", nombre: "Remo en T", ej: [
     { n: "Remo en T con apoyo de pecho", s: "3 × 10-12", m: "Espalda media · dorsales", e: "Máquina con apoyo de pecho", v: "assets/maquinas/remo-maquina-25.mp4",
