@@ -9,6 +9,8 @@ window.MAQUINAS = [
     { n: "Sentadilla péndulo en máquina", s: "3 × 8-10", m: "Cuádriceps · glúteos", e: "Máquina péndulo", v: "assets/maquinas/sentadilla-pendulo.mp4",
       t: "Espalda y hombros apoyados; baja con control y sube empujando con todo el pie. ⚠️ No dejes que las rodillas se vayan hacia adentro." } ] },
   { id: "hack", nombre: "Máquina hack", ej: [
+    { n: "Sentadilla hack", s: "3 × 10-12", m: "Cuádriceps · glúteos", e: "Máquina hack", v: "assets/maquinas/sentadilla-hack.mp4",
+      t: "Espalda y hombros apoyados en el respaldo, mirando al frente, pies en la plataforma al ancho de las caderas. Baja con control hasta que los muslos queden paralelos y sube empujando con todo el pie. ⚠️ No dejes que las rodillas se vayan hacia adentro ni las bloquees arriba." },
     { n: "Sentadilla hack inversa", s: "3 × 10-12", m: "Glúteos · isquiotibiales", e: "Máquina hack usada al revés", v: "assets/impulso-total/hack-inversa.mp4",
       t: "De frente al respaldo con el pecho apoyado. Lleva la cadera atrás, baja controlando y sube empujando con los talones. ⚠️ No dejes que las rodillas se vayan hacia adentro ni redondees la espalda." } ] },
   { id: "smith", nombre: "Máquina Smith", ej: [
