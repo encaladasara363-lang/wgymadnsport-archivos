@@ -1,0 +1,44 @@
+{
+  "titulo": "SENTADILLA HACK",
+  "series": "3 × 10-12",
+  "partes": [
+    {
+      "video": "fuentes/ejercicio-gemini.mp4",
+      "desde": 0,
+      "hasta": 10,
+      "recorte": [
+        230,
+        30,
+        700,
+        690
+      ],
+      "repetir": 1,
+      "nota": "Máquina n.º 12 de forma normal: de espaldas al respaldo, mirando al frente, pies en la plataforma (video de Gemini, 21-12-2026). Cuádriceps en rojo.",
+      "encaje": {
+        "alto": 860,
+        "x": -75,
+        "y": 175
+      },
+      "musculo": [
+        [
+          475,
+          715,
+          75,
+          50
+        ],
+        [
+          315,
+          680,
+          45,
+          38
+        ]
+      ],
+      "seguir": [
+        600,
+        820,
+        240,
+        580
+      ]
+    }
+  ]
+}
