@@ -1,0 +1,18 @@
+{
+  "titulo": "ABDUCCIÓN DE CADERA SENTADA",
+  "series": "3 × 12-15",
+  "partes": [
+    {
+      "video": "fuentes/ejercicio-gemini.mp4",
+      "desde": 0,
+      "hasta": 10,
+      "recorte": [420, 90, 520, 630],
+      "encaje": {"alto": 860, "x": 5, "y": 175},
+      "repetir": 1,
+      "nota": "Máquina n.º 3, modelo mujer (video de Gemini de la dueña, 22-12-2026, hecho desde un cuadro del video IMG_1322 de la dueña en la máquina). Glúteo medio en rojo sobre el short.",
+      "musculo": [[435, 700, 55, 45]],
+      "solo_piel": false,
+      "seguir": [600, 800, 330, 560]
+    }
+  ]
+}
