@@ -19,7 +19,9 @@ window.MAQUINAS = [
     { n: "Sentadilla en Smith", s: "3 × 10-12", m: "Cuádriceps · glúteos", e: "Barra guiada", v: "assets/impulso-total/sentadilla-smith.mp4",
       t: "Ajusta la posición de los pies y baja con control. ⚠️ Mantén las rodillas alineadas con los pies." },
     { n: "Press militar en Smith", s: "3 × 8-10", m: "Hombros · tríceps", e: "Barra guiada · banca", v: "assets/maquinas/press-militar-smith.mp4",
-      t: "Sentada con la espalda apoyada, baja la barra hasta la altura del mentón y empuja hacia arriba. ⚠️ No arquees la zona lumbar." } ] },
+      t: "Sentada con la espalda apoyada, baja la barra hasta la altura del mentón y empuja hacia arriba. ⚠️ No arquees la zona lumbar." },
+    { n: "Press de banca en Smith", s: "3 × 8-10", m: "Pecho · tríceps · hombros", e: "Barra guiada · banca plana", vh: "assets/maquinas/hombre-press-banca-smith.mp4",
+      t: "Espalda y pies firmes; baja la barra lento hasta la mitad del pecho y empuja hacia arriba sin trabar los codos. Al terminar, gira la barra para dejarla trabada en los ganchos antes de soltarla. ⚠️ No rebotes la barra en el pecho ni despegues la cadera del banco." } ] },
   { id: "extension-cuadriceps", nombre: "Extensión de cuádriceps", ej: [
     { n: "Extensión de cuádriceps", s: "3 × 12-15", m: "Cuádriceps", e: "Máquina", v: "assets/impulso-total/extension-cuadriceps.mp4",
       t: "Alinea la rodilla con el eje de la máquina; sube sin impulso y baja lentamente. ⚠️ No des golpes arriba." } ] },
