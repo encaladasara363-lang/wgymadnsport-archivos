@@ -32,6 +32,9 @@ window.MAQUINAS = [
   { id: "abduccion", nombre: "Abducción de cadera", ej: [
     { n: "Abducción de cadera en máquina", s: "3 × 12-15", m: "Glúteo medio", e: "Máquina", v: "assets/impulso-total/abduccion-cadera-maquina.mp4",
       t: "Pelvis fija; abre las piernas contra la resistencia, aguanta un segundo y vuelve con control. ⚠️ No gires el tronco para mover el peso." } ] },
+  { id: "aduccion", nombre: "Aducción de cadera", ej: [
+    { n: "Aducción de cadera en máquina", s: "3 × 12-15", m: "Aductores (parte interna del muslo)", e: "Máquina n.º 3", vh: "assets/maquinas/hombre-aduccion.mp4",
+      t: "Espalda recta contra el respaldo; cierra las piernas contra los cojines, aprieta un segundo y abre lento con control. ⚠️ No uses impulso ni te inclines hacia adelante." } ] },
   { id: "pantorrilla-sentado", nombre: "Pantorrilla sentado", ej: [
     { n: "Pantorrilla sentado", s: "3 × 15", m: "Sóleo · pantorrillas", e: "Máquina", v: "assets/impulso-total/pantorrilla-sentado.mp4", vh: "assets/maquinas/hombre-pantorrilla-sentado.mp4",
       t: "Punta de los pies en la plataforma y el rodillo sobre los muslos. Suelta el seguro, sube los talones lo más alto posible y baja lento. ⚠️ No rebotes abajo." } ] },
