@@ -1,0 +1,39 @@
+{
+  "titulo": "ADUCCIÓN DE CADERA EN MÁQUINA",
+  "series": "3 × 12-15",
+  "partes": [
+    {
+      "video": "fuentes/profe-aductores.mp4",
+      "desde": 0,
+      "hasta": 10,
+      "recorte": [
+        410,
+        0,
+        444,
+        480
+      ],
+      "encaje": {
+        "alto": 900,
+        "x": 98,
+        "y": 160
+      },
+      "repetir": 1,
+      "nota": "Máquina n.º 3. Video del profe del gimnasio (assets/aductores.mp4, rutina Hombres), elegido por la dueña el 21-12-2026 porque ChatGPT no lograba la máquina con la modelo. Se recorta a la derecha para sacar los textos del video.",
+      "musculo": [
+        [
+          300,
+          875,
+          30,
+          38
+        ],
+        [
+          395,
+          875,
+          30,
+          38
+        ]
+      ],
+      "solo_piel": "todo"
+    }
+  ]
+}
