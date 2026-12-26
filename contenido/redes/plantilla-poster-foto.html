@@ -1,0 +1,50 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Rubik;src:url(../../assets/font-rubik-distressed.ttf)}
+@font-face{font-family:Anton;src:url(../../contenido/fuentes/Anton.ttf)}
+@font-face{font-family:Barlow;src:url(../../contenido/fuentes/BarlowCondensed.ttf)}
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;background:#0A0A0B;font-family:Barlow;color:#fff;position:relative}
+.bg{position:absolute;inset:0;background:
+ radial-gradient(ellipse 60% 40% at 50% 55%,rgba(227,6,19,.45),transparent 70%),
+ radial-gradient(ellipse 50% 30% at 50% 100%,rgba(227,6,19,.5),transparent 70%),
+ linear-gradient(#120405,#1a0506 50%,#0a0203)}
+.neon{position:absolute;height:6px;background:#ff2a2a;box-shadow:0 0 18px 6px rgba(255,30,30,.8);border-radius:3px;opacity:.85}
+.p{position:absolute;bottom:250px;height:820px;width:560px;background-size:cover;filter:grayscale(1) contrast(1.25) brightness(.9);mix-blend-mode:screen;opacity:.8}
+.pw{position:absolute;top:0;height:1150px;width:560px}
+.tint{position:absolute;inset:0;background:#E30613;mix-blend-mode:multiply;opacity:.55}
+.l{left:-120px;-webkit-mask:linear-gradient(90deg,#000 45%,transparent 95%),linear-gradient(#000 70%,transparent);-webkit-mask-composite:source-in}
+.r{right:-120px;-webkit-mask:linear-gradient(270deg,#000 45%,transparent 95%),linear-gradient(#000 70%,transparent);-webkit-mask-composite:source-in}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 40%,rgba(0,0,0,.85))}
+.c{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center}
+.logo{margin-top:40px;width:520px;filter:drop-shadow(0 6px 18px #000)}
+h1{font-family:Anton;font-size:124px;line-height:.98;text-align:center;margin-top:40px;text-shadow:0 0 30px rgba(227,6,19,.7),5px 8px 0 #000;letter-spacing:1px}
+.cinta{margin-top:24px;background:linear-gradient(90deg,transparent,#B8000C 6%,#E30613 50%,#B8000C 94%,transparent);padding:16px 70px;transform:rotate(-2deg);border-top:3px solid #D4AF37;border-bottom:3px solid #D4AF37}
+.cinta b{white-space:nowrap;font-family:Rubik;font-size:50px;text-transform:uppercase;text-shadow:3px 4px 0 #000;font-weight:400}
+.ico{margin-top:24px;font-size:96px;filter:drop-shadow(0 0 25px rgba(212,175,55,.6))}
+.pasos{margin-top:14px;width:860px;background:rgba(0,0,0,.55);padding:6px 30px;border-radius:14px}
+.paso{display:flex;align-items:center;gap:26px;padding:6px 0;border-bottom:2px solid rgba(212,175,55,.35)}
+.paso i{font-family:Anton;font-style:normal;font-size:64px;color:#D4AF37;width:70px;text-align:right}
+.paso span{font-size:40px;font-weight:700;line-height:1.05}
+.oro{position:absolute;bottom:150px;left:50%;transform:translateX(-50%) rotate(-1.5deg);width:900px;background:linear-gradient(90deg,transparent,#B8912A 6%,#F2D46B 50%,#B8912A 94%,transparent);color:#111;text-align:center;font-family:Rubik;font-size:40px;padding:16px 0;white-space:nowrap;text-transform:uppercase}
+.pie{position:absolute;bottom:42px;width:100%;text-align:center;font-family:Anton;font-size:40px;color:#D4AF37;letter-spacing:2px;line-height:1.05}
+.foto{position:absolute;inset:0;background-size:cover;background-position:center}
+.oscuro{position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.05) 22%,rgba(0,0,0,.1) 45%,rgba(0,0,0,.5) 62%,rgba(0,0,0,.8))}
+</style></head><body>
+<!-- PLANTILLA OFICIAL CON FOTO DE FONDO (contenido/redes/fondos/, hechas por la dueña en ChatGPT). Cambiar la foto en .foto y los mismos textos que en plantilla-poster.html. de posts diarios (aprobada por la dueña el 26-12-2026). Cambiar SOLO: h1, .cinta b, .ico, los 3 .paso, .oro. Sin teléfonos. 1080x1350. Render: node scripts/render-post.js contenido/redes/plantilla-poster.html salida.png -->
+<div class="bg"></div>
+<div class="foto" style="background-image:url(fondos/fondo-02.jpg)"></div>
+<div class="oscuro"></div>
+<div class="vig"></div>
+<div class="c">
+<img class="logo" src="../../maquinas-wgymadnsport/comun/logo.png">
+<h1>¿ENTRENAS<br>SIN CALENTAR?</h1>
+<div class="cinta"><b>Calienta antes de cargar</b></div>
+<div class="ico">🔥</div>
+<div class="pasos">
+<div class="paso"><i>1.</i><span>10 a 20 minutos de calentamiento</span></div>
+<div class="paso"><i>2.</i><span>Pulsaciones a 120-140 por minuto</span></div>
+<div class="paso"><i>3.</i><span>Series livianas antes de cargar fuerte</span></div>
+</div></div>
+<div class="oro">Menos lesiones, más rendimiento</div>
+<div class="pie">DONDE HAY CALIDAD<br>NO HAY COMPETENCIA</div>
+</body></html>
