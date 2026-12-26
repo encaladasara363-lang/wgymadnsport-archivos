@@ -63,6 +63,8 @@ creado), mostrarle al usuario una vista previa o el link del planificador
 de Metricool y esperar su confirmación antes de dejarlo publicado — igual
 que con cualquier acción visible públicamente.
 
+**Idea diaria para redes (desde 26-12-2026, la dueña: "todos los días algo para las redes… si lo apruebo te digo sí y lo publicamos"):** tarea programada «Idea diaria redes WGYM», lunes a sábado a las 9:40 (Chile), en esta misma sesión. Propone una pieza por día (lun motivación · mar tip de musculación · mié tip de alimentación · jue dato curioso/mito · vie máquina o ejercicio · sáb comunidad), con imagen 1080×1080 al estilo de `plantilla-post-horarios.html` pero con el logo oficial `maquinas-wgymadnsport/comun/logo.png` (la plantilla trae un logo circular antiguo que la dueña rechazó), sin teléfonos, y hora 18:00 (hora pico de TikTok e Instagram según Metricool). Solo se publica en las 3 redes después de su «sí»; la imagen se sube en JPG a `contenido/redes/` de la rama de trabajo y Metricool la toma por su URL raw.
+
 ### Números de contacto en toda publicación (regla permanente)
 
 **Desde el 21-12-2026 (la dueña: "no coloques los teléfonos nunca, a no ser que te lo pida"): los avisos y posts para redes NO llevan los números de teléfono salvo que ella los pida para esa pieza.** Lo de abajo vale solo cuando ella pida los números.
