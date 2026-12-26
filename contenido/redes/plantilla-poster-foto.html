@@ -22,7 +22,7 @@ h1{font-family:Anton;font-size:124px;line-height:.98;text-align:center;margin-to
 .cinta b{white-space:nowrap;font-family:Rubik;font-size:50px;text-transform:uppercase;text-shadow:3px 4px 0 #000;font-weight:400}
 .ico{margin-top:24px;font-size:96px;filter:drop-shadow(0 0 25px rgba(212,175,55,.6))}
 .pasos{margin-top:14px;width:860px;background:rgba(0,0,0,.55);padding:6px 30px;border-radius:14px}
-.paso{display:flex;align-items:center;gap:26px;padding:6px 0;border-bottom:2px solid rgba(212,175,55,.35)}
+.paso{z-index:0;display:flex;align-items:center;gap:26px;padding:6px 0;border-bottom:2px solid rgba(212,175,55,.35)}
 .paso i{font-family:Anton;font-style:normal;font-size:64px;color:#D4AF37;width:70px;text-align:right}
 .paso span{font-size:40px;font-weight:700;line-height:1.05}
 .oro{position:absolute;bottom:150px;left:50%;transform:translateX(-50%) rotate(-1.5deg);width:900px;background:linear-gradient(90deg,transparent,#B8912A 6%,#F2D46B 50%,#B8912A 94%,transparent);color:#111;text-align:center;font-family:Rubik;font-size:40px;padding:16px 0;white-space:nowrap;text-transform:uppercase}
@@ -47,7 +47,15 @@ h1{font-family:Anton;font-weight:400;letter-spacing:0;background:linear-gradient
 .paso span{font-family:Inter,'Liberation Sans',sans-serif;font-weight:900;color:#fff;letter-spacing:.2px}
 .oro{font-family:Inter,'Liberation Sans',sans-serif;font-weight:900;color:#1a1400;text-transform:uppercase;letter-spacing:.5px;clip-path:polygon(0 18%,4% 0,97% 6%,100% 30%,98% 70%,100% 100%,3% 92%,1% 60%);background:linear-gradient(180deg,#FFE58A,#E5B93A 50%,#B8891C)}
 .pie{font-family:Inter,'Liberation Sans',sans-serif;font-weight:900;letter-spacing:3px;background:linear-gradient(180deg,#FFF0A8,#E8C252 45%,#A8801F 60%,#F2D46B);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 2px 0 #000)}
-.cinta b{font-size:40px}.cinta{max-width:640px;padding:8px 40px}.oro{font-size:28px}.pie{font-size:30px}.paso span{font-size:27px;white-space:nowrap}.pasos{width:700px}
+.cinta b{font-size:40px}.cinta{max-width:640px;padding:8px 40px}.oro{font-size:34px}.pie{font-size:30px}.paso span{font-size:27px;white-space:nowrap}.pasos{width:700px}
+
+/* Pasos grandes como el cartel (26-12-2026, la dueña: "son pequeñas, no me gusta ese diseño") */
+.pasos{width:900px!important;margin-top:150px!important;background:none!important;padding:0!important;border-radius:0!important}
+.paso{position:relative;border:none!important;padding:10px 40px!important;margin:8px 0;gap:22px!important}
+.paso::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,4,5,.92),rgba(40,6,8,.88));transform:skewX(-14deg);border-top:2px solid #D4AF37;border-bottom:2px solid #D4AF37;z-index:-1;box-shadow:0 6px 14px rgba(0,0,0,.6)}
+.paso i{font-size:84px!important;width:70px!important;line-height:1}
+.paso span{font-size:40px!important;line-height:1.05;white-space:normal!important}
+.ico{display:none}
 </style></head><body>
 <!-- PLANTILLA OFICIAL CON FOTO DE FONDO (contenido/redes/fondos/, hechas por la dueña en ChatGPT). Cambiar la foto en .foto y los mismos textos que en plantilla-poster.html. de posts diarios (aprobada por la dueña el 26-12-2026). Cambiar SOLO: h1, .cinta b, .ico, los 3 .paso, .oro. Sin teléfonos. 1080x1350. Render: node scripts/render-post.js contenido/redes/plantilla-poster.html salida.png -->
 <div class="bg"></div>
