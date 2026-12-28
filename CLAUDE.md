@@ -724,6 +724,8 @@ Google. Mismo formato: solo NOMBRE APELLIDO en mayúsculas, por nombre, sin
 pases diarios, en dos grupos (HOY / MAÑANA). Si no hay nadie, no se manda.
 Los correos de más de 2 días se van a la papelera solos.
 
+**Borrar los correos y respaldos antiguos sin preguntar (28-12-2026, la dueña: "borra siempre los antiguos sin preguntarme"):** la limpieza de las tareas programadas (vencen hoy y mañana, vencidos, respaldos, resumen de la tienda) se hace siempre sin consultarle. Si la sesión pide permiso para mandar a la papelera, esa aprobación es de la dueña: no se vuelve a preguntar en el chat cada vez.
+
 ### El contador "día X de Y" es un dato aparte — también hay que sincronizarlo
 
 `fv`/`plan`/`monto` no son los únicos datos que viven en dos aparatos:
