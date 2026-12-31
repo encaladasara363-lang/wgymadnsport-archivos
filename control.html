@@ -80,6 +80,7 @@ header.top .reloj{ font-size:12.5px; color:var(--gris-soft); font-weight:600; ma
 .pase-diario .ing-resp{ flex-basis:100%; margin:0; font-size:14px; font-weight:800; color:var(--verde); }
 .pase-diario .ing-resp.mal{ color:var(--rojo-claro); }
 .pase-diario input{ border-color:rgba(212,175,55,.55); }
+.pase-arriba{ display:flex; gap:9px; flex-wrap:wrap; flex:1 1 460px; align-items:stretch; }
 .hero[data-v="ok"]{ border-color:var(--verde); }
 .hero[data-v="ok"] .fallo{ color:var(--verde); }
 .hero[data-v="ok"].flash{ box-shadow:0 0 0 4px var(--verde), 0 0 40px 6px rgba(92,168,92,.45); }
@@ -381,6 +382,15 @@ table.socios .iconbtn.borrar svg{ stroke:#E30613; }
 <button class="btn btn-rojo" id="bLimpiarVencidos" type="button" hidden>🧹 Borrar vencidos +1 mes</button>
 <button class="btn btn-rojo" id="bSalidaTodos" type="button" hidden onclick="var b=document.querySelector('#ingresosPanel .ing-todos');if(b&&!b.disabled)b.click()">🚪 Marcar salida a todos</button>
 <script>setInterval(function(){var o=document.querySelector("#ingresosPanel .ing-todos"),b=document.getElementById("bSalidaTodos");if(!b)return;var ver=!!(o&&!o.hidden);if(b.hidden===ver)b.hidden=!ver;if(o){if(b.textContent!=="🚪 "+o.textContent)b.textContent="🚪 "+o.textContent;b.disabled=o.disabled;}},700);</script>
+<!-- 🎟 Pase diario arriba, al lado de «Marcar salida a todos» (31-12-2026, la dueña: "ponlo por ahí… y borra el otro que está más abajo").
+     Quien paga el pase diario no está en la planilla de socios: su nombre queda en la hoja de ingresos
+     (Vencimiento = "PASE DIARIO"), con etiqueta dorada en el panel. El cobro se anota en la tienda. -->
+<div class="pase-diario pase-arriba">
+<input id="paseNombre" type="text" autocomplete="off" spellcheck="false"
+ placeholder="🎟 Pase diario: nombre y apellido" aria-label="Nombre y apellido del pase diario">
+<button class="btn btn-rojo" id="bPase" type="button">Registrar pase diario</button>
+<p class="ing-resp" id="paseMsg" hidden></p>
+</div>
 </div>
 
 <div class="hero-fila">
@@ -467,17 +477,6 @@ table.socios .iconbtn.borrar svg{ stroke:#E30613; }
      MARCAR SALIDA y el historial. Lo arma ingresos.js con la hoja. -->
 <div id="ingresosPanel"></div>
 
-<!-- «Pase diario» más abajo, después de «Ingresos de hoy» (11-11-2026, la dueña: "no lo uso tanto") -->
-<!-- Pase diario (03-10-2026): quien paga el pase diario no está en la
-     planilla de socios. Aquí se anota su nombre y queda en la hoja de
-     ingresos (Vencimiento = "PASE DIARIO"), con etiqueta dorada en el
-     panel. El cobro se sigue anotando en la Caja. -->
-<div class="manual pase-diario">
-<input id="paseNombre" type="text" autocomplete="off" spellcheck="false"
- placeholder="🎟 Pase diario: nombre y apellido de quien pagó" aria-label="Nombre y apellido del pase diario">
-<button class="btn btn-rojo" id="bPase" type="button">Registrar pase diario</button>
-<p class="ing-resp" id="paseMsg" hidden></p>
-</div>
 
 <section class="kpis" id="kpis"></section>
 
