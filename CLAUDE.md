@@ -1519,6 +1519,7 @@ Referencias: galleta New York normal 7-10 días (sin: 3-4); mini snickerdoodles 
 Las hojas se arman en HTML A4 de una sola página, se pasan a PDF y se le envían; no se suben al repo.
 Los ingredientes van **siempre en este orden: Húmedos primero, después Secos** (y al final extras: relleno, baño, cobertura),
 en las hojas y en las recetas del chat (la dueña, 02-12-2026).
+**Toda receta lleva sus calorías y macros (01-01-2027, la dueña: "a todas mis recetas ponle sus macros"):** kcal, proteína, carbohidratos y grasa por porción (y cuántas porciones rinde), en el chat, en las hojas y en «Mis dulces»; si son aproximados, decirlo.
 
 ## Estilo deportivo del mesón y Control Físico (desde 07-10-2026)
 
