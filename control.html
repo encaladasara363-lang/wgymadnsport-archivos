@@ -1471,6 +1471,12 @@ function verSug(){
   cajaSug.appendChild(li);
  });
  qPuerta.parentNode.appendChild(cajaSug);
+ /* La lista va pegada bajo el buscador (02-01-2027, la dueña: "cuando busco los nombres no me aparece"):
+    con el pase diario en la misma fila, «top:100%» la dejaba bajo todos los botones, tapada por el teclado. */
+ cajaSug.style.top = (qPuerta.offsetTop + qPuerta.offsetHeight + 6) + "px";
+ cajaSug.style.left = qPuerta.offsetLeft + "px";
+ cajaSug.style.right = "auto";
+ cajaSug.style.width = Math.max(qPuerta.offsetWidth, 260) + "px";
 }
 function moverMarca(paso){
  if(!cajaSug) return;
